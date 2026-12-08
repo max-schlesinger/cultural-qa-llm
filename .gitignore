@@ -221,3 +221,19 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Latex generated files
+*.acn
+*.aux
+*.bbl
+*.blg
+*.glo
+*.ist
+*.log
+*.gz
+*.fdb_latexmk
+*.fls
+*.out
+*.pdf
+*.prepl
+*.bak
