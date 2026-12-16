@@ -1,0 +1,21 @@
+#!/bin/bash
+#SBATCH --job-name=baseline
+#SBATCH --account=p_lv_llmsecrets
+#SBATCH --nodes=1
+#SBATCH --ntasks=1
+#SBATCH --cpus-per-task=6
+#SBATCH --gres=gpu:1
+#SBATCH --mem=32G
+#SBATCH --time=00:10:00
+#SBATCH --output=logs/%x-%j.out
+#SBATCH --error=logs/%x-%j.err
+
+module purge
+module load release/24.10 GCCcore/13.3.0 Python/3.12.3
+WS_DIR=$(ws_find -F horse llm-lab)
+source $WS_DIR/venv/bin/activate
+export HF_HOME=$WS_DIR/.cache/huggingface
+export HF_HUB_OFFLINE=1
+
+export SRUN_CPUS_PER_TASK=$SLURM_CPUS_PER_TASK
+srun python -u code/inference.py
