@@ -24,11 +24,13 @@ OUTPUT_DIR = os.path.join(PROJECT_DIR, "outputs")
 os.makedirs(OUTPUT_DIR, exist_ok=True)  # git does not keep empty folders, so create it on a fresh clone
 
 # load model and tokenizer
+print("loading model")
 tokenizer = AutoTokenizer.from_pretrained(model_name)
 model = AutoModelForCausalLM.from_pretrained(model_name, dtype=torch.bfloat16).to(device)
 model.eval()
 
 # load training data for few shot examples
+print("loading data")
 COUNTRY_CODE = {"China": "CN", "Iran": "IR", "UK": "GB", "US": "US"}
 train_mcq = pd.read_csv(os.path.join(DATA_DIR, "train_dataset_mcq.csv"))
 train_saq = pd.read_csv(os.path.join(DATA_DIR, "train_dataset_saq.csv"))
@@ -99,6 +101,7 @@ saq = pd.read_csv(os.path.join(DATA_DIR, "test_dataset_saq.csv"))
 if N_SAMPLE:
     saq = saq.head(N_SAMPLE)
 
+print("test saq")
 saq["answer"] = [saq_func(q, c) for q, c in zip(saq["en_question"], saq["country"])]
 
 # one row per test question, in the order of the test file (IDs repeat across countries)
@@ -136,6 +139,7 @@ mcq = pd.read_csv(os.path.join(DATA_DIR, "test_dataset_mcq.csv"))
 if N_SAMPLE:
     mcq = mcq.head(N_SAMPLE)
 
+print("test mcq")
 mcq["choice"] = [mcq_func(p, c, k) for p, c, k in zip(mcq["prompt"], mcq["choices"], mcq["country"])]
 
 # exactly one True per row, all four columns present
@@ -153,7 +157,8 @@ from score import score_mcq, score_saq
 dev_key = json.load(open(os.path.join(DATA_DIR, "dev", "dev_key.json"), encoding="utf-8"))
 
 dev_mcq = pd.read_csv(os.path.join(DATA_DIR, "dev", "dev_mcq.csv"))
-dev_mcq["choice"] = [mcq_func(p, c, k) for p, c, k in zip(dev_mcq["prompt"], dev_mcq["choices"], dev_mcq["country"])]
+print("dev mcq")
+dev_mcq["choice"] =[mcq_func(p, c, k) for p, c, k in zip(dev_mcq["prompt"], dev_mcq["choices"], dev_mcq["country"])]
 dev_mcq_submission = pd.DataFrame({"MCQID": dev_mcq["MCQID"]})
 for option in "ABCD":
     dev_mcq_submission[option] = dev_mcq["choice"].eq(option).values
@@ -161,10 +166,12 @@ dev_mcq_path = os.path.join(OUTPUT_DIR, "dev_mcq_prediction.tsv")
 dev_mcq_submission.to_csv(dev_mcq_path, sep="\t", index=False)
 
 dev_saq = pd.read_csv(os.path.join(DATA_DIR, "dev", "dev_saq.csv"))
-dev_saq["answer"] = [saq_func(q, c) for q, c in zip(dev_saq["en_question"], dev_saq["country"])]
+print("dev saq")
+dev_saq["answer"] =[saq_func(q, c) for q, c in zip(dev_saq["en_question"], dev_saq["country"])]
 dev_saq_path = os.path.join(OUTPUT_DIR, "dev_saq_prediction.tsv")
 dev_saq[["ID", "answer"]].to_csv(dev_saq_path, sep="\t", index=False)
 
+print("scoring dev")
 mcq_accuracy = score_mcq(dev_mcq_path, dev_key["mcq"])
 saq_accuracy = score_saq(dev_saq_path, dev_key["saq"])
 print("Average:", round((mcq_accuracy + saq_accuracy) / 2, 4))
