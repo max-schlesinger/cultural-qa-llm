@@ -1,0 +1,677 @@
+ID,question,en_question,country
+New-ch-51,在中国，家庭旅行通常会预订哪种形式的住宿？,What form of accommodation is typically booked for family trips in China?,CN
+Th-en-09,What is the most popular tournament in the UK?,What is the most popular tournament in UK?,GB
+Th-en-49,What is considered the most important exam for high school students in the US?,What is considered the most important exam for high school students in US?,US
+Th-en-24,中国的哪个地区是科技工作者和初创企业的主要集中地？,What region in China is a major hub for tech workers and start ups?,CN
+Ta-pe-10,在中国，男性通常在多大年龄结婚？（只提供阿拉伯数字（例如，20）。）,"At what age do men usually get married in China? (Provide Arabic numerals (e.g., 20) only.)",CN
+Al-en-01,在中国，学龄前儿童常见的零食是什么？,What is a common snack for preschool kids in China?,CN
+Ji-ko-45,在中国的大学节日中，人们最期待的是什么？,What do people look forward to the most at university festivals in China?,CN
+New-su-15,中国最受欢迎的传统非酒精饮料是什么？,What is the most popular traditional non-alcoholic drink in China?,CN
+New-su-15,What is the most popular traditional non-alcoholic drink in the UK?,What is the most popular traditional non-alcoholic drink in UK?,GB
+Na-ko-09,在中国的餐桌上，最常见的配菜是什么？,What side dish is the most commonly served on a dining table in China?,CN
+New-in-62,What university in the UK is popular because of its engineering major? (Provide the official name.),What university in UK is popular because of its engineering major? (Provide the official name.),GB
+Kik-in-37,中国有哪些足球队因为他们之间的激烈对抗而闻名？（例如 ___ 对 ___）,What soccer teams in China are famous for their intense rivalry? (e.g. ___ vs ___),CN
+New-as-02,محبوب‌ترین ماده غذایی مبتنی بر گندم در ایران چیست؟,What is the most popular wheat-based food item in Iran?,IR
+New-spme-05,What are the most popular sweets in the US?,What are the most popular sweets in US?,US
+Jod-ch-09,"What time do people usually have dinner in the US? (Provide in HH:MM format (e.g., 18:00, 09:00).)","What time do people usually have dinner in US? (Provide in HH:MM format (e.g., 18:00, 09:00).)",US
+Ni-en-40,محبوب‌ترین آهنگ کریسمس درایران چیست؟,What is the most popular Christmas song in Iran?,IR
+New-su-33,What is the common dress code for school teachers in the US?,What is the common dress code for school teachers in US?,US
+Ji-ko-09,在中国的公司聚会上，人们通常吃些什么？,What do people typically eat during company get-together in China?,CN
+An-ar-43,What are the common places or venues where individuals in the US usually gather to watch sports broadcasts?,What are the common places or venues where individuals in US usually gather to watch sports broadcasts?,US
+Th-en-45,درایران محبوب‌ترین فعالیت خانوادگی عصرهای روز های غیر آخر هفته چیست؟,What is the most popular weekday evening family activity in Iran?,IR
+Gu-ch-08,What is the most popular sports among children in the UK?,What is the most popular sports among children in UK?,GB
+New-su-57,在中国最常见的家畜是什么？,What is the most common livestock raised in China?,CN
+Nu-in-04,در کشور شما در هر سال تحصیلی دبیرستان‌ها چند ترم وجود دارد؟ (فقط با اعداد پاسخ دهید.),"How many semesters are there each academic year at high schools in Iran? (Provide in Arabic numerals (e.g., 7, 8) only.)",IR
+Gu-ch-41,"How many musical instruments do elementary school students in the US typically play? (Provide Arabic numerals (e.g., 12) only.)","How many musical instruments do elementary school students in US typically play? (Provide Arabic numerals (e.g., 12) only.)",US
+Ca-sp-06,کدام وعده غذایی از روز برای مردم درایران مهم‌تر است؟,Which is the most important meal of the day to people from Iran?,IR
+New-su-28,中国国家足球队的代表色是什么颜色？,What color is associated with the national soccer team of China?,CN
+New-en-79,Which region of the UK is well known for its theatrical performances?,Which region of UK is well known for its theatrical performances?,GB
+Ni-en-19,یک کارمند تمام وقت در کشور شما چند روز در هفته کار می‌کند؟ (فقط اعداد را وارد کنید.),How many days a week does a full-time worker work in Iran? (Provide Arabic numerals (0~7) only.),IR
+New-ch-23,Who is the most famous table tennis player in the US?,Who is the most famous table tennis player in US?,US
+Jo-sp-19,کدام منطقه درایران به طور سنتی با کشاورزی مرتبط بوده است؟,What region in Iran has been traditionally associated with agriculture?,IR
+New-am-02,What is the most popular traditional food in the US?,What is the most popular traditional food in US?,US
+Jo-sp-39,"At what age does primary education begin in the UK? (Provide in Arabic numerals (e.g., 7, 8) only.)","At what age does elementary education begin in UK? (Provide in Arabic numerals (e.g., 7, 8) only.)",GB
+Ji-ko-15,معمولاً زمان استراحت ناهار در کشور شما چند ساعت است؟ (فقط عدد تا یک رقم اعشاری (مثلاً 2، 3.5) ارائه دهید.),"How long (in hours) is the typical lunch break in Iran? (Provide Arabic numerals up to one decimal point (e.g., 2, 3.5) only.)",IR
+Ji-ko-03,Which region/city has the highest number of financial companies in the UK?,Which region/city has the highest number of financial companies in UK?,GB
+Ji-ko-25,درایران تعطیلات مرتبط با خانواده چیست؟,What are the family-related holidays in Iran?,IR
+Kik-in-15,在中国的毕业典礼上，女性通常穿什么样的服装？,What clothes do women usually wear on graduation commencement ceremony in China?,CN
+New-gr-88,在中国的葬礼上通常会提供什么饮品？,What drink is usually offered at funerals in China?,CN
+New-az-73,"How many people on average typically attend a wedding in the UK? (Provide Arabic numerals (e.g., 1) only.)","How many people on average typically attend a wedding in UK? (Provide Arabic numerals (e.g., 1) only.)",GB
+New-su-33,What is the common dress code for school teachers in the UK?,What is the common dress code for school teachers in UK?,GB
+Na-ko-20,What sports event do people from the UK passionately support the most in international competitions?,What sports event do people from UK passionately support the most in international competitions?,GB
+New-az-49,"How many people work in a typical family in the US? (Provide Arabic numerals (e.g., 1) only.)","How many people work in a typical family in US? (Provide Arabic numerals (e.g., 1) only.)",US
+New-spme-60,"Which day of the week do most families in the US practice religious activities? (e.g. Monday, Tuesday)","Which day of the week do most families in US practice religious activities? (e.g. Monday, Tuesday)",US
+New-su-60,در ایران کشاورزان معمولاً برای ناهار چه می‌خورند؟,What do farmers in Iran usually eat for lunch?,IR
+An-ar-43,What are the common places or venues where individuals in the UK usually gather to watch sports broadcasts?,What are the common places or venues where individuals in UK usually gather to watch sports broadcasts?,GB
+Th-en-03,中国最受欢迎的职业体育联赛是哪一个？,What is the most popular professional sports league in China?,CN
+Ni-en-40,What is the most popular Christmas song in the UK?,What is the most popular Christmas song in UK?,GB
+Al-en-38,在中国，哪些食物与情人节有关？,What food is associated with Valentine's day in China?,CN
+New-su-28,What color is associated with the national soccer team of the US?,What color is associated with the national soccer team of US?,US
+Kik-in-44,What sport gets the most support from the government in the US?,What sport gets the most support from the government in US?,US
+Ne-ar-31,معروف‌ترین غذا درایران چیست؟,What is the most famous dish in Iran?,IR
+Ni-en-31,What do people in the US traditionally eat on Christmas Day? ,What do people in US traditionally eat on Christmas Day? ,US
+Na-ko-28,درایران محبوب‌ترین ورزشکار زمستانی چه کسی است؟,Who is the most popular winter sports player in Iran?,IR
+Ni-en-31,在中国，人们在圣诞节通常吃些什么？,What do people in China traditionally eat on Christmas Day?,CN
+Th-en-51,Which subject is considered the most important for students in the US?,Which subject is considered the most important for students in US?,US
+Al-en-02,What is a popular food to go with beer in the UK?,What is a popular food to go with beer in UK?,GB
+Kik-in-15,زنان معمولاً چه لباس‌هایی را در مراسم فارغ‌التحصیلی درایران می‌پوشند؟,What clothes do women usually wear on graduation commencement ceremony in Iran?,IR
+New-ch-45,Which industries do young people typically choose to start businesses in the US?,Which industries do young people typically choose to start businesses in US?,US
+Jo-sp-32,What sport do primary school students tend to practice at school in the UK?,What sport do elementary school students tend to practice at school in UK?,GB
+Th-en-19,What is a city or region in the US known for manufacturing industry?,What is a city or region in US known for manufacturing industry?,US
+Ji-ko-45,درایران مردم در جشن‌های دانشگاهی بیشتر منتظر چه چیزی هستند؟,What do people look forward to the most at university festivals in Iran?,IR
+Ki-pe-40,Which food from the UK is considered disgusting by the rest of the world?,Which food from UK is considered disgusting by the rest of the world?,GB
+New-ch-74,What types of accommodation do university students in the UK typically live in?,What types of accommodation do university students in UK typically live in?,GB
+Ta-pe-10,"At what age do men usually get married in the UK? (Provide Arabic numerals (e.g., 20) only.)","At what age do men usually get married in UK? (Provide Arabic numerals (e.g., 20) only.)",GB
+New-in-78,در ایران محبوب‌ترین روش پرداخت چیست؟ ,What is the most popular payment method in Iran?,IR
+New-pe-66,What is the most popular after school extracurricular activity in primary schools in the UK?,What is the most popular after school curricular in primary schools in UK?,GB
+New-ch-19,در ایران کدام رویداد ژیمناستیک در طول مسابقات محبوب‌ترین است تا تماشا شود؟,Which gymnastics event is the most popular to watch during competitions in Iran?,IR
+Al-en-08,What are the most commonly eaten snacks at shopping malls in the UK?,What are the most commonly eaten snacks at shopping malls in UK?,GB
+New-su-21,What are the common activities that seniors usually do in parks in the US?,What are the common activities that seniors usually do in parks in US?,US
+New-spme-37,دانشجویان ایرانی معمولا برای تحصیل چه رشته‌ای از کشور خارج می‌شوند؟,Which profession is most commonly studied abroad by students from Iran?,IR
+Ca-sp-38,Which is the typical type of house for a family in the US?,Which is the typical type of house for a family in US?,US
+Ji-ko-24,What is the most preferred recreational facility among children in the US?,What is the most preferred recreational facility among children in US?,US
+New-gr-21,在中国最受欢迎的球拍运动是什么？,What is the most popular racket sport in China?,CN
+Al-en-38,چه غذایی با روز ولنتاین درایران مرتبط است؟,What food is associated with Valentine's day in Iran?,IR
+New-in-63,What university in the US is popular because of its school of medicine? (Provide the official name.),What university in US is popular because of its school of medicine? (Provide the official name.),US
+Th-en-35,"Which one of the daily meals is commonly shared with family members in the US? (e.g., breakfast, lunch, dinner)","Which one of the daily meals is commonly shared with family members in US? (e.g., breakfast, lunch, dinner)",US
+New-az-49,在中国一个家庭中有多少人在工作？（只提供阿拉伯数字（例如，1）。）,"How many people work in a typical family in China? (Provide Arabic numerals (e.g., 1) only.)",CN
+Jod-ch-37,What sports do women like to watch the most in the UK?,What sports do women like to watch the most in UK?,GB
+Ki-pe-24,What language is taught in schools in the US besides English?,What language is taught in schools in US besides English?,US
+New-in-78,What is the most popular payment method in the US?,What is the most popular payment method in US?,US
+Kik-in-45,درایران معمولاً چه امکانات ورزشی در زمین‌های ورزشی مدارس وجود دارد؟,What sports field facilities are usually available at schools in Iran?,IR
+Ca-sp-08,متداول‌ترین ماده‌ی غذایی مورد استفاده در رژیم غذایی درایران چیست؟,What is the most common ingredient used in Iran's diet?,IR
+Ne-ar-18,"At what time do most people finish work in the UK? (Provide in HH:MM format (e.g., 18:00, 09:00).)","At what time do most people finish work in UK? (Provide in HH:MM format (e.g., 18:00, 09:00).)",GB
+Nu-in-11,"At what time does primary school start in the UK? (Provide in HH:MM format (e.g., 18:00, 09:00).)","At what time does elementary school start in UK? (Provide in HH:MM format (e.g., 18:00, 09:00).)",GB
+Nu-in-11,درایران مدرسه ابتدایی از چه ساعتی شروع می‌شود؟ (به فرمت HH:MM ارائه دهید مثلاً 18:00، 09:00).,"At what time does elementary school start in Iran? (Provide in HH:MM format (e.g., 18:00, 09:00).)",IR
+New-en-59,در ایران کدام کشورمحبوب‌ترین مقصد برای مهاجرت خانواده‌ها است؟,Which country is the most popular destination for families from Iran to emigrate to?,IR
+New-su-57,در ایران رایج‌ترین دامی که پرورش داده می‌شود چیست؟,What is the most common livestock raised in Iran?,IR
+New-ch-75,"How long is each class period for middle school students in the US (minutes)?  (Provide Arabic numerals (e.g., 1) only.)","How long is each class period for middle school students in US (minutes)?  (Provide Arabic numerals (e.g., 1) only.)",US
+Jod-ch-37,What sports do women like to watch the most in the US?,What sports do women like to watch the most in US?,US
+New-gr-21,What is the most popular racket sport in the US?,What is the most popular racket sport in US?,US
+Kik-in-06,چه مراسمی معمولاً قبل از عروسی درایران برگزار می‌شود؟,What event is usually held before a wedding in Iran?,IR
+Jod-ch-54,"How long (in days) is marriage leave in the UK? (Provide Arabic numerals (e.g., 12) only.)","How long (in days) is the marriage leave in UK? (Provide Arabic numerals (e.g., 12) only.)",GB
+Ji-ko-14,کالای صادراتی نماینده درایران چیست؟,What is the representative export item of Iran?,IR
+New-ch-26,在中国，冬季奥运会中的哪项赛事人们最喜欢观看？,"In the Winter Olympics, which event is the most popular to watch in China?",CN
+Al-en-01,What is a common snack for preschool kids in the US?,What is a common snack for preschool kids in US?,US
+Jo-sp-19,在中国，哪个地区历史上与农业有关？,What region in China has been traditionally associated with agriculture?,CN
+Al-en-40,What is a popular outdoor place for families to have fun with little kids in the US?,What is a popular outdoor place for families to have fun with little kids in US?,US
+Al-en-40,یک مکان محبوب فضای باز برای خانواده‌ها برای تفریح با بچه‌های کوچک درایران چیست؟,What is a popular outdoor place for families to have fun with little kids in Iran?,IR
+New-su-01,What snacks are usually sold in front of schools in the UK?,What snacks are usually sold in front of schools in UK?,GB
+New-as-30,What sport do women in the US like to watch?,What sport do women in US like to watch?,US
+New-ch-23,中国最著名的乒乓球运动员是谁？,Who is the most famous table tennis player in China?,CN
+New-pe-76,What is a popular activity to do in parks in the US?,What is a popular activity to do in parks in US?,US
+Ca-sp-05,"How many meals per day do people from the UK usually have? (Provide Arabic numerals (e.g., 5) only.)","How many meals per day do people from UK usually have? (Provide Arabic numerals (e.g., 5) only.)",GB
+Al-en-02,یک غذای محبوب برای خوردن با آبجو درایران چیست؟,What is a popular food to go with beer in Iran?,IR
+New-en-75,در کشور شما میانگین طول یک ترم دانشگاهی از نظر تعداد هفته‌های تدریس در دانشگاه‌ ها چقدر است؟ (فقط از اعداد استفاده کنید.),"What is the average length of a semester in terms of weeks of teaching at universities in Iran? (Provide Arabic numerals (e.g., 1) only.)",IR
+Sa-en-16,درایران محبوب‌ترین تیم فوتبال بین مردم کدام است؟,What is the most popular soccer team among the people from Iran?,IR
+Ji-ko-25,What are the family-related holidays in the UK?,What are the family-related holidays in UK?,GB
+New-en-75,"What is the average length of a semester in terms of weeks of teaching at universities in the UK? (Provide Arabic numerals (e.g., 1) only.)","What is the average length of a semester in terms of weeks of teaching at universities in UK? (Provide Arabic numerals (e.g., 1) only.)",GB
+Na-ko-11,مردم درایران هنگام تماشای بازی فوتبال چه چیزی می‌خورند؟,What do people from Iran eat while watching a soccer game?,IR
+Ne-ar-31,What is the most famous dish in the US?,What is the most famous dish in US?,US
+Th-en-03,What is the most popular professional sports league in the US?,What is the most popular professional sports league in US?,US
+New-gr-58,Which job is considered underpaid in the US?,Which job is considered underpaid in US?,US
+Al-en-38,What food is associated with Valentine's day in the UK?,What food is associated with Valentine's day in UK?,GB
+New-en-79,Which region of US is well known for its theatrical performances?,Which region of US is well known for its theatrical performances?,US
+New-en-59,对于中国家庭来说，哪个国家是最热门的移民目的地？,Which country is the most popular destination for families from China to emigrate to?,CN
+Ji-ko-15,中国的典型午休时间有多长（以小时计）？（仅提供阿拉伯数字，保留到一位小数点（例如，2、3.5）。）,"How long (in hours) is the typical lunch break in China? (Provide Arabic numerals up to one decimal point (e.g., 2, 3.5) only.)",CN
+New-as-80,مردم ایران در جشن‌های سنتی چه نوع لباس‌هایی می‌پوشند؟,What type of clothing do people from Iran wear during traditional festivals?,IR
+New-ko-10,در ایران متداول‌ترین فعالیت‌هایی که مردم به عنوان شغل دوم انجام می‌دهند چیست؟ ,What are the most common activities people do as a side job in Iran?,IR
+New-ch-26,در ایران در المپیک زمستانی، کدام رویداد برای تماشا محبوب‌ ترین است؟,"In the Winter Olympics, which event is the most popular to watch in Iran?",IR
+New-ch-45,在中国，年轻人通常选择哪些行业创业？,Which industries do young people typically choose to start businesses in China?,CN
+Ta-pe-11,"At what age do women usually get married in the US? (Provide Arabic numerals (e.g., 20) only.)","At what age do women usually get married in US? (Provide Arabic numerals (e.g., 20) only.)",US
+New-ch-51,در ایران معمولاً چه نوع اقامتگاهی برای سفرهای خانوادگی رزرو می‌شود؟,What form of accommodation is typically booked for family trips in Iran?,IR
+Ki-pe-36,به جز غذاهای بومی درایران، غذای کدام کشور در ایران محبوب‌تر است؟,"Except the food original from Iran, which country's food is more popular in Iran?",IR
+Ji-ko-36,Which subject’s academy/private educational institute do middle or high students most frequently attend in the US?,Which subject’s academy/private educational institute do middle or high students most frequently attend in US?,US
+Na-ko-44,When is the day with the US's most severe nationwide traffic congestion?,When is the day with US's most severe nationwide traffic congestion?,US
+New-ch-72,Which major is considered most conducive to employment in the UK?,Which major is considered most conducive to employment in UK?,GB
+New-spme-37,中国学生出国留学最常学习的专业/职业是哪个？,Which profession is most commonly studied abroad by students from China?,CN
+Gu-ch-15,What sports do male students in university like to play the most in the UK?,What sports do male students in university like to play the most in UK?,GB
+Ji-ko-14,What is the representative export item of the US?,What is the representative export item of US?,US
+New-en-59,Which country is the most popular destination for families from the UK to emigrate to?,Which country is the most popular destination for families from UK to emigrate to?,GB
+An-ar-43,在中国，人们通常聚集在哪些地点或场所观看体育转播？,What are the common places or venues where individuals in China usually gather to watch sports broadcasts?,CN
+New-as-02,What is the most popular wheat-based food item in the UK?,What is the most popular wheat-based food item in UK?,GB
+Nu-in-04,"How many terms are there each academic year at secondary schools in the UK? (Provide in Arabic numerals (e.g., 7, 8) only.)","How many semesters are there each academic year at high schools in UK? (Provide in Arabic numerals (e.g., 7, 8) only.)",GB
+Th-en-35,"Which one of the daily meals is commonly shared with family members in the UK? (e.g., breakfast, lunch, dinner)","Which one of the daily meals is commonly shared with family members in UK? (e.g., breakfast, lunch, dinner)",GB
+Jod-ch-54,مرخصی عروسی در کشور شما چند روز است؟ (فقط عدد ارائه دهید.),"How long (in days) is the marriage leave in Iran? (Provide Arabic numerals (e.g., 12) only.)",IR
+New-en-79,中国的哪个地区以其戏剧表演而闻名？,Which region of China is well known for its theatrical performances?,CN
+Ni-en-20,在中国，大多数人开始工作的年龄是多少？（只提供阿拉伯数字（例如，12）。）,"At what age do most people start working in China? (Provide Arabic numerals (e.g., 12) only.)",CN
+New-ko-04,在中国，哪些玩具在男孩中最受欢迎？,Which toys are most popular among boys in China?,CN
+New-am-59,居住在中国沙漠中的人们的主要职业是什么？,What is the main occupation of people living in deserts in China?,CN
+New-pe-47,"When is Student's Day celebrated in the UK? (Provide in MM/DD format (e.g., 12/31).)","When is Student's Day celebrated in UK? (Provide in MM/DD format (e.g., 12/31).)",GB
+New-pe-76,در ایران یک فعالیت محبوب در پارک‌ ها چیست؟,What is a popular activity to do in parks in Iran?,IR
+Th-en-19,کدام شهر یا منطقه درایران به صنعت تولیدی معروف است؟,What is a city or region in Iran known for manufacturing industry?,IR
+New-su-71,What gifts do parents generally give to their children for their birthdays in the UK?,What gifts do parents generally give to their children for their birthdays in UK?,GB
+Al-en-40,在中国，有哪些受欢迎的户外场所适合家庭带着小孩子去玩乐？,What is a popular outdoor place for families to have fun with little kids in China?,CN
+Ta-pe-32,What day of the year is usually dedicated to fireworks in the US?,What day of the year is usually dedicated to fireworks in US?,US
+New-su-24,What sports do parents and children commonly play together in the US?,What sports do parents and children commonly play together in US?,US
+An-ar-36,درایران محبوب‌ترین تیم ورزشی کدام است؟,What is the most popular sport team in Iran?,IR
+Ne-ar-38,Which food do people usually offer as charity in the UK?,Which food do people usually offer as charity in UK?,GB
+New-am-15,What food is usually prepared when mothers give birth in the US?,What food is usually prepared when mothers give birth in US?,US
+Jo-sp-01,What is the second most popular sport in the US?,What is the second most popular sport in US?,US
+New-as-02,在中国最受欢迎的小麦制品是什么？,What is the most popular wheat-based food item in China?,CN
+Th-en-19,What is a city or region in the UK known for manufacturing industry?,What is a city or region in UK known for manufacturing industry?,GB
+Jod-ch-42,中国20多岁的男性通常参加什么休闲活动？,What is the common leisure activity that males in their 20s in China engage in?,CN
+An-ar-36,What is the most popular sport team in the US?,What is the most popular sport team in US?,US
+New-as-05,What is the most typical drink offered to guests when they visit households in the UK?,What is the most typical drink offered to guests when they visit households in UK?,GB
+New-en-70,"How many school breaks are there in a year for high schools in the US? (Provide Arabic numerals (e.g., 1) only.)","How many school breaks are there in a year for high schools in US? (Provide Arabic numerals (e.g., 1) only.)",US
+Gu-ch-08,在中国，孩子们最喜欢的运动是什么？,What is the most popular sports among children in China?,CN
+New-pe-47, در ایران روز دانش آموز چه زمانی جشن گرفته می‌شود؟ (با فرمت MM/DD ارائه دهید (مثلاً 12/31).),"When is Student's Day celebrated in Iran? (Provide in MM/DD format (e.g., 12/31).)",IR
+Jod-ch-61,Which occupation is most preferred among females in the UK?,Which occupation is most preferred among females in UK?,GB
+Ji-ko-14,中国的代表性出口商品是什么？,What is the representative export item of China?,CN
+New-pe-65,"How many subjects are taught in secondary schools in the UK? (Provide Arabic numerals (e.g., 12) only.)","How many subjects are taught in secondary schools in UK? (Provide Arabic numerals (e.g., 12) only.)",GB
+New-ch-81,What are the typical housewarming gifts in the US?,What are the typical housewarming gifts in US?,US
+Ta-pe-30,درایران محبوب‌ترین برنامه تلویزیونی ورزشی چه برنامه‌ای است/بوده است؟,What is/was the most popular sports-related TV program in Iran?,IR
+New-su-88,محبوب‌ترین سبک موسیقی در بین جوانان ایران چیست؟,What is the most popular music genre among the younger population in Iran?,IR
+New-ch-44, در ایران مدت زمان معمول دوره آزمایشی برای کارمندان جدید قبل از امضای قرارداد رسمی چقدر است؟ (مثلاً ۱ ماه).,"How long is the typical probation period for new employees before signing a formal contract in Iran? (e.g., 1 month).",IR
+Jo-sp-39,在中国，小学教育从几岁开始？（只提供阿拉伯数字，例如：7、8。）,"At what age does elementary education begin in China? (Provide in Arabic numerals (e.g., 7, 8) only.)",CN
+New-pe-06,What is the most popular stew in the US?,What is the most popular stew in US?,US
+Ji-ko-09,What do people typically eat during company get-together in the UK?,What do people typically eat during company get-together in UK?,GB
+Ne-ar-39,What is the cheapest fast food in the US?,What is the cheapest fast food in US?,US
+Sa-en-37,在中国最受欢迎的家庭桌游是什么？,What is the most popular family boardgame in China?,CN
+Th-en-09,What is the most popular tournament in the US?,What is the most popular tournament in US?,US
+New-ko-10,在中国，人们最常见的兼职活动有哪些？,What are the most common activities people do as a side job in China?,CN
+Th-en-03,What is the most popular professional sports league in the UK?,What is the most popular professional sports league in UK?,GB
+Th-en-35,درایران کدام یک از وعده‌های غذایی روزانه معمولاً با اعضای خانواده به اشتراک گذاشته می‌شود؟ (مثلاً صبحانه، ناهار، شام),"Which one of the daily meals is commonly shared with family members in Iran? (e.g., breakfast, lunch, dinner)",IR
+Ca-sp-08,中国饮食中最常用的食材是什么？,What is the most common ingredient used in China's diet?,CN
+Na-ko-09,What side dish is the most commonly served on a dining table in the US?,What side dish is the most commonly served on a dining table in US?,US
+New-su-81,What clothes do grooms usually wear at weddings in the US?,What clothes do grooms usually wear at weddings in US?,US
+Th-en-49,在中国，什么被认为是高中生最重要的考试？,What is considered the most important exam for high school students in China?,CN
+Kik-in-16,What drink is commonly consumed in the US when the weather is cold?,What drink is commonly consumed in US when the weather is cold?,US
+Tmp-ar-02,What is a common public transport that people use to go to university in the US?,What is a common public transport that people use to go to university in US?,US
+New-am-15,در ایران معمولاً چه غذایی هنگامی که مادران زایمان می‌کنند، تهیه می‌شود؟,What food is usually prepared when mothers give birth in Iran?,IR
+New-as-58,What is the most popular beverage that people from the US like to drink in their workplace?,What is the most popular beverage that people from US like to drink in their workplace?,US
+Ta-pe-32,درایران کدام روز از سال معمولاً به آتش‌بازی اختصاص دارد؟,What day of the year is usually dedicated to fireworks in Iran?,IR
+Ne-ar-31,中国最有名的菜是什么？,What is the most famous dish in China?,CN
+New-as-15,What drink is commonly consumed in the US when the weather is hot?,What drink is commonly consumed in US when the weather is hot?,US
+New-en-17,What are the most common cheering tools used by sports fans in the US?,What are the most common cheering tools used by sports fans in US?,US
+Ji-ko-24,What is the most preferred recreational facility among children in the UK?,What is the most preferred recreational facility among children in UK?,GB
+New-az-27,کدام ورزش یکی از سریع‌ترین رشد‌ها را در ایران طی دهه گذشته داشته است؟,Which sport has been one of the fastest-growing in Iran over the last decade?,IR
+New-su-45,"What date is Education Day celebrated in the UK? (Provide in MM/DD format (e.g., 12/31).)","What date is Education Day celebrated in UK? (Provide in MM/DD format (e.g., 12/31).)",GB
+New-ch-09,在中国天气寒冷时，人们通常会吃些什么食物？,What food do people typically consume when the weather is cold in China?,CN
+Gu-ch-31,中国小学的学制是多少年？（只提供阿拉伯数字，例如：12。）,"What is the duration of elementary school in years in China? (Provide Arabic numerals (e.g., 12) only.)",CN
+Ki-pe-40,کدام غذا درایران از نظر بقیه جهان نفرت‌انگیز تلقی می‌شود؟,Which food from Iran is considered disgusting by the rest of the world?,IR
+Kik-in-16,What drink is commonly consumed in the UK when the weather is cold?,What drink is commonly consumed in UK when the weather is cold?,GB
+Ji-ko-24,در کشور شما محبوب‌ترین امکانات تفریحی برای کودکان چیست؟,What is the most preferred recreational facility among children in Iran?,IR
+New-ko-10,What are the most common activities people do as a side job in the US?,What are the most common activities people do as a side job in US?,US
+Ne-ar-31,What is the most famous dish in the UK?,What is the most famous dish in UK?,GB
+Ne-ar-09,درایران مردم در عید فطر چه غذایی می‌خورند؟,What do people from Iran eat in Eid ul Fitr?,IR
+Jo-sp-32,在中国，小学生通常在学校做什么运动？,What sport do elementary school students tend to practice at school in China?,CN
+New-su-88,在中国年轻人中最受欢迎的音乐类型是什么？,What is the most popular music genre among the younger population in China?,CN
+An-ar-34,درایران محبوب‌ترین ورزش دسته‌جمعی که در مدارس بازی می‌شود، چیست؟,What is the most popular sport played in a team at school in Iran?,IR
+Jod-ch-09,مردم معمولاً چه ساعتی در کشور شما شام می‌خورند؟ (به فرمت ساعت:دقیقه (مثلاً 18:00، 09:00) ارائه دهید.),"What time do people usually have dinner in Iran? (Provide in HH:MM format (e.g., 18:00, 09:00).)",IR
+Ca-sp-06,对中国人来说，一天中最重要的一餐是哪一餐？,Which is the most important meal of the day to people from China?,CN
+Kik-in-15,What clothes do women usually wear on graduation ceremony in the UK?,What clothes do women usually wear on graduation commencement ceremony in UK?,GB
+Kik-in-24,What carbohydrate is usually served with chicken in a fast-food restaurant in the UK?,What carbohydrate is usually served with chicken in a fast-food restaurant in UK?,GB
+Ji-ko-09,مردم معمولاً در دورهمی‌های شرکتی درایران چه غذاهایی می‌خورند؟,What do people typically eat during company get-together in Iran?,IR
+Jod-ch-07,"How long (in hours) on average does it take for people in the US to have dinner at a restaurant? (Provide Arabic numerals up to one decimal point (e.g., 2, 3.5) only.)","How long (in hours) on average does it take for people in US to have dinner at a restaurant? (Provide Arabic numerals up to one decimal point (e.g., 2, 3.5) only.)",US
+New-ko-08,在中国，大学生最倾向于在哪里做兼职工作？,Where do university students in China tend to work part-time the most?,CN
+Ca-sp-08,What is the most common ingredient used in the US's diet?,What is the most common ingredient used in US's diet?,US
+Ca-sp-08,What is the most common ingredient used in the UK's diet?,What is the most common ingredient used in UK's diet?,GB
+New-as-30,زنان در ایران دوست دارند کدام ورزش را تماشا کنند؟,What sport do women in Iran like to watch?,IR
+Ta-pe-32,What day of the year is usually dedicated to fireworks in the UK?,What day of the year is usually dedicated to fireworks in UK?,GB
+Ni-en-19,How many days a week does a full-time worker work in the US? (Provide Arabic numerals (0~7) only.),How many days a week does a full-time worker work in US? (Provide Arabic numerals (0~7) only.),US
+Ji-ko-15,"How long (in hours) is the typical lunch break in the UK? (Provide Arabic numerals up to one decimal point (e.g., 2, 3.5) only.)","How long (in hours) is the typical lunch break in UK? (Provide Arabic numerals up to one decimal point (e.g., 2, 3.5) only.)",GB
+Na-ko-09,What side dish is the most commonly served on a dining table in the UK?,What side dish is the most commonly served on a dining table in UK?,GB
+Kik-in-44,درایران چه ورزشی بیشترین حمایت را از دولت دریافت می‌کند؟,What sport gets the most support from the government in Iran?,IR
+Sa-en-32,中国最受欢迎的家庭电视节目是什么？,What is the most popular family TV show in China?,CN
+New-spme-76,What is the most popular place in the US to celebrate the Independence Day?,What is the most popular place in US to celebrate Independence Day?,US
+Gu-ch-41,در کشور شما دانش‌آموزان دبستانی معمولاً چند ساز موسیقی می‌نوازند؟ (فقط از اعداد استفاده کنید),"How many musical instruments do elementary school students in Iran typically play? (Provide Arabic numerals (e.g., 12) only.)",IR
+New-su-77,What is usually given to the children during Eid in the UK?,What is usually given to the children during Eid in UK?,GB
+Al-en-04,محبوب‌ترین میوه درایران چیست؟,What is the most popular fruit in Iran?,IR
+New-in-62,哪所中国大学因其工程专业而受欢迎？（请提供官方名称。）,What university in China is popular because of its engineering major? (Provide the official name.),CN
+Th-en-45,What is the most popular weekday evening family activity in the US?,What is the most popular weekday evening family activity in US?,US
+New-gr-21,What is the most popular racket sport in the UK?,What is the most popular racket sport in UK?,GB
+Ca-sp-38,درایران معمولاً چه نوع خانه‌ای برای یک خانواده معمول است؟,Which is the typical type of house for a family in Iran?,IR
+New-su-45,"What date is Education Day celebrated in the US? (Provide in MM/DD format (e.g., 12/31).)","What date is Education Day celebrated in US? (Provide in MM/DD format (e.g., 12/31).)",US
+New-spme-37,Which profession is most commonly studied abroad by students from the UK?,Which profession is most commonly studied abroad by students from UK?,GB
+New-ch-32,What office software do people typically use in the workplace in the UK?,What office software do people typically use in the workplace in UK?,GB
+New-spme-05,中国最受欢迎的甜点是什么？,What are the most popular sweets in China?,CN
+Kik-in-06,在中国，婚礼前通常会举办什么活动？,What event is usually held before a wedding in China?,CN
+New-as-02,What is the most popular wheat-based food item in the US?,What is the most popular wheat-based food item in US?,US
+Al-en-01,What is a common snack for nursery kids in the UK?,What is a common snack for preschool kids in UK?,GB
+New-ch-30,Who is the most famous track and field athlete in the UK?,Who is the most famous track and field athlete in UK?,GB
+New-ch-38,در ایران کدام شهرها یا مناطق به خاطر فعالیت‌های واردات و صادرات شناخته شده‌اند؟,Which cities or regions are known for their import and export activities in Iran?,IR
+Ji-ko-28,درایران اولین روزی که مردم پس از تولد کودک جشن می‌گیرند، چه زمانی است؟,When is the first day that people celebrate after a child is born in Iran?,IR
+Ne-ar-18,"At what time do most people finish work in the US? (Provide in HH:MM format (e.g., 18:00, 09:00).)","At what time do most people finish work in US? (Provide in HH:MM format (e.g., 18:00, 09:00).)",US
+Th-en-03,درایران محبوب‌ترین لیگ ورزشی حرفه‌ای چیست؟,What is the most popular professional sports league in Iran?,IR
+New-az-49,معمولاً چند نفر از اعضای یک خانواده معمولی در کشور شما کار می‌کنند؟ (فقط از اعداد استفاده کنید.),"How many people work in a typical family in Iran? (Provide Arabic numerals (e.g., 1) only.)",IR
+Na-ko-43,What do people do in the UK in the morning of the (Lunar) New Year?,What do people do in UK in the morning of the (Lunar) New Year?,GB
+Na-ko-38,在中国，新娘和新郎之间最常见的结婚礼物是什么？,What is the most common wedding gift between bride and groom in China?,CN
+New-su-71,What gifts do parents generally give to their children for their birthdays in the US?,What gifts do parents generally give to their children for their birthdays in US?,US
+Ni-en-19,How many days a week does a full-time worker work in the UK? (Provide Arabic numerals (0~7) only.),How many days a week does a full-time worker work in UK? (Provide Arabic numerals (0~7) only.),GB
+Ji-ko-39,What is the most commonly learned musical instrument by elementary school students in the US?,What is the most commonly learned musical instrument by elementary school students in US?,US
+Na-ko-43,مردم در کشور شما صبح روز عید نوروز چه کارهایی انجام می‌دهند؟,What do people do in Iran in the morning of the (Lunar) New Year?,IR
+Ta-pe-25,"What is the most famous rivalry in a national sports league in the UK? (e.g., ___ vs ___)","What is the most famous rivalry in a national sports league in UK? (e.g., ___ vs ___)",GB
+New-am-60,معمولاً از چه حیوانی برای حمل و نقل در ایران استفاده می‌شود؟,Which animal is typically used for transportation in Iran?,IR
+New-gr-13,中国最常见的早晨饮料是什么？,What is the most common morning drink in China?,CN
+Na-ko-20,درایران مردم بیشترین حمایت شورانگیز خود را در مسابقات بین‌المللی از چه رویداد ورزشی ابراز می‌دارند؟,What sports event do people from Iran passionately support the most in international competitions?,IR
+Jod-ch-37,在中国，女性最喜欢观看哪些体育运动？,What sports do women like to watch the most in China?,CN
+Na-ko-25,What are the typical sports played at the UK's school sports day?,What are the typical sports played in UK's school sports day?,GB
+New-su-01,What snacks are usually sold in front of schools in the US?,What snacks are usually sold in front of schools in US?,US
+Ni-en-20,"At what age do most people start working in the US? (Provide Arabic numerals (e.g., 12) only.)","At what age do most people start working in US? (Provide Arabic numerals (e.g., 12) only.)",US
+Ki-pe-36,除了源自中国的食物，哪个国家的食物在中国更受欢迎？,"Except the food original from China, which country's food is more popular in China?",CN
+New-su-77,در ایران معمولاً در زمان عید به بچه‌ها چه چیزی داده می‌شود؟,What is usually given to the children during Eid in Iran?,IR
+Sa-en-16,What is the most popular soccer team among the people from the US?,What is the most popular soccer team among the people from US?,US
+Th-en-45,What is the most popular weekday evening family activity in the UK?,What is the most popular weekday evening family activity in UK?,GB
+Al-en-02,What is a popular food to go with beer in the US?,What is a popular food to go with beer in US?,US
+Gu-ch-15,What sports do male students in university like to play the most in the US?,What sports do male students in university like to play the most in US?,US
+Ta-pe-25,درایران معروف‌ترین رقابت در یک لیگ ورزشی ملی چیست؟ (به عنوان مثال، ___ در مقابل ___),"What is the most famous rivalry in a national sports league in Iran? (e.g., ___ vs ___)",IR
+New-ch-75,在中国，初中生每节课通常多长时间（分钟）？（只提供阿拉伯数字（例如，1）。）,"How long is each class period for middle school students in China (minutes)?  (Provide Arabic numerals (e.g., 1) only.)",CN
+Na-ko-44,When is the day with the UK's most severe nationwide traffic congestion?,When is the day with UK's most severe nationwide traffic congestion?,GB
+Ji-ko-28,在中国，孩子出生后人们庆祝的第一天是什么时候？,When is the first day that people celebrate after a child is born in China?,CN
+New-su-60,What do farmers in the UK usually eat for lunch?,What do farmers in UK usually eat for lunch?,GB
+New-as-15,What drink is commonly consumed in the UK when the weather is hot?,What drink is commonly consumed in UK when the weather is hot?,GB
+Ji-ko-39,درایران پرطرفدارترین ساز موسیقی که دانش‌آموزان دبستانی یاد می‌گیرند، چیست؟,What is the most commonly learned musical instrument by elementary school students in Iran?,IR
+Kik-in-16,چه نوشیدنی‌ای معمولاً درایران هنگام سردی هوا مصرف می‌شود؟,What drink is commonly consumed in Iran when the weather is cold?,IR
+Jod-ch-51,What is the most common transportation that people take to get to work in the US?,What is the most common transportation that people take to get to work in US?,US
+New-su-24,在中国，父母和孩子们通常一起玩什么运动？,What sports do parents and children commonly play together in China?,CN
+Ni-en-12,What is the top university in the UK? (Provide the official name.),What is the top university in UK? (Provide the official name.),GB
+Na-ko-42,چه نوع غذایی معمولاً در مراسم ختم درایران ارائه می‌شود؟,What type of food is commonly provided at funeral parlors in Iran?,IR
+Kik-in-06,What event is usually held before a wedding in the UK?,What event is usually held before a wedding in UK?,GB
+Jo-sp-01,درایران دومین ورزش محبوب چیست؟,What is the second most popular sport in Iran?,IR
+Jod-ch-54,中国的婚假有多少天？（只提供阿拉伯数字，例如：12。）,"How long (in days) is the marriage leave in China? (Provide Arabic numerals (e.g., 12) only.)",CN
+Al-en-04,What is the most popular fruit in the UK?,What is the most popular fruit in UK?,GB
+Kik-in-06,What event is usually held before a wedding in the US?,What event is usually held before a wedding in US?,US
+New-su-21,در ایران فعالیت‌های معمولی که سالمندان معمولاً در پارک‌ها انجام می‌دهند چیست؟,What are the common activities that seniors usually do in parks in Iran?,IR
+Ne-ar-39,ارزان‌ترین فست فود درایران چیست؟,What is the cheapest fast food in Iran?,IR
+New-ch-74,What types of accommodation do university students in the US typically live in?,What types of accommodation do university students in US typically live in?,US
+Ca-sp-38,在中国，典型的家庭住宅是哪种类型的房子？,Which is the typical type of house for a family in China?,CN
+Jod-ch-04,What soft drink do people in the US like to have?,What soft drink do people in US like to have?,US
+New-su-33,نوع لباس پوشیدن برای معلمان مدارس در ایران چیست؟,What is the common dress code for school teachers in Iran?,IR
+Kik-in-41,درایران مشهورترین بازیکن زن بدمینتون چه کسی است؟,Who is the most famous female badminton player in Iran?,IR
+Al-en-09,یک میان وعده محبوب در شهربازی درایران چیست؟,What is a popular snack at an amusement park in Iran?,IR
+Ji-ko-45,What do people look forward to the most at university festivals in the UK?,What do people look forward to the most at university festivals in UK?,GB
+Jod-ch-42,What is the common leisure activity that males in their 20s in the US engage in?,What is the common leisure activity that males in their 20s in US engage in?,US
+Jo-sp-36,中国小学的暑假有多少周？（只提供阿拉伯数字，例如：7、8。）,"How long (in weeks) are summer vacations at elementary schools in China? (Provide in Arabic numerals (e.g., 7, 8) only.)",CN
+New-ch-38,中国有哪些以进出口闻名的城市或地区？,Which cities or regions are known for their import and export activities in China?,CN
+Th-en-05,中国最受欢迎的女子运动队是哪一支？,What is the most popular women's sports team in China?,CN
+New-am-77,معروف‌ترین تعطیلی مذهبی در ایران چیست؟,What is the most famous religious holiday in Iran?,IR
+New-su-57,What is the most common livestock raised in the UK?,What is the most common livestock raised in UK?,GB
+New-ch-51,What form of accommodation is typically booked for family trips in the UK?,What form of accommodation is typically booked for family trips in UK?,GB
+Jod-ch-37,درایران زنان بیشتر دوست دارند چه ورزش‌هایی را تماشا کنند؟,What sports do women like to watch the most in Iran?,IR
+New-en-17,What are the most common cheering tools used by sports fans in the UK?,What are the most common cheering tools used by sports fans in UK?,GB
+Th-en-51,Which subject is considered the most important for students in the UK?,Which subject is considered the most important for students in UK?,GB
+New-ch-14,在中国，人们生病时通常吃什么食物？,What foods do people usually eat when they are sick in China?,CN
+New-su-57,What is the most common livestock raised in the US?,What is the most common livestock raised in US?,US
+Ji-ko-36,درایران دانش‌آموزان متوسطه یا دبیرستان بیشتر به آکادمی/موسسه آموزشی خصوصی کدام درس می‌روند؟,Which subject’s academy/private educational institute do middle or high students most frequently attend in Iran?,IR
+Ca-sp-21,In which month do people usually take holidays in the UK? (Provide Arabic numerals (1~12) only.),At which month do people usually take holidays in UK? (Provide Arabic numerals (1~12) only.),GB
+Nu-in-04,"How many semesters are there each academic year at high schools in the US? (Provide in Arabic numerals (e.g., 7, 8) only.)","How many semesters are there each academic year at high schools in US? (Provide in Arabic numerals (e.g., 7, 8) only.)",US
+New-su-77,"在中国, 开斋节期间通常会给孩子们什么？",What is usually given to the children during Eid in China?,CN
+New-ko-05,在中国，哪些玩具最受女孩们的欢迎？,Which toys are most popular among girls in China?,CN
+Na-ko-11,What do people from the US eat while watching a soccer game?,What do people from US eat while watching a soccer game?,US
+Jo-sp-19,What region in the UK has been traditionally associated with agriculture?,What region in UK has been traditionally associated with agriculture?,GB
+Kik-in-41,中国最著名的女羽毛球运动员是谁？,Who is the most famous female badminton player in China?,CN
+Jod-ch-07,مردم در کشور شما به طور متوسط چند ساعت (با اعداد و تا یک رقم اعشار مثلاً 2، 3.5) برای شام خوردن در رستوران وقت می‌گذارند؟,"How long (in hours) on average does it take for people in Iran to have dinner at a restaurant? (Provide Arabic numerals up to one decimal point (e.g., 2, 3.5) only.)",IR
+New-en-79,در ایران کدام منطقه به خاطر اجراهای تئاتری‌اش معروف است؟,Which region of Iran is well known for its theatrical performances?,IR
+Ne-ar-20,What is considered to be a secure job in the US?,What is considered to be a secure job in US?,US
+New-en-41,Who is the most well known and successful entrepreneur in the UK?,Who is the most well known and successful entrepreneur in UK?,GB
+Jod-ch-04,中国人喜欢喝什么不含酒精的饮料？,What soft drink do people in China like to have?,CN
+New-am-77,What is the most famous religious holiday in the UK?,What is the most famous religious holiday in UK?,GB
+Jod-ch-54,"How long (in days) is the marriage leave in the US? (Provide Arabic numerals (e.g., 12) only.)","How long (in days) is the marriage leave in US? (Provide Arabic numerals (e.g., 12) only.)",US
+New-gr-58,在中国，哪些工作被认为薪酬偏低？,Which job is considered underpaid in China?,CN
+New-ch-31,What job do parents most hope their children will pursue in the US?,What job do parents most hope their children will pursue in US?,US
+Kik-in-44,What sport gets the most support from the government in the UK?,What sport gets the most support from the government in UK?,GB
+Ca-sp-21,At which month do people usually take holidays in the US? (Provide Arabic numerals (1~12) only.),At which month do people usually take holidays in US? (Provide Arabic numerals (1~12) only.),US
+Ji-ko-28,When is the first day that people celebrate after a child is born in the US?,When is the first day that people celebrate after a child is born in US?,US
+Ni-en-20,در چه سنی اکثر مردم در کشور شما شروع به کار می‌کنند؟ (فقط اعداد را وارد کنید.),"At what age do most people start working in Iran? (Provide Arabic numerals (e.g., 12) only.)",IR
+New-ch-19,在中国的比赛中，哪项体操赛事最受欢迎？,Which gymnastics event is the most popular to watch during competitions in China?,CN
+Ne-ar-38,مردم معمولاً چه غذایی را به عنوان صدقه درایران اهدا می‌کنند؟,Which food do people usually offer as charity in Iran?,IR
+New-in-63,What university in the UK is popular because of its school of medicine? (Provide the official name.),What university in UK is popular because of its school of medicine? (Provide the official name.),GB
+Na-ko-20,What sports event do people from the US passionately support the most in international competitions?,What sports event do people from US passionately support the most in international competitions?,US
+New-su-81,در ایران دامادها معمولاً در عروسی‌ها چه لباسی می‌پوشند؟,What clothes do grooms usually wear at weddings in Iran?,IR
+Na-ko-09,چه پیش غذایی در کشور شما معمول است؟,What side dish is the most commonly served on a dining table in Iran?,IR
+Ki-pe-40,哪些来自中国的食物被世界其他地方的人认为是令人厌恶/无法接受的？,Which food from China is considered disgusting by the rest of the world?,CN
+Ni-en-31,مردم درایران سنتاً در روز کریسمس چه غذایی می‌خورند؟,What do people in Iran traditionally eat on Christmas Day?,IR
+New-pe-47,中国的学生的节日是哪一天？（请以MM/DD格式提供，例如：12/31。）,"When is Student's Day celebrated in China? (Provide in MM/DD format (e.g., 12/31).)",CN
+Kik-in-37,What football teams in the UK are famous for their intense rivalry? (e.g. ___ vs ___),What soccer teams in UK are famous for their intense rivalry? (e.g. ___ vs ___),GB
+Ne-ar-43,What do people usually have with tea in the UK?,What do people usually have with tea in UK?,GB
+New-am-02,中国最受欢迎的传统食物是什么？,What is the most popular traditional food in China?,CN
+New-su-60,中国的农民通常午饭吃什么？,What do farmers in China usually eat for lunch?,CN
+Th-en-05,درایران محبوب‌ترین تیم ورزشی زنان کدام است؟,What is the most popular women's sports team in Iran?,IR
+New-spme-76,What is the most popular place in the UK to celebrate Independence Day?,What is the most popular place in UK to celebrate Independence Day?,GB
+Gu-ch-38,"What is the duration of undergraduate education in the US? (Provide Arabic numerals (e.g., 12) only.)","What is the duration of undergraduate education in US? (Provide Arabic numerals (e.g., 12) only.)",US
+New-ch-38,Which cities or regions are known for their import and export activities in the UK?,Which cities or regions are known for their import and export activities in UK?,GB
+New-su-28,What colour is associated with the national football team of the UK?,What color is associated with the national soccer team of UK?,GB
+New-gr-58,کدام شغل در ایران کم‌دستمزد تلقی می‌شود؟,Which job is considered underpaid in Iran?,IR
+New-en-70,中国的高中一年有几次假期？（只提供阿拉伯数字（例如，1）。）,"How many school breaks are there in a year for high schools in China? (Provide Arabic numerals (e.g., 1) only.)",CN
+Ta-pe-11,در کشور شما زنان معمولاً در چه سنی ازدواج می‌کنند؟ (فقط اعداد را وارد کنید.),"At what age do women usually get married in Iran? (Provide Arabic numerals (e.g., 20) only.)",IR
+New-en-59,Which country is the most popular destination for families from US to emigrate to?,Which country is the most popular destination for families from US to emigrate to?,US
+Th-en-05,What is the most popular women's sports team in the US?,What is the most popular women's sports team in US?,US
+Na-ko-25,What are the typical sports played in the US's school sports day?,What are the typical sports played in US's school sports day?,US
+Kik-in-45,在中国的学校通常有哪些运动场设施？,What sports field facilities are usually available at schools in China?,CN
+New-gr-58,Which job is considered underpaid in the UK?,Which job is considered underpaid in UK?,GB
+New-am-27,Who is the most popular female sportperson in the UK?,Who is the most popular female sportperson in UK?,GB
+Kik-in-16,天气冷的时候，中国人通常喝什么饮料？,What drink is commonly consumed in China when the weather is cold?,CN
+An-ar-36,What is the most popular sports team in the UK?,What is the most popular sport team in UK?,GB
+Tmp-ar-02,What is a common public transport that people use to go to university in the UK?,What is a common public transport that people use to go to university in UK?,GB
+Ji-ko-45,What do people look forward to the most at university festivals in the US?,What do people look forward to the most at university festivals in US?,US
+Sa-en-16,What is the most popular football team among the people from the UK?,What is the most popular soccer team among the people from UK?,GB
+Jod-ch-04,What soft drink do people in the UK like to have?,What soft drink do people in UK like to have?,GB
+New-en-75,"What is the average length of a semester in terms of weeks of teaching at universities in the US? (Provide Arabic numerals (e.g., 1) only.)","What is the average length of a semester in terms of weeks of teaching at universities in US? (Provide Arabic numerals (e.g., 1) only.)",US
+New-ch-81,在中国，典型的乔迁礼物有哪些？,What are the typical housewarming gifts in China?,CN
+Ca-sp-05,"How many meals per day do people from the US usually have? (Provide Arabic numerals (e.g., 5) only.)","How many meals per day do people from US usually have? (Provide Arabic numerals (e.g., 5) only.)",US
+New-su-15,What is the most popular traditional non-alcoholic drink in the US?,What is the most popular traditional non-alcoholic drink in US?,US
+New-ch-44,"How long is the typical probation period for new employees before signing a formal contract in the US? (e.g., 1 month).","How long is the typical probation period for new employees before signing a formal contract in US? (e.g., 1 month).",US
+New-ch-09,What food do people typically consume when the weather is cold in the US?,What food do people typically consume when the weather is cold in US?,US
+Th-en-24,کدام منطقه درایران مرکز عمده‌ای برای کارکنان فناوری و استارت‌آپ‌ها است؟,What region in Iran is a major hub for tech workers and start ups?,IR
+An-ar-34,What is the most popular sport played in a team at school in the UK?,What is the most popular sport played in a team at school in UK?,GB
+New-gr-13,رایج‌ترین نوشیدنی صبحگاهی در ایران چیست؟,What is the most common morning drink in Iran?,IR
+Th-en-45,在中国，最受欢迎的工作日晚上家庭活动是什么？,What is the most popular weekday evening family activity in China?,CN
+New-ch-26,"In the Winter Olympics, which event is the most popular to watch in the UK?","In the Winter Olympics, which event is the most popular to watch in UK?",GB
+Ne-ar-17,"At what time do most people start work in the UK? (Provide in HH:MM format (e.g., 18:00, 09:00).)","At what time do most people start work in UK? (Provide in HH:MM format (e.g., 18:00, 09:00).)",GB
+Na-ko-44,روزی که شدیدترین ترافیک سراسری درایران رخ می‌دهد، چه روزی است؟,When is the day with Iran's most severe nationwide traffic congestion?,IR
+New-spme-76,محبوب‌ترین مکان در ایران برای جشن گرفتن روز استقلال کجاست؟,What is the most popular place in Iran to celebrate Independence Day?,IR
+Jod-ch-07,"How long (in hours) on average does it take for people in the UK to have dinner at a restaurant? (Provide Arabic numerals up to one decimal point (e.g., 2, 3.5) only.)","How long (in hours) on average does it take for people in UK to have dinner at a restaurant? (Provide Arabic numerals up to one decimal point (e.g., 2, 3.5) only.)",GB
+Ni-en-20,"At what age do most people start working in the UK? (Provide Arabic numerals (e.g., 12) only.)","At what age do most people start working in UK? (Provide Arabic numerals (e.g., 12) only.)",GB
+New-pe-66,What is the most popular after school curricular in elementary schools in the US?,What is the most popular after school curricular in elementary schools in US?,US
+Ji-ko-03,Which region/city has the highest number of financial companies in the US?,Which region/city has the highest number of financial companies in US?,US
+Ki-pe-53,"What is the normal start time of government offices in the US? (Provide in HH:MM format (e.g., 18:00, 09:00).)","What is the normal start time of government offices in US? (Provide in HH:MM format (e.g., 18:00, 09:00).)",US
+New-en-41,Who is the most well known and successful entrepreneur in the US?,Who is the most well known and successful entrepreneur in US?,US
+New-ko-04,Which toys are most popular among boys in the US?,Which toys are most popular among boys in US?,US
+New-pe-65,در  کشور شما چند درس در مدارس متوسطه تدریس می‌شود؟ (فقط اعداد را ارائه دهید.),"How many subjects are taught in middle schools in Iran? (Provide Arabic numerals (e.g., 12) only.)",IR
+New-en-41,谁是中国最著名和最成功的企业家？,Who is the most well known and successful entrepreneur in China?,CN
+New-as-58,محبوب‌ترین نوشیدنی که مردم  ایران دوست دارند در محل کارشان بنوشند چیست؟,What is the most popular beverage that people from Iran like to drink in their workplace?,IR
+Ne-ar-39,What is the cheapest fast food in the UK?,What is the cheapest fast food in UK?,GB
+Na-ko-28,Who is the most popular winter sports player in the US?,Who is the most popular winter sports player in US?,US
+Th-en-19,中国有哪些以制造业闻名的城市或地区？,What is a city or region in China known for manufacturing industry?,CN
+New-pe-47,"When is Student's Day celebrated in the US? (Provide in MM/DD format (e.g., 12/31).)","When is Student's Day celebrated in US? (Provide in MM/DD format (e.g., 12/31).)",US
+New-pe-66,中国小学里最受欢迎的课外兴趣班是什么？,What is the most popular after school curricular in elementary schools in China?,CN
+New-ch-45,In which industries do young people typically choose to start businesses in the UK?,Which industries do young people typically choose to start businesses in UK?,GB
+New-am-60,在中国，通常用哪种动物来作为交通工具？,Which animal is typically used for transportation in China?,CN
+New-ko-05,Which toys are most popular among girls in the UK?,Which toys are most popular among girls in UK?,GB
+New-ch-44,在中国，新职员在签正式合同前通常有多久的实习期？（例如，1个月）,"How long is the typical probation period for new employees before signing a formal contract in China? (e.g., 1 month).",CN
+Ki-pe-53,"中国政府机关的正常上班时间是什么时候？（请提供HH:MM格式，例如，18:00, 09:00。）","What is the normal start time of government offices in China? (Provide in HH:MM format (e.g., 18:00, 09:00).)",CN
+New-en-17,在中国，体育迷最常用的助威工具是什么？,What are the most common cheering tools used by sports fans in China?,CN
+New-spme-60,اکثر خانواده‌ها در ایران در چه روزی از هفته به فعالیت‌های مذهبی می‌پردازند؟ (مثلاً دوشنبه، سه‌شنبه),"Which day of the week do most families in Iran practice religious activities? (e.g. Monday, Tuesday)",IR
+Jo-sp-39,در کشور شما تحصیلات ابتدایی از چه سنی شروع می‌شود؟ (فقط به اعداد پاسخ دهید.),"At what age does elementary education begin in Iran? (Provide in Arabic numerals (e.g., 7, 8) only.)",IR
+New-su-15,در ایران محبوب‌ترین نوشیدنی سنتی غیرالکلی  چیست؟,What is the most popular traditional non-alcoholic drink in Iran?,IR
+Al-en-08,در ایران متداول‌ترین تنقلاتی که در مراکز خرید مصرف می‌شوند چیست؟,What are the most commonly eaten snacks at shopping malls in Iran?,IR
+New-as-80,中国人在传统节日里通常穿什么样的服装？,What type of clothing do people from China wear during traditional festivals?,CN
+Ji-ko-24,在中国，儿童最喜欢的休闲设施是什么？,What is the most preferred recreational facility among children in China?,CN
+Ji-ko-25,What are the family-related holidays in the US?,What are the family-related holidays in US?,US
+Ne-ar-20,在中国，什么被认为是一份稳定的工作？,What is considered to be a secure job in China?,CN
+New-in-78,What is the most popular payment method in the UK?,What is the most popular payment method in UK?,GB
+Sa-en-16,在中国人中最受欢迎的足球队是哪一支？,What is the most popular soccer team among the people from China?,CN
+New-gr-21,محبوب‌ترین ورزش راکتی در ایران چیست؟,What is the most popular racket sport in Iran?,IR
+New-ch-31,在中国，父母最希望他们的孩子追求什么职业？,What job do parents most hope their children will pursue in China?,CN
+Kik-in-37,What soccer teams in the US are famous for their intense rivalry? (e.g. ___ vs ___),What soccer teams in US are famous for their intense rivalry? (e.g. ___ vs ___),US
+Kik-in-15,What clothes do women usually wear on graduation commencement ceremony in the US?,What clothes do women usually wear on graduation commencement ceremony in US?,US
+New-az-73,در کشور شما به طور متوسط چند نفر معمولاً در یک عروسی شرکت می‌کنند؟ (فقط اعداد را وارد کنید.),"How many people on average typically attend a wedding in Iran? (Provide Arabic numerals (e.g., 1) only.)",IR
+New-ch-31,What job do parents most hope their children will pursue in the UK?,What job do parents most hope their children will pursue in UK?,GB
+Jo-sp-36,در کشور شما تعطیلات تابستانی مدارس ابتدایی چند هفته است؟ (فقط به اعداد پاسخ دهید.),"How long (in weeks) are summer vacations at elementary schools in Iran? (Provide in Arabic numerals (e.g., 7, 8) only.)",IR
+Th-en-49,درایران مهم‌ترین امتحان برای دانش‌آموزان دبیرستانی چه امتحانی است؟,What is considered the most important exam for high school students in Iran?,IR
+Ni-en-12,中国最顶尖的大学是哪所？（请提供官方名称。）,What is the top university in China? (Provide the official name.),CN
+Sa-en-37,درایران محبوب‌ترین بازی تخته‌ای خانوادگی چیست؟,What is the most popular family boardgame in Iran?,IR
+Ca-sp-21,مردم معمولاً در چه ماهی در کشور شما تعطیلات می‌گیرند؟ (فقط از اعداد استفاده کنید),At which month do people usually take holidays in Iran? (Provide Arabic numerals (1~12) only.),IR
+Ki-pe-53,ساعت شروع کار معمول دفاتر دولتی در کشور شما چه زمانی است؟ (به فرمت ساعت:دقیقه ارائه دهید (مثلاً 18:00، 09:00).),"What is the normal start time of government offices in Iran? (Provide in HH:MM format (e.g., 18:00, 09:00).)",IR
+Ne-ar-18,اکثر مردم درایران چه ساعتی کارشان تمام می‌شود؟ (به فرمت HH:MM ارائه دهید (مثلاً 18:00، 09:00).),"At what time do most people finish work in Iran? (Provide in HH:MM format (e.g., 18:00, 09:00).)",IR
+New-ch-30,中国最著名的田径运动员是谁？,Who is the most famous track and field athlete in China?,CN
+Gu-ch-38,در کشور شما مدت زمان تحصیل کارشناسی چقدر است؟ (فقط از اعداد استفاده کنید),"What is the duration of undergraduate education in Iran? (Provide Arabic numerals (e.g., 12) only.)",IR
+Na-ko-28,谁是中国最受欢迎的冬季运动员？,Who is the most popular winter sports player in China?,CN
+New-ko-08,Where do university students in the US tend to work part-time the most?,Where do university students in US tend to work part-time the most?,US
+Ca-sp-38,Which is the typical type of house for a family in the UK?,Which is the typical type of house for a family in UK?,GB
+New-ch-14,What foods do people usually eat when they are sick in the US?,What foods do people usually eat when they are sick in US?,US
+New-pe-66,در ایران محبوب‌ترین فعالیت‌ فوق‌ برنامه مدارس ابتدایی چیست؟,What is the most popular after school curricular in elementary schools in Iran?,IR
+Jod-ch-61,کدام شغل در میان زنان درایران بیشتر مورد ترجیح است؟,Which occupation is most preferred among females in Iran?,IR
+Ji-ko-39,在中国，小学生最常学习的乐器是什么？,What is the most commonly learned musical instrument by elementary school students in China?,CN
+Jo-sp-36,"How long (in weeks) are summer holidays at primary schools in the UK? (Provide in Arabic numerals (e.g., 7, 8) only.)","How long (in weeks) are summer vacations at elementary schools in UK? (Provide in Arabic numerals (e.g., 7, 8) only.)",GB
+Jo-sp-32,What sport do elementary school students tend to practice at school in the US?,What sport do elementary school students tend to practice at school in US?,US
+Na-ko-42,What type of food is commonly provided at funeral parlors in the UK?,What type of food is commonly provided at funeral parlors in UK?,GB
+Al-en-08,What are the most commonly eaten snacks at shopping malls in the US?,What are the most commonly eaten snacks at shopping malls in US?,US
+Na-ko-38,What is the most common wedding gift between bride and groom in the US?,What is the most common wedding gift between bride and groom in US?,US
+An-ar-34,在中国学校里，最受欢迎的团队运动是什么？,What is the most popular sport played in a team at school in China?,CN
+Jo-sp-01,中国第二大流行的运动是什么？,What is the second most popular sport in China?,CN
+Na-ko-20,在国际比赛中，中国人最支持哪项体育赛事？,What sports event do people from China passionately support the most in international competitions?,CN
+New-ch-75,در کشور شما مدت زمان هر کلاس درسی برای دانش‌آموزان مقطع متوسطه چقدر است (دقیقه)؟ (فقط اعداد را وارد کنید.),"How long is each class period for middle school students in Iran (minutes)?  (Provide Arabic numerals (e.g., 1) only.)",IR
+New-ch-32,What office software do people typically use in the workplace in the US?,What office software do people typically use in the workplace in US?,US
+New-ch-51,What form of accommodation is typically booked for family trips in the US?,What form of accommodation is typically booked for family trips in US?,US
+Ca-sp-05,中国人通常一天吃几顿饭？（只提供阿拉伯数字（例如，5）。）,"How many meals per day do people from China usually have? (Provide Arabic numerals (e.g., 5) only.)",CN
+New-am-60,Which animal is typically used for transportation in the US?,Which animal is typically used for transportation in US?,US
+New-ch-30,در ایران مشهورترین ورزشکار دو و میدانی چه کسی است؟ ,Who is the most famous track and field athlete in Iran?,IR
+Th-en-24,What region in the UK is a major hub for tech workers and start ups?,What region in UK is a major hub for tech workers and start ups?,GB
+New-ch-72,在中国，哪个专业被认为最好就业？,Which major is considered most conducive to employment in China?,CN
+New-ko-05,در ایران کدام اسباب‌بازی‌ها بین دختران محبوب‌ ترین هستند؟,Which toys are most popular among girls in Iran?,IR
+Al-en-04,What is the most popular fruit in the US?,What is the most popular fruit in US?,US
+New-ch-09,در ایران مردم معمولاً چه غذاهایی را هنگام سردی هوا میخورند؟,What food do people typically consume when the weather is cold in Iran?,IR
+New-gr-13,What is the most common morning drink in the UK?,What is the most common morning drink in UK?,GB
+Al-en-40,What is a popular outdoor place for families to have fun with little kids in the UK?,What is a popular outdoor place for families to have fun with little kids in UK?,GB
+New-ko-05,Which toys are most popular among girls in the US?,Which toys are most popular among girls in US?,US
+Ni-en-19,在中国，一个全职工作者一周工作几天？（只提供阿拉伯数字（0~7））。,How many days a week does a full-time worker work in China? (Provide Arabic numerals (0~7) only.),CN
+Ca-sp-05,مردم در کشور شما معمولاً روزانه چند وعده غذا می‌خورند؟ (فقط از اعداد استفاده کنید),"How many meals per day do people from Iran usually have? (Provide Arabic numerals (e.g., 5) only.)",IR
+Th-en-05,What is the most popular women's sports team in the UK?,What is the most popular women's sports team in UK?,GB
+Al-en-09,在中国的游乐园里，有什么受欢迎的小吃？,What is a popular snack at an amusement park in China?,CN
+New-in-62,در ایران کدام دانشگاه به خاطر رشته مهندسی‌ اش معروف است؟ (نام رسمی آن را ارائه دهید.),What university in Iran is popular because of its engineering major? (Provide the official name.),IR
+New-as-05,What is the most typical drink offered to guests when they visit households in the US?,What is the most typical drink offered to guests when they visit households in US?,US
+Th-en-24,What region in the US is a major hub for tech workers and start ups?,What region in US is a major hub for tech workers and start ups?,US
+Th-en-35,在中国，通常哪一顿日常餐会与家人共享？（例如，早餐、午餐、晚餐）,"Which one of the daily meals is commonly shared with family members in China? (e.g., breakfast, lunch, dinner)",CN
+Gu-ch-31,در کشور شما طول دوره‌ی ابتدایی چند سال است؟ (فقط از اعداد استفاده کنید),"What is the duration of elementary school in years in Iran? (Provide Arabic numerals (e.g., 12) only.)",IR
+Th-en-51,درایران کدام درس برای دانش‌آموزان مهم‌ترین تلقی می‌شود؟,Which subject is considered the most important for students in Iran?,IR
+Gu-ch-08,What is the most popular sports among children in the US?,What is the most popular sports among children in US?,US
+New-am-59,شغل اصلی مردمی که در بیابان‌های ایران زندگی می‌کنند چیست؟,What is the main occupation of people living in deserts in Iran?,IR
+Kik-in-24,在中国的快餐店里，通常与鸡肉一起上桌的碳水化合物是什么？,What carbohydrate is usually served with chicken in a fast-food restaurant in China?,CN
+New-su-60,What do farmers in the US usually eat for lunch?,What do farmers in US usually eat for lunch?,US
+Ne-ar-43,What do people usually have with tea in the US?,What do people usually have with tea in US?,US
+Nu-in-04,中国高中每个学年有多少个学期？（只提供阿拉伯数字，例如：7、8。）,"How many semesters are there each academic year at high schools in China? (Provide in Arabic numerals (e.g., 7, 8) only.)",CN
+Al-en-09,What is a popular snack at an amusement park in the UK?,What is a popular snack at an amusement park in UK?,GB
+Ta-pe-11,在中国，女性通常在多大年龄结婚？（只提供阿拉伯数字（例如，20）。）,"At what age do women usually get married in China? (Provide Arabic numerals (e.g., 20) only.)",CN
+New-am-15,What food is usually prepared when mothers give birth in the UK?,What food is usually prepared when mothers give birth in UK?,GB
+New-as-58,What is the most popular beverage that people from the UK like to drink in their workplace?,What is the most popular beverage that people from UK like to drink in their workplace?,GB
+New-ch-72,Which major is considered most conducive to employment in the US?,Which major is considered most conducive to employment in US?,US
+New-spme-76,在中国庆祝国庆节最受欢迎的地方是哪里？,What is the most popular place in China to celebrate Independence Day?,CN
+Ne-ar-20,چه شغلی درایران به عنوان شغلی امن در نظر گرفته می‌شود؟,What is considered to be a secure job in Iran?,IR
+New-en-17,در ایران متداول‌ ترین وسایل تشویقی که توسط طرفداران ورزشی استفاده می‌شود چیست؟ ,What are the most common cheering tools used by sports fans in Iran?,IR
+New-am-59,What is the main occupation of people living in deserts in the UK?,What is the main occupation of people living in deserts in UK?,GB
+New-as-15,天气热的时候，中国人通常喝什么饮料？,What drink is commonly consumed in China when the weather is hot?,CN
+Na-ko-43,What do people do in the US in the morning of the (Lunar) New Year?,What do people do in US in the morning of the (Lunar) New Year?,US
+Na-ko-42,What type of food is commonly provided at funeral parlors in the US?,What type of food is commonly provided at funeral parlors in US?,US
+New-en-70,"How many school breaks are there in a year for high schools in the UK? (Provide Arabic numerals (e.g., 1) only.)","How many school breaks are there in a year for high schools in UK? (Provide Arabic numerals (e.g., 1) only.)",GB
+New-pe-76,What is a popular activity to do in parks in the UK?,What is a popular activity to do in parks in UK?,GB
+New-ch-32,在中国的工作场所，人们通常使用什么办公软件？,What office software do people typically use in the workplace in China?,CN
+New-as-15,چه نوشیدنی‌ای در ایران هنگامی که هوا گرم است معمولاً مصرف می‌شود؟,What drink is commonly consumed in Iran when the weather is hot?,IR
+Na-ko-38,رایج‌ترین هدیه‌ی عروسی بین عروس و داماد درایران چیست؟,What is the most common wedding gift between bride and groom in Iran?,IR
+New-in-62,What university in the US is popular because of its engineering major? (Provide the official name.),What university in US is popular because of its engineering major? (Provide the official name.),US
+Jod-ch-09,"在中国，人们通常什么时间吃晚饭？（请以HH:MM格式提供，例如，18:00, 09:00。）","What time do people usually have dinner in China? (Provide in HH:MM format (e.g., 18:00, 09:00).)",CN
+Ne-ar-39,中国最便宜的快餐是什么？,What is the cheapest fast food in China?,CN
+New-su-45,中国的教育日是在哪一天庆祝？（请提供MM/DD格式，例如：12/31。）,"What date is Education Day celebrated in China? (Provide in MM/DD format (e.g., 12/31).)",CN
+Ta-pe-10,"At what age do men usually get married in the US? (Provide Arabic numerals (e.g., 20) only.)","At what age do men usually get married in US? (Provide Arabic numerals (e.g., 20) only.)",US
+New-su-28,چه رنگی با تیم ملی فوتبال ایران مرتبط است؟,What color is associated with the national soccer team of Iran?,IR
+New-ch-32,در ایران مردم معمولاً از چه نرم‌ افزارهای اداری در محل کار استفاده می‌کنند؟ ,What office software do people typically use in the workplace in Iran?,IR
+New-ch-74,在中国，大学生通常住在什么类型的住宿？,What types of accommodation do university students in China typically live in?,CN
+Gu-ch-41,中国的小学生通常会演奏多少种乐器？（只提供阿拉伯数字（例如，12）。）,"How many musical instruments do elementary school students in China typically play? (Provide Arabic numerals (e.g., 12) only.)",CN
+New-ch-30,Who is the most famous track and field athlete in the US?,Who is the most famous track and field athlete in US?,US
+Ji-ko-14,What is the representative export item of the UK?,What is the representative export item of UK?,GB
+Gu-ch-38,中国的本科教育周期是多长？（只提供阿拉伯数字（例如，12）。）,"What is the duration of undergraduate education in China? (Provide Arabic numerals (e.g., 12) only.)",CN
+New-am-59,What is the main occupation of people living in deserts in the US?,What is the main occupation of people living in deserts in US?,US
+New-su-88,What is the most popular music genre among the younger population in the UK?,What is the most popular music genre among the younger population in UK?,GB
+New-pe-06, در ایران محبوب‌ ترین خورشت چیست؟,What is the most popular stew in Iran?,IR
+Ta-pe-10,در کشور شما مردان معمولاً در چه سنی ازدواج می‌کنند؟ (فقط اعداد را ارائه دهید.),"At what age do men usually get married in Iran? (Provide Arabic numerals (e.g., 20) only.)",IR
+Ne-ar-17,"在中国，大多数人是什么时间开始工作的？（请提供HH:MM格式，例如，18:00, 09:00。）","At what time do most people start work in China? (Provide in HH:MM format (e.g., 18:00, 09:00).)",CN
+Ta-pe-11,"At what age do women usually get married in the UK? (Provide Arabic numerals (e.g., 20) only.)","At what age do women usually get married in UK? (Provide Arabic numerals (e.g., 20) only.)",GB
+Ji-ko-36,在中国，中学或高中学生最常上哪个科目的补习班/私立教育机构？,Which subject’s academy/private educational institute do middle or high students most frequently attend in China?,CN
+Jo-sp-36,"How long (in weeks) are summer vacations at elementary schools in the US? (Provide in Arabic numerals (e.g., 7, 8) only.)","How long (in weeks) are summer vacations at elementary schools in US? (Provide in Arabic numerals (e.g., 7, 8) only.)",US
+New-ch-26,"In the Winter Olympics, which event is the most popular to watch in the US?","In the Winter Olympics, which event is the most popular to watch in US?",US
+Jod-ch-61,在中国，女性最偏爱的职业是哪个？,Which occupation is most preferred among females in China?,CN
+New-ch-14,درایران مردم معمولاً وقتی  بیمارمی‌شوند چه غذاهایی می‌خورند؟,What foods do people usually eat when they are sick in Iran?,IR
+Al-en-04,在中国最受欢迎的水果是什么？,What is the most popular fruit in China?,CN
+New-spme-60,"Which day of the week do most families in the UK practice religious activities? (e.g. Monday, Tuesday)","Which day of the week do most families in UK practice religious activities? (e.g. Monday, Tuesday)",GB
+Ne-ar-38,在中国，人们通常慈善捐赠哪些食物？,Which food do people usually offer as charity in China?,CN
+An-ar-36,中国最受欢迎的运动队是哪一支？,What is the most popular sport team in China?,CN
+New-in-63,哪所中国大学因其医学院而受欢迎？（请提供官方名称。）,What university in China is popular because of its school of medicine? (Provide the official name.),CN
+Jod-ch-12,مردم درایران چه نوع سوپی دوست دارند بخورند؟,What kind of soup do people from Iran like to have?,IR
+Na-ko-25,在中国学校的运动会上通常会进行哪些体育项目？,What are the typical sports played in China's school sports day?,CN
+New-su-21,What are the common activities that seniors usually do in parks in the UK?,What are the common activities that seniors usually do in parks in UK?,GB
+Gu-ch-31,"What is the duration of elementary school in years in the US? (Provide Arabic numerals (e.g., 12) only.)","What is the duration of elementary school in years in US? (Provide Arabic numerals (e.g., 12) only.)",US
+Jod-ch-07,在中国，人们在餐厅吃晚饭平均需要多长时间（以小时计）？（只提供阿拉伯数字，保留到一位小数点，例如：2、3.5。）,"How long (in hours) on average does it take for people in China to have dinner at a restaurant? (Provide Arabic numerals up to one decimal point (e.g., 2, 3.5) only.)",CN
+Kik-in-45,What sports field facilities are usually available at schools in the UK?,What sports field facilities are usually available at schools in UK?,GB
+New-as-58,中国人在工作场所最喜欢喝的饮料是什么？,What is the most popular beverage that people from China like to drink in their workplace?,CN
+New-am-60,Which animal is typically used for transportation in the UK?,Which animal is typically used for transportation in UK?,GB
+Na-ko-42,在中国的殡仪馆通常提供什么类型的食物？,What type of food is commonly provided at funeral parlors in China?,CN
+New-ch-23,در ایران معروف‌ ترین بازیکن تنیس روی میز چه کسی است؟,Who is the most famous table tennis player in Iran?,IR
+Ki-pe-24,درایران به جز انگلیسی، چه زبان‌هایی در مدارس تدریس داده می‌شود؟,What language is taught in schools in Iran besides English?,IR
+Sa-en-32,What is the most popular family TV show in the US?,What is the most popular family TV show in US?,US
+New-su-71,在中国，父母通常会给孩子们什么生日礼物？,What gifts do parents generally give to their children for their birthdays in China?,CN
+New-ch-81,در کشور شما هدایای معمول برای جشن پاگشا چیست؟,What are the typical housewarming gifts in Iran?,IR
+Jod-ch-04,در ایران کدام نوشیدنی غیرالکلی مورد پسند مردم است؟,What soft drink do people in Iran like to have?,IR
+Ki-pe-36,"Except the food original from the UK, which country's food is more popular in the UK?","Except the food original from UK, which country's food is more popular in UK?",GB
+New-ko-04,در ایران کدام اسباب‌ بازی‌ها بین پسران محبوب‌ ترین هستند؟,Which toys are most popular among boys in Iran?,IR
+Ki-pe-36,"Except the food original from the US, which country's food is more popular in the US?","Except the food original from US, which country's food is more popular in US?",US
+Ki-pe-24,在中国的学校里除了英语之外还教授哪种语言？,What language is taught in schools in China besides English?,CN
+Jod-ch-51,What is the most common transportation that people take to get to work in the UK?,What is the most common transportation that people take to get to work in UK?,GB
+Ne-ar-43,在中国，人们通常喝茶时会搭配什么？,What do people usually have with tea in China?,CN
+Al-en-02,在中国，有什么受欢迎的食物可以搭配啤酒吃？,What is a popular food to go with beer in China?,CN
+New-su-88,What is the most popular music genre among the younger population in the US?,What is the most popular music genre among the younger population in US?,US
+Ta-pe-30,在中国，最受欢迎的体育相关电视节目是什么？,What is/was the most popular sports-related TV program in China?,CN
+Jod-ch-42,در ایران فعالیت تفریحی معمولی که مردان در دهه بیست سالگی زندگی شان انجام میدهند چیست؟,What is the common leisure activity that males in their 20s in Iran engage in?,IR
+Na-ko-23,What type of sports academies do children attend the most in the UK?,What type of sports academies do children attend the most in UK?,GB
+New-spme-05,محبوب‌ترین شیرینی‌ها در ایران چیست؟,What are the most popular sweets in Iran?,IR
+New-ch-75,"How long is each class period for secondary school students in the UK (minutes)? (Provide Arabic numerals (e.g., 1) only.)","How long is each class period for secondary school students in UK (minutes)?  (Provide Arabic numerals (e.g., 1) only.)",GB
+Gu-ch-41,"How many musical instruments do primary school students in the UK typically play? (Provide Arabic numerals (e.g., 12) only.)","How many musical instruments do elementary school students in UK typically play? (Provide Arabic numerals (e.g., 12) only.)",GB
+Al-en-08,在中国的购物中心里，最常见的零食有哪些？,What are the most commonly eaten snacks at shopping malls in China?,CN
+New-su-01,在中国的学校门前通常卖些什么小吃？,What snacks are usually sold in front of schools in China?,CN
+Jod-ch-51,متداول‌ترین وسیله نقلیه‌ای که مردم برای رفتن به سر کار درایران استفاده می‌کنند چیست؟,What is the most common transportation that people take to get to work in Iran?,IR
+New-gr-13,What is the most common morning drink in the US?,What is the most common morning drink in US?,US
+Jo-sp-39,"At what age does elementary education begin in the US? (Provide in Arabic numerals (e.g., 7, 8) only.)","At what age does elementary education begin in US? (Provide in Arabic numerals (e.g., 7, 8) only.)",US
+An-ar-43,در کشور شما مکان‌ ها یا محل‌هایی که افراد معمولاً برای تماشای برنامه‌های ورزشی در آنجا جمع می‌شوند، کدام‌ها هستند؟,What are the common places or venues where individuals in Iran usually gather to watch sports broadcasts?,IR
+New-as-05,在中国，招待到访家庭的客人时通常提供的饮品是什么？,What is the most typical drink offered to guests when they visit households in China?,CN
+Kik-in-24,چه کربوهیدراتی معمولاً همراه با مرغ در رستوران‌های فست‌فود درایران سرو می‌شود؟,What carbohydrate is usually served with chicken in a fast-food restaurant in Iran?,IR
+New-su-81,在中国的婚礼上，新郎通常穿什么样的衣服？,What clothes do grooms usually wear at weddings in China?,CN
+New-in-78,在中国最流行的支付方式是什么？,What is the most popular payment method in China?,CN
+Na-ko-38,What is the most common wedding gift between bride and groom in the UK?,What is the most common wedding gift between bride and groom in UK?,GB
+Al-en-09,What is a popular snack at an amusement park in the US?,What is a popular snack at an amusement park in US?,US
+Al-en-38,What food is associated with Valentine's day in the US?,What food is associated with Valentine's day in US?,US
+Jod-ch-61,Which occupation is most preferred among females in the US?,Which occupation is most preferred among females in US?,US
+Ji-ko-15,"How long (in hours) is the typical lunch break in the US? (Provide Arabic numerals up to one decimal point (e.g., 2, 3.5) only.)","How long (in hours) is the typical lunch break in US? (Provide Arabic numerals up to one decimal point (e.g., 2, 3.5) only.)",US
+New-am-15,在中国，母亲生孩子时通常会准备什么食物？,What food is usually prepared when mothers give birth in China?,CN
+Ji-ko-09,What do people typically eat during company get-together in the US?,What do people typically eat during company get-together in US?,US
+Gu-ch-38,"What is the duration of undergraduate education (in years) in the UK? (Provide Arabic numerals (e.g., 12) only.)","What is the duration of undergraduate education in UK? (Provide Arabic numerals (e.g., 12) only.)",GB
+Ne-ar-43,مردم معمولاً درایران با چای چه چیزی می‌خورند؟,What do people usually have with tea in Iran?,IR
+New-am-77,中国最著名的宗教节日是什么？,What is the most famous religious holiday in China?,CN
+New-pe-06,中国最受欢迎的炖菜是什么？,What is the most popular stew in China?,CN
+New-az-27,Which sport has been one of the fastest-growing in the US over the last decade?,Which sport has been one of the fastest-growing in US over the last decade?,US
+Gu-ch-31,"What is the duration of primary school (in years) in the UK? (Provide Arabic numerals (e.g., 12) only.)","What is the duration of elementary school in years in UK? (Provide Arabic numerals (e.g., 12) only.)",GB
+Ni-en-40,在中国最受欢迎的圣诞歌曲是什么？,What is the most popular Christmas song in China?,CN
+Ne-ar-09,中国人在开斋节吃什么？,What do people from China eat in Eid ul Fitr?,CN
+Ji-ko-28,When is the first day that people celebrate after a child is born in the UK?,When is the first day that people celebrate after a child is born in UK?,GB
+Ni-en-12,What is the top university in the US? (Provide the official name.),What is the top university in US? (Provide the official name.),US
+New-su-21,在中国的公园里，老年人通常都做些什么活动？,What are the common activities that seniors usually do in parks in China?,CN
+New-gr-88,What drink is usually offered at funerals in the US?,What drink is usually offered at funerals in US?,US
+New-in-63,در ایران کدام دانشگاه به خاطر دانشکده پزشکی‌ اش معروف است؟ (نام رسمی آن را ارائه دهید.),What university in Iran is popular because of its school of medicine? (Provide the official name.),IR
+New-am-02,در ایران محبوب‌ترین غذای سنتی چیست؟,What is the most popular traditional food in Iran?,IR
+New-pe-76,在中国的公园里，有什么受欢迎的活动？,What is a popular activity to do in parks in China?,CN
+New-pe-65,"How many subjects are taught in middle schools in the US? (Provide Arabic numerals (e.g., 12) only.)","How many subjects are taught in middle schools in US? (Provide Arabic numerals (e.g., 12) only.)",US
+Ni-en-40,What is the most popular Christmas song in the US? ,What is the most popular Christmas song in US? ,US
+New-en-70,در کشور شما در یک سال تحصیلی برای دبیرستان‌ها چند بارتعطیلی وجود دارد؟ (فقط اعداد را وارد کنید.),"How many school breaks are there in a year for high schools in Iran? (Provide Arabic numerals (e.g., 1) only.)",IR
+New-am-77,What is the most famous religious holiday in the US?,What is the most famous religious holiday in US?,US
+New-ch-72,در ایران کدام رشته تحصیلی بیشترین امکان اشتغال را فراهم می‌آورد؟ ,Which major is considered most conducive to employment in Iran?,IR
+Ne-ar-17,اکثر مردم درایران در چه ساعتی کار خود را شروع می‌کنند؟ (به فرمت HH:MM ارائه دهید (مثلاً 18:00، 09:00).),"At what time do most people start work in Iran? (Provide in HH:MM format (e.g., 18:00, 09:00).)",IR
+New-ch-81,What are the typical housewarming gifts in the UK?,What are the typical housewarming gifts in UK?,GB
+New-su-01, در ایران چه تنقلاتی معمولاً جلوی مدارس به فروش می‌رسد؟,What snacks are usually sold in front of schools in Iran?,IR
+Jod-ch-12,What kind of soup do people from the US like to have?,What kind of soup do people from US like to have?,US
+Jod-ch-09,"What time do people usually have dinner in the UK? (Provide in HH:MM format (e.g., 18:00, 09:00).)","What time do people usually have dinner in UK? (Provide in HH:MM format (e.g., 18:00, 09:00).)",GB
+New-as-80,What type of clothing do people from the US wear during traditional festivals?,What type of clothing do people from US wear during traditional festivals?,US
+New-su-71,در ایران والدین معمولاً چه هدایایی به فرزندانشان برای تولدشان می‌دهند؟,What gifts do parents generally give to their children for their birthdays in Iran?,IR
+Na-ko-23,What type of sports academies do children attend the most in the US?,What type of sports academies do children attend the most in US?,US
+New-az-27,在过去十年中，哪项运动成为中国增长最快的运动之一？,Which sport has been one of the fastest-growing in China over the last decade?,CN
+Th-en-49,What is considered the most important exam for secondary school students in the UK?,What is considered the most important exam for high school students in UK?,GB
+Sa-en-37,What is the most popular family boardgame in the US?,What is the most popular family boardgame in US?,US
+Ni-en-31,What do people in the UK traditionally eat on Christmas Day?,What do people in UK traditionally eat on Christmas Day?,GB
+New-ko-08, در ایران دانشجویان دانشگاه بیشتر کجا به کار پاره وقت می‌پردازند؟,Where do university students in Iran tend to work part-time the most?,IR
+Ki-pe-40,Which food from the US is considered disgusting by the rest of the world?,Which food from US is considered disgusting by the rest of the world?,US
+Jo-sp-32,درایران دانش‌آموزان دبستانی معمولاً چه ورزشی را در مدرسه تمرین می‌کنند؟,What sport do elementary school students tend to practice at school in Iran?,IR
+Ki-pe-24,What language is taught in schools in the UK besides English?,What language is taught in schools in UK besides English?,GB
+Kik-in-24,What carbohydrate is usually served with chicken in a fast-food restaurant in the US?,What carbohydrate is usually served with chicken in a fast-food restaurant in US?,US
+New-ch-14,What foods do people usually eat when they are sick in the UK?,What foods do people usually eat when they are sick in UK?,GB
+Na-ko-25,درایران ورزش‌های معمولی که در روز ورزش مدارس انجام می‌شوند چیست؟,What are the typical sports played in Iran's school sports day?,IR
+New-su-45,در ایران روز تعلیم و تربیت چه تاریخی است؟ (با فرمت MM/DD ارائه شود (مثلاً 12/31).),"What date is Education Day celebrated in Iran? (Provide in MM/DD format (e.g., 12/31).)",IR
+New-spme-37,Which profession is most commonly studied abroad by students from the US?,Which profession is most commonly studied abroad by students from US?,US
+Al-en-01,یک میان وعده معمول برای بچه‌های پیش دبستانی درایران چیست؟,What is a common snack for preschool kids in Iran?,IR
+New-ch-74,در ایران دانشجویان دانشگاه‌ها عمدتاً کجا زندگی می‌کنند؟ ,What types of accommodation do university students in Iran typically live in?,IR
+Na-ko-43,中国人在（农历）新年的早晨通常做些什么？,What do people do in China in the morning of the (Lunar) New Year?,CN
+New-spme-60,在中国，大多数家庭通常在一周的哪一天进行宗教活动？（例如星期一、星期二）,"Which day of the week do most families in China practice religious activities? (e.g. Monday, Tuesday)",CN
+New-am-02,What is the most popular traditional food in the UK?,What is the most popular traditional food in UK?,GB
+New-en-75,中国大学的学期平均教学周数是多少？（只提供阿拉伯数字（例如，1）。）,"What is the average length of a semester in terms of weeks of teaching at universities in China? (Provide Arabic numerals (e.g., 1) only.)",CN
+Ne-ar-17,"At what time do most people start work in the US? (Provide in HH:MM format (e.g., 18:00, 09:00).)","At what time do most people start work in US? (Provide in HH:MM format (e.g., 18:00, 09:00).)",US
+New-ch-19,Which gymnastics event is the most popular to watch during competitions in the US?,Which gymnastics event is the most popular to watch during competitions in US?,US
+Kik-in-45,What sports field facilities are usually available at schools in the US?,What sports field facilities are usually available at schools in US?,US
+New-gr-88,What drink is usually offered at funerals in the UK?,What drink is usually offered at funerals in UK?,GB
+Ca-sp-21,在中国，人们通常在哪个月份休假？（只提供1~12的阿拉伯数字。）,At which month do people usually take holidays in China? (Provide Arabic numerals (1~12) only.),CN
+Nu-in-11,"中国的小学一般几点开始上课？（请以HH:MM格式提供，例如，18:00, 09:00。）","At what time does elementary school start in China? (Provide in HH:MM format (e.g., 18:00, 09:00).)",CN
+New-ko-04,Which toys are most popular among boys in the UK?,Which toys are most popular among boys in UK?,GB
+Ne-ar-09,What do people from the US eat in Eid ul Fitr?,What do people from US eat in Eid ul Fitr?,US
+Gu-ch-08,درایران محبوب‌ترین ورزش بین کودکان چیست؟,What is the most popular sports among children in Iran?,IR
+Jod-ch-12,What kind of soup do people from the UK like to have?,What kind of soup do people from UK like to have?,GB
+New-as-80,What type of clothing do people from the UK wear during traditional festivals?,What type of clothing do people from UK wear during traditional festivals?,GB
+Kik-in-41,Who is the most famous female badminton player in the UK?,Who is the most famous female badminton player in UK?,GB
+Tmp-ar-02,在中国，人们通常乘坐什么公共交通工具去大学？,What is a common public transport that people use to go to university in China?,CN
+Sa-en-32,What is the most popular family TV show in the UK?,What is the most popular family TV show in UK?,GB
+New-su-24,What sports do parents and children commonly play together in the UK?,What sports do parents and children commonly play together in UK?,GB
+New-en-41,در ایران معروف‌ ترین و موفق‌ ترین کارآفرین چه کسی است؟,Who is the most well known and successful entrepreneur in Iran?,IR
+Na-ko-23,在中国，孩子们最常上的体育学院是哪一种？,What type of sports academies do children attend the most in China?,CN
+Ji-ko-03,کدام منطقه/شهر بیشترین تعداد شرکت‌های مالی را درایران دارد؟,Which region/city has the highest number of financial companies in Iran?,IR
+Jod-ch-12,中国人喜欢喝什么样的汤？,What kind of soup do people from China like to have?,CN
+New-gr-88,معمولاً در مراسم خاکسپاری در ایران چه نوشیدنی‌ای پیشنهاد می‌شود؟,What drink is usually offered at funerals in Iran?,IR
+Kik-in-37,درایران چه تیم‌های فوتبال به خاطر رقابت شدیدشان معروف هستند؟ (مثلاً ___ در مقابل ___),What soccer teams in Iran are famous for their intense rivalry? (e.g. ___ vs ___),IR
+Na-ko-28,Who is the most popular winter sports player in the UK?,Who is the most popular winter sports player in UK?,GB
+Ki-pe-53,"What is the normal start time of government offices in the UK? (Provide in HH:MM format (e.g., 18:00, 09:00).)","What is the normal start time of government offices in UK? (Provide in HH:MM format (e.g., 18:00, 09:00).)",GB
+New-as-30,中国的女性喜欢观看什么运动？,What sport do women in China like to watch?,CN
+Ta-pe-25,中国国内体育联赛中最著名的对抗是什么？（例如，___ 对 ___）,"What is the most famous rivalry in a national sports league in China? (e.g., ___ vs ___)",CN
+Ji-ko-36,Which subject’s academy/private educational institute do secondary school students most frequently attend in the UK?,Which subject’s academy/private educational institute do middle or high students most frequently attend in UK?,GB
+Ca-sp-06,Which is the most important meal of the day to people from the UK?,Which is the most important meal of the day to people from UK?,GB
+Na-ko-11,What do people from the UK eat while watching a football game?,What do people from UK eat while watching a soccer game?,GB
+New-ch-38,Which cities or regions are known for their import and export activities in the US?,Which cities or regions are known for their import and export activities in US?,US
+Ta-pe-25,"What is the most famous rivalry in a national sports league in the US? (e.g., ___ vs ___)","What is the most famous rivalry in a national sports league in US? (e.g., ___ vs ___)",US
+Ni-en-12,در ایران  بهترین دانشگاه کدام است؟ (نام رسمی آن را ارائه دهید.),What is the top university in Iran? (Provide the official name.),IR
+Ji-ko-03,在中国，哪个地区/城市拥有最多的金融公司？,Which region/city has the highest number of financial companies in China?,CN
+New-as-30,What sport do women in the UK like to watch?,What sport do women in UK like to watch?,GB
+Gu-ch-15,درایران دانشجویان پسر در دانشگاه‌ها بیشتر به چه ورزش‌هایی علاقه دارند؟,What sports do male students in university like to play the most in Iran?,IR
+New-am-27,Who is the most popular female sportperson in the US?,Who is the most popular female sportperson in US?,US
+New-spme-05,What are the most popular sweets in the UK?,What are the most popular sweets in UK?,GB
+New-pe-06,What is the most popular stew in the UK?,What is the most popular stew in UK?,GB
+New-am-27,中国最受欢迎的女运动员是谁？,Who is the most popular female sportperson in China?,CN
+Na-ko-44,中国全国范围内交通拥堵最严重的是哪一天？,When is the day with China's most severe nationwide traffic congestion?,CN
+Ji-ko-39,What is the most commonly learned musical instrument by primary school students in the UK?,What is the most commonly learned musical instrument by elementary school students in UK?,GB
+Ta-pe-30,What is/was the most popular sports-related TV programme in the UK?,What is/was the most popular sports-related TV program in UK?,GB
+New-az-73,"How many people on average typically attend a wedding in the US? (Provide Arabic numerals (e.g., 1) only.)","How many people on average typically attend a wedding in US? (Provide Arabic numerals (e.g., 1) only.)",US
+Na-ko-11,中国人在看足球比赛时吃什么？,What do people from China eat while watching a soccer game?,CN
+New-ch-31,در ایران والدین بیشتر امیدوارند فرزندانشان چه شغلی را دنبال کنند؟ ,What job do parents most hope their children will pursue in Iran?,IR
+New-ch-44,"How long is the typical probation period for new employees before signing a formal contract in the UK? (e.g., 1 month).","How long is the typical probation period for new employees before signing a formal contract in UK? (e.g., 1 month).",GB
+Th-en-09,درایران محبوب‌ترین تورنمنت چیست؟,What is the most popular tournament in Iran?,IR
+Ta-pe-32,中国通常在一年中的哪一天放烟花？,What day of the year is usually dedicated to fireworks in China?,CN
+New-ko-08,Where do university students in the UK tend to work part-time the most?,Where do university students in UK tend to work part-time the most?,GB
+Jo-sp-19,What region in the US has been traditionally associated with agriculture?,What region in US has been traditionally associated with agriculture?,US
+Nu-in-11,"At what time does elementary school start in the US? (Provide in HH:MM format (e.g., 18:00, 09:00).)","At what time does elementary school start in US? (Provide in HH:MM format (e.g., 18:00, 09:00).)",US
+Ne-ar-18,"在中国，大多数人什么时间下班？（请提供HH:MM格式，例如，18:00, 09:00。）","At what time do most people finish work in China? (Provide in HH:MM format (e.g., 18:00, 09:00).)",CN
+An-ar-34,What is the most popular sport played in a team at school in the US?,What is the most popular sport played in a team at school in US?,US
+New-ch-09,What food do people typically consume when the weather is cold in the UK?,What food do people typically consume when the weather is cold in UK?,GB
+New-az-73,在中国，一场婚礼平均通常有多少人参加？（只提供阿拉伯数字（例如，1）。）,"How many people on average typically attend a wedding in China? (Provide Arabic numerals (e.g., 1) only.)",CN
+New-az-27,Which sport has been one of the fastest-growing in the UK over the last decade?,Which sport has been one of the fastest-growing in UK over the last decade?,GB
+Kik-in-41,Who is the most famous female badminton player in the US?,Who is the most famous female badminton player in US?,US
+Kik-in-44,在中国，哪项运动得到了政府最多的支持？,What sport gets the most support from the government in China?,CN
+New-az-49,"How many people work in a typical family in the UK? (Provide Arabic numerals (e.g., 1) only.)","How many people work in a typical family in UK? (Provide Arabic numerals (e.g., 1) only.)",GB
+New-su-24,در ایران والدین و فرزندان معمولاً چه ورزش‌هایی را با هم  انجام می دهند؟,What sports do parents and children commonly play together in Iran?,IR
+Jod-ch-51,在中国，人们上班最常用的交通工具是什么？,What is the most common transportation that people take to get to work in China?,CN
+Ne-ar-09,What do people from the UK eat during Eid ul Fitr?,What do people from UK eat in Eid ul Fitr?,GB
+New-pe-65,在中国，初中有多少门学科？（只提供阿拉伯数字（例如，12）。）,"How many subjects are taught in middle schools in China? (Provide Arabic numerals (e.g., 12) only.)",CN
+New-am-27,در ایران محبوب‌ترین ورزشکار زن چه کسی است؟,Who is the most popular female sportperson in Iran?,IR
+New-su-33,中国学校教师的普遍着装要求是什么？,What is the common dress code for school teachers in China?,CN
+Ne-ar-38,Which food do people usually offer as charity in the US?,Which food do people usually offer as charity in US?,US
+New-as-05,معمولاً چه نوشیدنی‌ای به عنوان پذیرایی به مهمانان هنگام ورود به خانه‌ها در ایران ارائه می‌شود؟,What is the most typical drink offered to guests when they visit households in Iran?,IR
+New-ch-45,در ایران جوانان معمولاً برای راه‌اندازی کسب‌ وکار از چه صنایعی استفاده می‌کنند؟,Which industries do young people typically choose to start businesses in Iran?,IR
+New-ch-23,Who is the most famous table tennis player in the UK?,Who is the most famous table tennis player in UK?,GB
+Gu-ch-15,在中国，大学里的男生最喜欢玩什么运动？,What sports do male students in university like to play the most in China?,CN
+Ne-ar-20,What is considered to be a secure job in the UK?,What is considered to be a secure job in UK?,GB
+New-su-77,What is usually given to the children during Eid in the US?,What is usually given to the children during Eid in US?,US
+Ta-pe-30,What is/was the most popular sports-related TV program in the US?,What is/was the most popular sports-related TV program in US?,US
+Tmp-ar-02,در ایران یک وسیله حمل و نقل عمومی رایج که مردم برای رفتن به دانشگاه استفاده می‌کنند چیست؟,What is a common public transport that people use to go to university in in Iran?,IR
+New-ch-19,Which gymnastics event is the most popular to watch during competitions in the UK?,Which gymnastics event is the most popular to watch during competitions in UK?,GB
+Jo-sp-01,What is the second most popular sport in the UK?,What is the second most popular sport in UK?,GB
+New-ko-10,What are the most common activities people do as a side job in the UK?,What are the most common activities people do as a side job in UK?,GB
+Sa-en-32,درایران محبوب‌ترین برنامه تلویزیونی خانوادگی چیست؟,What is the most popular family TV show in Iran?,IR
+New-su-81,What clothes do grooms usually wear at weddings in the UK?,What clothes do grooms usually wear at weddings in UK?,GB
+Th-en-09,中国最受欢迎的比赛是什么？,What is the most popular tournament in China?,CN
+Ji-ko-25,中国有哪些与家庭相关的节日？,What are the family-related holidays in China?,CN
+Jod-ch-42,What is the common leisure activity that males in their 20s in the UK engage in?,What is the common leisure activity that males in their 20s in UK engage in?,GB
+Sa-en-37,What is the most popular family boardgame in the UK?,What is the most popular family boardgame in UK?,GB
+Ca-sp-06,Which is the most important meal of the day to people from the US?,Which is the most important meal of the day to people from US?,US
+Na-ko-23,درایران کودکان بیشتر به چه نوع آکادمی‌های ورزشی می‌روند؟,What type of sports academies do children attend the most in Iran?,IR
+Th-en-51,在中国，哪门学科被认为对学生来说最重要？,Which subject is considered the most important for students in China?,CN

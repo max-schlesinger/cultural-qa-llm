@@ -237,3 +237,7 @@ __marimo__/
 *.pdf
 *.prepl
 *.bak
+
+starting_kit/
+data/dev/
+code/score.py
