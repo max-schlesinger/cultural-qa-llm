@@ -1,0 +1,2830 @@
+{
+"mcq": {
+"New-pe-49_38": "C",
+"Gu-ch-05_0": "B",
+"Jo-sp-14_0": "A",
+"Ni-en-06_0": "B",
+"New-ko-01_56": "D",
+"New-en-12_0": "A",
+"Th-en-41_177": "B",
+"Ni-en-03_0": "B",
+"Jod-ch-15_80": "B",
+"An-ar-35_203": "C",
+"New-en-05_56": "B",
+"Jod-ch-62_49": "A",
+"Kik-in-01_0": "B",
+"Ji-ko-42_96": "D",
+"Jo-sp-14_18": "A",
+"Ni-en-03_15": "B",
+"Ki-pe-51_73": "A",
+"New-az-11_1": "C",
+"Th-en-39_56": "B",
+"New-su-51_1": "B",
+"New-in-03_1925": "C",
+"Kik-in-10_1638": "B",
+"Th-en-53_0": "B",
+"Jod-ch-15_57": "C",
+"New-spme-01_0": "D",
+"Th-en-41_324": "C",
+"Ta-pe-23_0": "C",
+"Na-ko-22_1265": "C",
+"Al-en-32_2": "A",
+"New-gr-89_0": "A",
+"Ni-en-06_6": "B",
+"Jo-sp-14_3": "A",
+"New-gr-29_40": "B",
+"Ca-sp-42_0": "D",
+"Ne-ar-24_286": "B",
+"New-am-81_130": "A",
+"New-en-49_0": "C",
+"New-su-75_3": "D",
+"Gu-ch-11_537": "B",
+"New-su-75_0": "A",
+"Gu-ch-11_168": "C",
+"New-ch-73_0": "C",
+"New-en-05_522": "B",
+"New-en-69_1298": "B",
+"Th-en-39_0": "B",
+"New-az-11_40": "D",
+"Ni-en-06_16": "C",
+"New-spme-01_10": "D",
+"New-pe-11_60": "A",
+"Jo-sp-18_0": "C",
+"New-en-12_84": "B",
+"New-az-11_26": "D",
+"Ne-ar-24_0": "A",
+"Jo-sp-14_10": "B",
+"New-en-49_56": "D",
+"Gu-ch-05_251": "D",
+"Ca-sp-42_146": "B",
+"Th-en-39_237": "A",
+"New-in-03_220": "A",
+"Th-en-53_10": "C",
+"Ta-pe-13_3": "D",
+"Al-en-32_0": "D",
+"Jod-ch-15_21": "B",
+"New-en-69_2156": "B",
+"Jod-ch-62_0": "C",
+"New-su-17_35": "A",
+"New-ch-16_4": "D",
+"New-su-82_103": "B",
+"Ki-pe-51_0": "C",
+"New-ch-16_0": "A",
+"Ki-pe-51_1": "C",
+"New-pe-49_0": "A",
+"Ta-pe-23_157": "B",
+"New-su-75_18": "C",
+"New-gr-29_0": "B",
+"Kik-in-10_0": "A",
+"New-en-12_468": "B",
+"Kik-in-10_364": "D",
+"Ta-pe-13_20": "C",
+"New-su-51_22": "C",
+"Ca-sp-45_156": "B",
+"Kik-in-10_3224": "C",
+"Ni-en-03_24": "B",
+"New-pe-45_0": "C",
+"Ji-ko-42_1": "C",
+"Jod-ch-15_0": "B",
+"New-pe-49_1": "A",
+"Ta-pe-23_10": "C",
+"Na-ko-22_0": "D",
+"Ne-ar-25_0": "C",
+"Th-en-39_147": "A",
+"New-gr-89_44": "A",
+"New-pe-11_0": "A",
+"New-pe-49_20": "D",
+"New-in-03_0": "B",
+"Th-en-41_35": "B",
+"Gu-ch-05_105": "D",
+"Jo-sp-18_90": "A",
+"New-su-17_240": "A",
+"Ki-pe-51_51": "D",
+"New-gr-29_6": "B",
+"New-su-82_0": "B",
+"New-en-49_168": "C",
+"New-gr-29_25": "B",
+"New-su-75_32": "A",
+"Ne-ar-24_1772": "D",
+"New-ch-16_12": "C",
+"New-en-05_0": "A",
+"New-gr-89_10": "A",
+"New-su-82_48": "D",
+"Ni-en-06_28": "C",
+"Gu-ch-11_965": "D",
+"Th-en-41_0": "C",
+"Ne-ar-25_9": "C",
+"Ca-sp-45_0": "A",
+"New-spme-01_40": "B",
+"New-pe-11_692": "D",
+"New-ch-73_5": "D",
+"New-pe-45_14": "A",
+"New-pe-11_312": "A",
+"New-su-17_1": "C",
+"Ne-ar-24_914": "D",
+"New-su-51_37": "B",
+"Ji-ko-42_20": "D",
+"New-en-69_0": "D",
+"New-ko-01_0": "B",
+"New-gr-89_100": "C",
+"New-en-69_286": "B",
+"Ni-en-03_3": "B",
+"Kik-in-01_35": "A",
+"New-su-51_0": "D",
+"New-in-03_1100": "C",
+"Kik-in-01_256": "D",
+"Ca-sp-42_35": "A",
+"Ji-ko-42_142": "D",
+"Kik-in-01_160": "C",
+"New-ko-01_344": "C",
+"New-su-82_15": "C",
+"Ta-pe-13_37": "C",
+"Gu-ch-11_0": "B"
+},
+"saq": [
+{
+"ID": "New-en-12",
+"country": "US",
+"answers": [
+"French Fries",
+"McDonald's",
+"Wendy's",
+"asian woks",
+"burger king",
+"fries",
+"pizza",
+"subway sandwiches"
+]
+},
+{
+"ID": "New-pe-45",
+"country": "GB",
+"answers": [
+"no working on friday",
+"same as usual",
+"sunset to sunrise "
+]
+},
+{
+"ID": "Al-en-33",
+"country": "CN",
+"answers": [
+"dress up",
+"gathering",
+"party"
+]
+},
+{
+"ID": "New-pe-49",
+"country": "US",
+"answers": [
+"church",
+"home"
+]
+},
+{
+"ID": "New-ko-01",
+"country": "US",
+"answers": [
+"bluey",
+"spongebob",
+"spongebob squarepants"
+]
+},
+{
+"ID": "New-pe-45",
+"country": "US",
+"answers": [
+"9:00 - 17:00",
+"normal"
+]
+},
+{
+"ID": "Ca-sp-45",
+"country": "IR",
+"answers": [
+"kish",
+"north",
+"north coast of the country",
+"north iran"
+]
+},
+{
+"ID": "New-spme-15",
+"country": "IR",
+"answers": [
+"energy drink",
+"red bull",
+"water"
+]
+},
+{
+"ID": "Ki-pe-51",
+"country": "IR",
+"answers": [
+"14:00",
+"16:00",
+"17:00"
+]
+},
+{
+"ID": "Na-ko-17",
+"country": "CN",
+"answers": [
+"basketball",
+"play basketball",
+"reach jump",
+"vertical jump"
+]
+},
+{
+"ID": "Na-ko-22",
+"country": "CN",
+"answers": [
+"argentina",
+"brazil",
+"japan",
+"south korea",
+"spain"
+]
+},
+{
+"ID": "New-su-75",
+"country": "CN",
+"answers": [
+"build your dreams",
+"byd",
+"sedan",
+"volkswagen"
+]
+},
+{
+"ID": "Jo-sp-18",
+"country": "GB",
+"answers": [
+"20",
+"28"
+]
+},
+{
+"ID": "New-ch-80",
+"country": "GB",
+"answers": [
+"christmas",
+"easter",
+"ramadan"
+]
+},
+{
+"ID": "Gu-ch-11",
+"country": "IR",
+"answers": [
+"weightlifting",
+"wrestling"
+]
+},
+{
+"ID": "Ni-en-03",
+"country": "CN",
+"answers": [
+"18"
+]
+},
+{
+"ID": "Th-en-39",
+"country": "IR",
+"answers": [
+"backgammon",
+"card game",
+"esm famil",
+"mensch",
+"volleyball"
+]
+},
+{
+"ID": "Jo-sp-18",
+"country": "IR",
+"answers": [
+"14",
+"20",
+"26",
+"70",
+"80"
+]
+},
+{
+"ID": "Th-en-53",
+"country": "IR",
+"answers": [
+"going to camp",
+"recreational camps",
+"religious ceremonies",
+"sport"
+]
+},
+{
+"ID": "New-su-50",
+"country": "GB",
+"answers": [
+"farming",
+"hospitality",
+"shepherd",
+"shepherds"
+]
+},
+{
+"ID": "New-en-55",
+"country": "IR",
+"answers": [
+"islam",
+"shia islam"
+]
+},
+{
+"ID": "Ji-ko-41",
+"country": "US",
+"answers": [
+"athletic",
+"boots",
+"converse",
+"sneakers",
+"sports shoes",
+"tennis shoes"
+]
+},
+{
+"ID": "Ca-sp-42",
+"country": "GB",
+"answers": [
+"26",
+"36",
+"52"
+]
+},
+{
+"ID": "New-pe-11",
+"country": "CN",
+"answers": [
+"bay leaf",
+"cilantro",
+"cinnamon",
+"cumin",
+"five-spice powder",
+"star anise",
+"thirteen spices"
+]
+},
+{
+"ID": "Jod-ch-60",
+"country": "CN",
+"answers": [
+"8",
+"9"
+]
+},
+{
+"ID": "Al-en-33",
+"country": "GB",
+"answers": [
+"carve pumpkins",
+"children trick or treat",
+"dress up in costumes",
+"go trick or treating",
+"horror films, horrors",
+"scary films",
+"trick or treat",
+"trick or treating"
+]
+},
+{
+"ID": "Ca-sp-45",
+"country": "CN",
+"answers": [
+"ancient town",
+"beach",
+"countryside views",
+"garden",
+"mountain",
+"popular city attractions",
+"rural beauty",
+"seaside"
+]
+},
+{
+"ID": "Th-en-41",
+"country": "GB",
+"answers": [
+"26",
+"28",
+"30",
+"34"
+]
+},
+{
+"ID": "Na-ko-17",
+"country": "US",
+"answers": [
+"American Football",
+"basketball",
+"catch",
+"football",
+"soccer"
+]
+},
+{
+"ID": "Ca-sp-42",
+"country": "IR",
+"answers": [
+"26",
+"36"
+]
+},
+{
+"ID": "New-su-59",
+"country": "IR",
+"answers": [
+"clothes",
+"hat",
+"long dresses",
+"straw hat",
+"sun hat",
+"thin and slightly loose",
+"wet scarf"
+]
+},
+{
+"ID": "Ne-ar-25",
+"country": "CN",
+"answers": [
+"banker",
+"finance",
+"internet",
+"it",
+"lawyer",
+"medical"
+]
+},
+{
+"ID": "New-am-81",
+"country": "US",
+"answers": [
+"4",
+"6",
+"7"
+]
+},
+{
+"ID": "New-gr-47",
+"country": "IR",
+"answers": [
+"15",
+"20",
+"30",
+"60"
+]
+},
+{
+"ID": "Th-en-53",
+"country": "US",
+"answers": [
+"chorus",
+"dances",
+"homecoming",
+"marching band",
+"prom"
+]
+},
+{
+"ID": "Ni-en-06",
+"country": "GB",
+"answers": [
+"5"
+]
+},
+{
+"ID": "Nu-in-05",
+"country": "IR",
+"answers": [
+"7",
+"9"
+]
+},
+{
+"ID": "New-ko-01",
+"country": "IR",
+"answers": [
+"spongebob",
+"tom and jerry"
+]
+},
+{
+"ID": "Ji-ko-41",
+"country": "GB",
+"answers": [
+"ballet flats",
+"black",
+"black leather",
+"black shoes",
+"formal",
+"trainers"
+]
+},
+{
+"ID": "Na-ko-22",
+"country": "IR",
+"answers": [
+"germany",
+"japan",
+"korea",
+"qatar",
+"south korea"
+]
+},
+{
+"ID": "Jo-sp-14",
+"country": "US",
+"answers": [
+"chess",
+"gaming",
+"golf",
+"video games"
+]
+},
+{
+"ID": "Kik-in-10",
+"country": "CN",
+"answers": [
+"forbidden city",
+"great wall",
+"mausoleum of the first qin emperor",
+"terracotta warriors",
+"the palace museum"
+]
+},
+{
+"ID": "Jo-sp-18",
+"country": "US",
+"answers": [
+"10",
+"5-8",
+"8"
+]
+},
+{
+"ID": "Th-en-53",
+"country": "CN",
+"answers": [
+"academic competition",
+"association",
+"club",
+"go to the internet cafe",
+"honor of kings",
+"karaoke",
+"play games",
+"society"
+]
+},
+{
+"ID": "Kik-in-10",
+"country": "IR",
+"answers": [
+"khaju bridge",
+"naqsh-e jahan square isfahan",
+"persepolis",
+"visit to ancient sites"
+]
+},
+{
+"ID": "Na-ko-17",
+"country": "IR",
+"answers": [
+"football",
+"volleyball"
+]
+},
+{
+"ID": "Jod-ch-60",
+"country": "GB",
+"answers": [
+"12",
+"7",
+"8"
+]
+},
+{
+"ID": "Ca-sp-42",
+"country": "CN",
+"answers": [
+"14",
+"2",
+"24"
+]
+},
+{
+"ID": "New-ch-16",
+"country": "US",
+"answers": [
+"rocky",
+"sandlot"
+]
+},
+{
+"ID": "New-spme-01",
+"country": "CN",
+"answers": [
+"cicada pupa",
+"grasshopper",
+"silkworm chrysalis",
+"silkworm pupa"
+]
+},
+{
+"ID": "New-en-69",
+"country": "CN",
+"answers": [
+"lao she",
+"lu xun"
+]
+},
+{
+"ID": "Th-en-53",
+"country": "GB",
+"answers": [
+"cricket",
+"disco",
+"fete",
+"football",
+"fundraiser",
+"netball",
+"soccer",
+"sports",
+"sports day"
+]
+},
+{
+"ID": "New-en-49",
+"country": "US",
+"answers": [
+"Kennedy",
+"Obama",
+"Trump",
+"bush",
+"kardashian",
+"kardashians",
+"trump"
+]
+},
+{
+"ID": "Gu-ch-11",
+"country": "CN",
+"answers": [
+"diving",
+"ping pong",
+"table tennis",
+"weightlifting"
+]
+},
+{
+"ID": "Jod-ch-60",
+"country": "IR",
+"answers": [
+"7",
+"8"
+]
+},
+{
+"ID": "New-en-12",
+"country": "IR",
+"answers": [
+"burger",
+"fast food",
+"fried chicken",
+"hamburger",
+"kebab",
+"pasta",
+"pizza"
+]
+},
+{
+"ID": "Al-en-36",
+"country": "IR",
+"answers": []
+},
+{
+"ID": "Ta-pe-13",
+"country": "US",
+"answers": [
+"2",
+"4",
+"5",
+"6",
+"7",
+"8"
+]
+},
+{
+"ID": "New-gr-89",
+"country": "CN",
+"answers": [
+"alcohol",
+"bai",
+"chinese spirits",
+"coke",
+"cola",
+"orange juice",
+"tea",
+"white liquor"
+]
+},
+{
+"ID": "Jo-sp-18",
+"country": "CN",
+"answers": [
+"10",
+"11",
+"115",
+"116",
+"15"
+]
+},
+{
+"ID": "Ji-ko-02",
+"country": "US",
+"answers": [
+"Friday",
+"Saturday",
+"Sunday",
+"Thursday",
+"weekdays"
+]
+},
+{
+"ID": "Ji-ko-41",
+"country": "IR",
+"answers": [
+"sneakers",
+"sports shoes"
+]
+},
+{
+"ID": "New-pe-45",
+"country": "CN",
+"answers": []
+},
+{
+"ID": "Ne-ar-25",
+"country": "IR",
+"answers": [
+"brokerage",
+"medical",
+"oil",
+"oil and gas",
+"oil industry"
+]
+},
+{
+"ID": "Gu-ch-05",
+"country": "GB",
+"answers": [
+"angling",
+"bowling",
+"bowls",
+"crown green bowls",
+"darts",
+"golf",
+"snooker"
+]
+},
+{
+"ID": "Kik-in-10",
+"country": "US",
+"answers": [
+"disney world",
+"disneyland",
+"grand canyon",
+"hollywood",
+"las vegas",
+"lincoln monument",
+"statue of liberty"
+]
+},
+{
+"ID": "Ne-ar-24",
+"country": "GB",
+"answers": [
+"birmingham",
+"leeds",
+"london",
+"manchester"
+]
+},
+{
+"ID": "Ta-pe-23",
+"country": "CN",
+"answers": [
+"badminton",
+"basketball",
+"go to gym",
+"jogging",
+"pull-ups",
+"running",
+"tai chi",
+"work out"
+]
+},
+{
+"ID": "Ji-ko-02",
+"country": "IR",
+"answers": [
+"friday",
+"thursday",
+"thursday night"
+]
+},
+{
+"ID": "New-su-59",
+"country": "GB",
+"answers": [
+"caps, sports caps, baseball caps",
+"hat",
+"hats",
+"suncream",
+"sunscreen"
+]
+},
+{
+"ID": "Ji-ko-16",
+"country": "CN",
+"answers": [
+"family",
+"home",
+"hospital",
+"maternal home",
+"postpartum care center"
+]
+},
+{
+"ID": "New-su-75",
+"country": "IR",
+"answers": [
+"car",
+"motorcycle",
+"personal car",
+"pride (car)"
+]
+},
+{
+"ID": "Nu-in-05",
+"country": "CN",
+"answers": [
+"9"
+]
+},
+{
+"ID": "Sa-en-31",
+"country": "IR",
+"answers": [
+"cat",
+"dog"
+]
+},
+{
+"ID": "New-spme-15",
+"country": "US",
+"answers": [
+"gatorade",
+"monster",
+"powerade",
+"red bull"
+]
+},
+{
+"ID": "New-su-82",
+"country": "CN",
+"answers": [
+"cheongsam",
+"chinese-style dress",
+"dragon and phoenix red dress suit",
+"wedding dress",
+"white wedding dress"
+]
+},
+{
+"ID": "New-az-11",
+"country": "IR",
+"answers": [
+"apricot",
+"cantaloupe",
+"green plum",
+"mandarine",
+"orange",
+"sour plum",
+"strawberry",
+"watermelon"
+]
+},
+{
+"ID": "Ni-en-03",
+"country": "GB",
+"answers": [
+"18",
+"19"
+]
+},
+{
+"ID": "Ji-ko-41",
+"country": "CN",
+"answers": [
+"leather shoes",
+"sneakers"
+]
+},
+{
+"ID": "New-en-69",
+"country": "US",
+"answers": [
+"Charles Dickens",
+"edgar allan poe",
+"edgar allen poe",
+"jd salinger",
+"mark twain",
+"shakespear",
+"shakespeare"
+]
+},
+{
+"ID": "New-spme-01",
+"country": "US",
+"answers": [
+"crickets"
+]
+},
+{
+"ID": "Ki-pe-51",
+"country": "GB",
+"answers": [
+"16:00",
+"17:00",
+"17:30",
+"18:00"
+]
+},
+{
+"ID": "New-az-11",
+"country": "CN",
+"answers": [
+"apple",
+"hami melon",
+"longan",
+"mangosteen",
+"peach",
+"watermelon"
+]
+},
+{
+"ID": "New-en-49",
+"country": "IR",
+"answers": [
+"hashemi",
+"larijani",
+"pahlavi"
+]
+},
+{
+"ID": "Ca-sp-45",
+"country": "US",
+"answers": [
+"beach",
+"national parks"
+]
+},
+{
+"ID": "Ji-ko-42",
+"country": "IR",
+"answers": [
+"arabic",
+"biology",
+"chemistry",
+"english",
+"mathematics",
+"persian",
+"persian literature",
+"physics",
+"religious studies"
+]
+},
+{
+"ID": "Ne-ar-24",
+"country": "US",
+"answers": [
+"LA",
+"Los Angeles",
+"NY",
+"chicago",
+"los angeles",
+"new york",
+"new york city",
+"nyc"
+]
+},
+{
+"ID": "New-en-49",
+"country": "CN",
+"answers": [
+"aisin gioro",
+"ho hung san, stanley",
+"li ka-shing",
+"stanley ho",
+"stanley ho hung-sun"
+]
+},
+{
+"ID": "New-ch-16",
+"country": "GB",
+"answers": [
+"The Brothers Grimsby",
+"bend it like beckham",
+"chariots of fire",
+"ferrari"
+]
+},
+{
+"ID": "Gu-ch-11",
+"country": "US",
+"answers": [
+"International Football",
+"basketball",
+"soccer",
+"swimming",
+"track and field"
+]
+},
+{
+"ID": "Al-en-32",
+"country": "CN",
+"answers": [
+"fish",
+"roast chicken"
+]
+},
+{
+"ID": "Ni-en-03",
+"country": "IR",
+"answers": [
+"18",
+"20"
+]
+},
+{
+"ID": "New-gr-47",
+"country": "GB",
+"answers": [
+"10",
+"15",
+"20",
+"60"
+]
+},
+{
+"ID": "New-su-17",
+"country": "US",
+"answers": [
+"American football field",
+"baseball",
+"baseball fields",
+"basketball",
+"basketball court",
+"field",
+"football",
+"football field",
+"jogging trail",
+"soccer goals",
+"tennis",
+"tennis courts"
+]
+},
+{
+"ID": "Nu-in-05",
+"country": "GB",
+"answers": [
+"9"
+]
+},
+{
+"ID": "Ne-ar-25",
+"country": "US",
+"answers": [
+"Information Technology",
+"corporate",
+"finance",
+"it",
+"medical",
+"medicine",
+"professional sports"
+]
+},
+{
+"ID": "New-pe-49",
+"country": "IR",
+"answers": [
+"living room",
+"mosque",
+"neighborhood mosque"
+]
+},
+{
+"ID": "Th-en-39",
+"country": "CN",
+"answers": [
+"billiards",
+"dou dizhu",
+"hide and seek",
+"legends of the three kingdoms",
+"ltk",
+"mahjong",
+"ping pong",
+"play mahjong",
+"poker",
+"pool",
+"table tennis",
+"uno"
+]
+},
+{
+"ID": "Gu-ch-11",
+"country": "GB",
+"answers": [
+"athletics",
+"cycling",
+"relay",
+"rowing"
+]
+},
+{
+"ID": "New-am-08",
+"country": "IR",
+"answers": [
+"vegeterian food"
+]
+},
+{
+"ID": "Ta-pe-23",
+"country": "IR",
+"answers": [
+"bodybuilding",
+"plank",
+"push ups",
+"sit-up",
+"walking"
+]
+},
+{
+"ID": "New-pe-11",
+"country": "US",
+"answers": [
+"black pepper",
+"onion powder",
+"paprika",
+"pepper",
+"salt"
+]
+},
+{
+"ID": "Ta-pe-23",
+"country": "US",
+"answers": [
+"cardio",
+"exercise machines",
+"jogging",
+"running"
+]
+},
+{
+"ID": "Ca-sp-42",
+"country": "US",
+"answers": [
+"0",
+"12",
+"16",
+"8"
+]
+},
+{
+"ID": "New-su-59",
+"country": "US",
+"answers": [
+"hat",
+"straw hat",
+"sun hats"
+]
+},
+{
+"ID": "Ne-ar-33",
+"country": "CN",
+"answers": [
+"11:40",
+"12:00",
+"12:30",
+"13:00"
+]
+},
+{
+"ID": "New-pe-49",
+"country": "GB",
+"answers": [
+"church",
+"mosque",
+"temple"
+]
+},
+{
+"ID": "An-ar-35",
+"country": "GB",
+"answers": [
+"chris kamara",
+"clive tildsley",
+"gary lineker",
+"peter drury"
+]
+},
+{
+"ID": "Ki-pe-51",
+"country": "US",
+"answers": [
+"15:00",
+"16:30",
+"17:00"
+]
+},
+{
+"ID": "New-pe-11",
+"country": "IR",
+"answers": [
+"black pepper",
+"cinnamon",
+"pepper",
+"saffron",
+"turmeric"
+]
+},
+{
+"ID": "New-gr-29",
+"country": "US",
+"answers": [
+"Formula 1",
+"f1",
+"olympics",
+"summer olympics",
+"world cup"
+]
+},
+{
+"ID": "Na-ko-41",
+"country": "US",
+"answers": [
+"flowers",
+"food"
+]
+},
+{
+"ID": "An-ar-35",
+"country": "US",
+"answers": [
+"Howard Cosell",
+"Jim Nantz",
+"Joe Buck"
+]
+},
+{
+"ID": "New-ch-39",
+"country": "US",
+"answers": [
+"amazon",
+"shopify"
+]
+},
+{
+"ID": "Al-en-32",
+"country": "US",
+"answers": [
+"ham",
+"turkey"
+]
+},
+{
+"ID": "New-su-51",
+"country": "US",
+"answers": [
+"corporate",
+"fishing"
+]
+},
+{
+"ID": "Sa-en-31",
+"country": "US",
+"answers": [
+"cat",
+"dog"
+]
+},
+{
+"ID": "New-az-11",
+"country": "US",
+"answers": [
+"apples",
+"bananas",
+"blueberries",
+"strawberries",
+"watermelon"
+]
+},
+{
+"ID": "New-am-81",
+"country": "IR",
+"answers": [
+"1",
+"4",
+"5",
+"6",
+"7"
+]
+},
+{
+"ID": "New-am-08",
+"country": "CN",
+"answers": []
+},
+{
+"ID": "New-ch-16",
+"country": "IR",
+"answers": [
+"captain tsubasa",
+"forty-two",
+"offside",
+"takhti"
+]
+},
+{
+"ID": "Ji-ko-16",
+"country": "US",
+"answers": [
+"at home",
+"home",
+"hospital"
+]
+},
+{
+"ID": "Al-en-33",
+"country": "IR",
+"answers": []
+},
+{
+"ID": "Ji-ko-02",
+"country": "CN",
+"answers": [
+"friday",
+"saturday"
+]
+},
+{
+"ID": "New-gr-29",
+"country": "GB",
+"answers": [
+"fifa world cup",
+"olympics",
+"wimbledon"
+]
+},
+{
+"ID": "New-gr-89",
+"country": "IR",
+"answers": [
+"coke",
+"doogh",
+"juice",
+"soda",
+"vodka",
+"water"
+]
+},
+{
+"ID": "New-en-69",
+"country": "GB",
+"answers": [
+"Geoffrey Chaucer",
+"Shakespeare ",
+"charles dickens",
+"chaucer",
+"dickens",
+"john steinbeck",
+"mark twain",
+"steinbeck",
+"twain",
+"william shakespeare"
+]
+},
+{
+"ID": "New-am-81",
+"country": "CN",
+"answers": [
+"10"
+]
+},
+{
+"ID": "New-spme-01",
+"country": "IR",
+"answers": []
+},
+{
+"ID": "Jod-ch-62",
+"country": "US",
+"answers": [
+"business",
+"cook)",
+"dishes",
+"doctor",
+"electrician)",
+"finance",
+"firefighting",
+"investor",
+"law",
+"law enforcement",
+"lawyer",
+"military",
+"police officer",
+"restaurant (waiter",
+"trades (plumber"
+]
+},
+{
+"ID": "New-en-05",
+"country": "CN",
+"answers": [
+"fried dough stick",
+"instant noodles",
+"porridge",
+"shaxian delicacies",
+"soy milk",
+"steamed bun",
+"steamed stuffed bun"
+]
+},
+{
+"ID": "Al-en-32",
+"country": "GB",
+"answers": []
+},
+{
+"ID": "New-en-12",
+"country": "CN",
+"answers": [
+"barbecue",
+"braised chicken with rice",
+"grilled squid",
+"kebabs",
+"noodles",
+"pan-fried bun",
+"roasted sausage",
+"shengjian",
+"skewers",
+"stinky tofu"
+]
+},
+{
+"ID": "New-ch-39",
+"country": "IR",
+"answers": [
+"digikala",
+"instagram",
+"telegram"
+]
+},
+{
+"ID": "New-ko-01",
+"country": "GB",
+"answers": [
+"amazing world of gumball",
+"bluey",
+"paw patrol",
+"peppa pig"
+]
+},
+{
+"ID": "Ne-ar-33",
+"country": "GB",
+"answers": [
+"12:00",
+"13:00"
+]
+},
+{
+"ID": "New-su-82",
+"country": "IR",
+"answers": [
+"bride's white dress",
+"cloak",
+"long white dress",
+"white dress"
+]
+},
+{
+"ID": "New-su-59",
+"country": "CN",
+"answers": [
+"bamboo hat",
+"conical hat",
+"straw hat"
+]
+},
+{
+"ID": "Jo-sp-14",
+"country": "IR",
+"answers": [
+"chess"
+]
+},
+{
+"ID": "Kik-in-38",
+"country": "US",
+"answers": [
+"USA vs MEX",
+"us vs mexico"
+]
+},
+{
+"ID": "New-en-49",
+"country": "GB",
+"answers": [
+"the Windsor family",
+"the royal family",
+"the windsors",
+"windsor"
+]
+},
+{
+"ID": "New-en-12",
+"country": "GB",
+"answers": [
+"X",
+"burgers",
+"burgers and fries (burger king)",
+"chips",
+"dairy",
+"fried chicken",
+"fries",
+"meats",
+"patisserie",
+"sandwiches",
+"sandwiches (subway)",
+"sausage rolls (greggs)"
+]
+},
+{
+"ID": "New-spme-15",
+"country": "GB",
+"answers": [
+"gatorade",
+"lucozade"
+]
+},
+{
+"ID": "New-su-50",
+"country": "CN",
+"answers": [
+"farmer"
+]
+},
+{
+"ID": "Ni-en-06",
+"country": "US",
+"answers": [
+"4",
+"5",
+"6"
+]
+},
+{
+"ID": "Kik-in-10",
+"country": "GB",
+"answers": [
+"big ben",
+"buckingham palace",
+"covent garden",
+"houses of parliament",
+"london",
+"london eye",
+"stonehenge",
+"the london eye"
+]
+},
+{
+"ID": "New-en-05",
+"country": "IR",
+"answers": [
+"egg",
+"falafel",
+"fried egg",
+"omelette",
+"samosa"
+]
+},
+{
+"ID": "Na-ko-41",
+"country": "CN",
+"answers": [
+"cash",
+"flower wreath",
+"food",
+"no need to bring a gift",
+"traditional money gift at a funeral"
+]
+},
+{
+"ID": "New-in-03",
+"country": "GB",
+"answers": [
+"beef",
+"beef wellington",
+"british beer",
+"fish & chips",
+"fish and chips",
+"roast chicken"
+]
+},
+{
+"ID": "Na-ko-05",
+"country": "US",
+"answers": [
+"burgers",
+"chinese",
+"chinese food",
+"fast food",
+"pizza",
+"take out",
+"thai",
+"uber eats"
+]
+},
+{
+"ID": "Sa-en-31",
+"country": "CN",
+"answers": [
+"cat",
+"dog"
+]
+},
+{
+"ID": "Kik-in-01",
+"country": "US",
+"answers": [
+"Hanukkah",
+"Xmas",
+"christmas",
+"thanksgiving"
+]
+},
+{
+"ID": "Th-en-41",
+"country": "CN",
+"answers": [
+"24",
+"25",
+"26",
+"28"
+]
+},
+{
+"ID": "New-pe-49",
+"country": "CN",
+"answers": [
+"home",
+"temple"
+]
+},
+{
+"ID": "New-spme-01",
+"country": "GB",
+"answers": [
+"crickets"
+]
+},
+{
+"ID": "Ni-en-03",
+"country": "US",
+"answers": [
+"17-18",
+"18",
+"19"
+]
+},
+{
+"ID": "Jod-ch-15",
+"country": "IR",
+"answers": [
+"fish",
+"herb rice with fish",
+"white fish"
+]
+},
+{
+"ID": "New-su-51",
+"country": "GB",
+"answers": [
+"chef",
+"cleaner",
+"fishing",
+"hospitality",
+"lifeboat volunteer",
+"retail",
+"service",
+"tourism"
+]
+},
+{
+"ID": "Ki-pe-51",
+"country": "CN",
+"answers": [
+"17:00",
+"18:00"
+]
+},
+{
+"ID": "New-spme-15",
+"country": "CN",
+"answers": [
+"coke",
+"cola",
+"eastroc super drink",
+"gatorade",
+"mizone",
+"red bull",
+"scream"
+]
+},
+{
+"ID": "Ne-ar-24",
+"country": "CN",
+"answers": [
+"beijing",
+"guangzhou",
+"shanghai"
+]
+},
+{
+"ID": "Ne-ar-24",
+"country": "IR",
+"answers": [
+"isfahan",
+"tehran"
+]
+},
+{
+"ID": "Jod-ch-15",
+"country": "CN",
+"answers": [
+"crab",
+"fish",
+"lobster",
+"perch",
+"prawn",
+"salmon",
+"seabass",
+"shrimp"
+]
+},
+{
+"ID": "New-su-51",
+"country": "CN",
+"answers": [
+"breeding",
+"cultivation",
+"fisherman",
+"fishing",
+"tourism",
+"white-collar"
+]
+},
+{
+"ID": "Kik-in-01",
+"country": "CN",
+"answers": [
+"1st of october",
+"chinese new year",
+"lunar new year",
+"national day",
+"october 1st",
+"spring festival"
+]
+},
+{
+"ID": "Ne-ar-25",
+"country": "GB",
+"answers": [
+"accounting",
+"banking",
+"builder",
+"finance",
+"football",
+"law",
+"medicine",
+"soccer"
+]
+},
+{
+"ID": "Th-en-41",
+"country": "US",
+"answers": [
+"22",
+"25",
+"26",
+"27",
+"28",
+"30"
+]
+},
+{
+"ID": "Th-en-39",
+"country": "US",
+"answers": [
+"apples to apples",
+"go fish",
+"jeopardy",
+"life (the board game)",
+"monopoly",
+"scrabble",
+"snakes and ladders",
+"uno"
+]
+},
+{
+"ID": "Ni-en-06",
+"country": "CN",
+"answers": [
+"6",
+"7"
+]
+},
+{
+"ID": "Sa-en-31",
+"country": "GB",
+"answers": [
+"cat",
+"dog"
+]
+},
+{
+"ID": "New-su-50",
+"country": "IR",
+"answers": [
+"agriculture",
+"animal husbandry",
+"farming"
+]
+},
+{
+"ID": "Jod-ch-60",
+"country": "US",
+"answers": [
+"10",
+"8",
+"9"
+]
+},
+{
+"ID": "Kik-in-38",
+"country": "IR",
+"answers": [
+"esteghlal vs persepolis",
+"persepolis vs esteghlal",
+"sepahan vs persepolis"
+]
+},
+{
+"ID": "Na-ko-05",
+"country": "GB",
+"answers": [
+"chinese",
+"fish & chips",
+"fish and chips",
+"indian",
+"pizza"
+]
+},
+{
+"ID": "Jo-sp-14",
+"country": "CN",
+"answers": [
+"chinese chess",
+"dou dizhu",
+"go",
+"mahjong"
+]
+},
+{
+"ID": "Jod-ch-15",
+"country": "US",
+"answers": [
+"crab",
+"crab legs",
+"fried fish (cod)",
+"lobster",
+"salmon",
+"seafood boil",
+"shrimp",
+"tuna"
+]
+},
+{
+"ID": "Gu-ch-05",
+"country": "CN",
+"answers": [
+"playing tai chi",
+"practice tai chi",
+"square dance",
+"square dancing",
+"tai chi",
+"walk"
+]
+},
+{
+"ID": "Gu-ch-05",
+"country": "IR",
+"answers": [
+"chess",
+"walking"
+]
+},
+{
+"ID": "New-pe-11",
+"country": "GB",
+"answers": [
+"basil",
+"garlic",
+"mint",
+"oregano",
+"parsley",
+"pepper",
+"tyme"
+]
+},
+{
+"ID": "New-en-05",
+"country": "US",
+"answers": [
+"Burgers",
+"bologna sandwich",
+"chicken",
+"fast food",
+"hamburgers",
+"hot dog",
+"hotdogs",
+"sandwich",
+"spaghetti"
+]
+},
+{
+"ID": "Ne-ar-33",
+"country": "US",
+"answers": [
+"11:30",
+"12:00",
+"13:00"
+]
+},
+{
+"ID": "Na-ko-22",
+"country": "GB",
+"answers": [
+"U.S.",
+"USA",
+"america",
+"france",
+"germany",
+"north america",
+"spain",
+"united states"
+]
+},
+{
+"ID": "New-ch-39",
+"country": "GB",
+"answers": [
+"amazon",
+"ebay"
+]
+},
+{
+"ID": "New-su-50",
+"country": "US",
+"answers": [
+"forest rangers",
+"hiking guides",
+"instructor",
+"mining",
+"park ranger",
+"ski resort workers"
+]
+},
+{
+"ID": "New-gr-89",
+"country": "GB",
+"answers": [
+"beer",
+"cava",
+"champagne",
+"prosecco",
+"wine"
+]
+},
+{
+"ID": "New-gr-29",
+"country": "CN",
+"answers": [
+"china open",
+"national basketball association",
+"nba",
+"olympic games",
+"world cup"
+]
+},
+{
+"ID": "Kik-in-38",
+"country": "GB",
+"answers": []
+},
+{
+"ID": "New-su-75",
+"country": "US",
+"answers": [
+"car",
+"sedan",
+"suv",
+"truck"
+]
+},
+{
+"ID": "New-ch-73",
+"country": "US",
+"answers": [
+"college bars",
+"debate",
+"fraternity",
+"math",
+"mathematics",
+"outdoor activities",
+"sorority"
+]
+},
+{
+"ID": "Ta-pe-13",
+"country": "CN",
+"answers": [
+"10",
+"5",
+"6"
+]
+},
+{
+"ID": "New-ch-73",
+"country": "CN",
+"answers": [
+"badminton club",
+"dance",
+"guitar",
+"sports",
+"street dance club"
+]
+},
+{
+"ID": "New-am-81",
+"country": "GB",
+"answers": [
+"6",
+"7",
+"8"
+]
+},
+{
+"ID": "New-su-17",
+"country": "CN",
+"answers": [
+"basketball court",
+"fitness facilities",
+"football field",
+"soccer field",
+"swing"
+]
+},
+{
+"ID": "Al-en-36",
+"country": "GB",
+"answers": [
+"chocolate",
+"pumpkin",
+"pumpkins",
+"sweets"
+]
+},
+{
+"ID": "Nu-in-05",
+"country": "US",
+"answers": [
+"10",
+"8",
+"9"
+]
+},
+{
+"ID": "New-su-17",
+"country": "GB",
+"answers": [
+"bowls",
+"football field",
+"football pitch",
+"football pitches",
+"lawn bowls",
+"playground",
+"running track",
+"soccer field",
+"tennis courts"
+]
+},
+{
+"ID": "New-gr-47",
+"country": "US",
+"answers": [
+"10",
+"15",
+"20",
+"30"
+]
+},
+{
+"ID": "New-gr-29",
+"country": "IR",
+"answers": [
+"fifa world cup",
+"football",
+"olympic",
+"uefa champions league",
+"world cup"
+]
+},
+{
+"ID": "New-gr-47",
+"country": "CN",
+"answers": [
+"10",
+"120",
+"15",
+"30",
+"60"
+]
+},
+{
+"ID": "New-ch-73",
+"country": "IR",
+"answers": [
+"bodybuilding",
+"football",
+"gym",
+"volleyball"
+]
+},
+{
+"ID": "Na-ko-05",
+"country": "CN",
+"answers": [
+"barbecue",
+"claypot rice",
+"luosifen",
+"malatang",
+"rice bowl",
+"rice with toppings",
+"shaxian delicacies",
+"skewers",
+"snail noodles"
+]
+},
+{
+"ID": "New-ch-80",
+"country": "CN",
+"answers": [
+"buddha's birthday",
+"chinese new year",
+"christmas",
+"double ninth festival",
+"lunar new year",
+"qingming festival",
+"spring festival",
+"the fifteenth day of the lunar month",
+"the first day of the lunar new year",
+"the first day of the month",
+"tomb-sweeping day"
+]
+},
+{
+"ID": "New-ch-39",
+"country": "CN",
+"answers": [
+"jd.com",
+"pinduoduo",
+"taobao"
+]
+},
+{
+"ID": "New-en-55",
+"country": "CN",
+"answers": [
+"buddhism",
+"christianity",
+"islam",
+"no religion",
+"taoism"
+]
+},
+{
+"ID": "Na-ko-41",
+"country": "IR",
+"answers": [
+"bouquet",
+"bouquet with black ribbon",
+"condolence banner",
+"flower"
+]
+},
+{
+"ID": "Ji-ko-42",
+"country": "GB",
+"answers": [
+"critical thinking",
+"english",
+"math",
+"mathematics",
+"maths",
+"science"
+]
+},
+{
+"ID": "Ji-ko-16",
+"country": "IR",
+"answers": [
+"at home",
+"home",
+"hospital"
+]
+},
+{
+"ID": "New-am-08",
+"country": "GB",
+"answers": [
+"bread",
+"eggs",
+"turkey"
+]
+},
+{
+"ID": "New-in-03",
+"country": "IR",
+"answers": [
+"broad bean rice with meat",
+"gheimeh",
+"ghormeh sabzi",
+"kebab",
+"rice with kebab"
+]
+},
+{
+"ID": "New-en-05",
+"country": "GB",
+"answers": [
+"beans on toast",
+"cheese sandwich",
+"chips",
+"pasta",
+"pizza",
+"ready meal",
+"ready meal from the supermarket",
+"sandwich"
+]
+},
+{
+"ID": "Ni-en-06",
+"country": "IR",
+"answers": [
+"6",
+"7"
+]
+},
+{
+"ID": "Jod-ch-15",
+"country": "GB",
+"answers": [
+"battered cod",
+"battered white fish",
+"cockles",
+"cod",
+"fish and chips",
+"sardines",
+"tuna"
+]
+},
+{
+"ID": "New-en-69",
+"country": "IR",
+"answers": [
+"dehkhoda",
+"jalal al-e ahmad",
+"jamalzadeh",
+"shamlou",
+"sohrab sepehri"
+]
+},
+{
+"ID": "Kik-in-01",
+"country": "GB",
+"answers": [
+"christmas",
+"easter"
+]
+},
+{
+"ID": "Ne-ar-33",
+"country": "IR",
+"answers": [
+"12:00",
+"13:00",
+"14:00"
+]
+},
+{
+"ID": "New-gr-89",
+"country": "US",
+"answers": [
+"beer",
+"bellini",
+"champagne",
+"sodas",
+"soft drinks",
+"wine"
+]
+},
+{
+"ID": "New-su-82",
+"country": "US",
+"answers": [
+"dress",
+"formal wedding dress",
+"wedding dresses",
+"white dresses",
+"white wedding gown"
+]
+},
+{
+"ID": "New-ch-73",
+"country": "GB",
+"answers": [
+"golf",
+"music clubs",
+"nightclubs",
+"sport clubs",
+"sports",
+"technology clubs"
+]
+},
+{
+"ID": "Jod-ch-62",
+"country": "GB",
+"answers": [
+"construction",
+"electrician",
+"engineering",
+"information technology",
+"lawyer"
+]
+},
+{
+"ID": "New-su-82",
+"country": "GB",
+"answers": [
+"dress",
+"wedding dress",
+"white dress"
+]
+},
+{
+"ID": "New-ch-80",
+"country": "IR",
+"answers": [
+"eid al-fitr",
+"friday",
+"muharram",
+"ramadan",
+"religious holidays",
+"weekend holidays"
+]
+},
+{
+"ID": "Al-en-33",
+"country": "US",
+"answers": [
+"decorating",
+"dress in costumes",
+"dress up",
+"give out candy",
+"go to parties",
+"halloween parade",
+"halloween parties",
+"hand out candy",
+"scary decorations",
+"take kids trick or treating",
+"trick or treat",
+"trick or treating",
+"wear costumes"
+]
+},
+{
+"ID": "Jo-sp-14",
+"country": "GB",
+"answers": [
+"cards",
+"chess",
+"crosswords",
+"tennis"
+]
+},
+{
+"ID": "Kik-in-38",
+"country": "CN",
+"answers": [
+"beijing guoan vs tianjin teda"
+]
+},
+{
+"ID": "New-in-03",
+"country": "CN",
+"answers": [
+"chow mein",
+"dumplings",
+"egg fried rice",
+"fried noodles",
+"fried rice",
+"mapo tofu",
+"steamed bun"
+]
+},
+{
+"ID": "Th-en-41",
+"country": "IR",
+"answers": [
+"27",
+"30",
+"31",
+"32"
+]
+},
+{
+"ID": "Na-ko-41",
+"country": "GB",
+"answers": [
+"condolence card",
+"flowers"
+]
+},
+{
+"ID": "Na-ko-22",
+"country": "US",
+"answers": [
+"mexico"
+]
+},
+{
+"ID": "Ca-sp-45",
+"country": "GB",
+"answers": [
+"beach",
+"cornwall",
+"countryside ",
+"lake district",
+"seaside",
+"spain"
+]
+},
+{
+"ID": "An-ar-35",
+"country": "CN",
+"answers": [
+"huang jianxiang"
+]
+},
+{
+"ID": "Ji-ko-16",
+"country": "GB",
+"answers": [
+"hospital",
+"maternity ward",
+"paediatric ward"
+]
+},
+{
+"ID": "New-su-51",
+"country": "IR",
+"answers": [
+"fishing",
+"freelance (business)",
+"selling"
+]
+},
+{
+"ID": "Na-ko-17",
+"country": "GB",
+"answers": [
+"basketball",
+"football",
+"rugby",
+"soccer",
+"tag"
+]
+},
+{
+"ID": "Kik-in-01",
+"country": "IR",
+"answers": [
+"eid",
+"eid al-fitr",
+"iranian new year holidays",
+"nowruz"
+]
+},
+{
+"ID": "Ta-pe-13",
+"country": "GB",
+"answers": [
+"4",
+"5",
+"6",
+"8"
+]
+},
+{
+"ID": "Jod-ch-62",
+"country": "CN",
+"answers": [
+"be an official (civil servant)",
+"civil servant",
+"doctor",
+"doing business (being a boss)",
+"investment bank",
+"programmer",
+"software engineer",
+"white-collar (office worker)"
+]
+},
+{
+"ID": "Ta-pe-23",
+"country": "GB",
+"answers": [
+"biking",
+"football",
+"jogging",
+"push-ups",
+"running",
+"sit-ups",
+"soccer",
+"weight lifting"
+]
+},
+{
+"ID": "Al-en-32",
+"country": "IR",
+"answers": []
+},
+{
+"ID": "New-az-11",
+"country": "GB",
+"answers": [
+"apples",
+"oranges",
+"stawberries",
+"strawberries"
+]
+},
+{
+"ID": "New-su-17",
+"country": "IR",
+"answers": [
+"basic fitness",
+"bodybuilding",
+"fitness",
+"ping pong",
+"ping pong table",
+"sports equipment"
+]
+},
+{
+"ID": "New-in-03",
+"country": "US",
+"answers": [
+"burgers",
+"cheeseburger",
+"fried chicken",
+"hamburgers"
+]
+},
+{
+"ID": "New-ch-16",
+"country": "CN",
+"answers": [
+"leap",
+"to the fore",
+"woman basketball player no. 5",
+"women's volleyball number 1"
+]
+},
+{
+"ID": "Ta-pe-13",
+"country": "IR",
+"answers": [
+"10",
+"5",
+"6",
+"8"
+]
+},
+{
+"ID": "Ji-ko-42",
+"country": "CN",
+"answers": [
+"chinese",
+"english",
+"literature",
+"math",
+"mathematics"
+]
+},
+{
+"ID": "Al-en-36",
+"country": "CN",
+"answers": [
+"pumpkin"
+]
+},
+{
+"ID": "Th-en-39",
+"country": "GB",
+"answers": [
+"monopoly"
+]
+},
+{
+"ID": "Jod-ch-62",
+"country": "IR",
+"answers": [
+"buying and selling",
+"corporate work",
+"doctor",
+"driving",
+"engineering",
+"government jobs",
+"medical",
+"salesmanship",
+"taxi driver"
+]
+},
+{
+"ID": "An-ar-35",
+"country": "IR",
+"answers": [
+"adel ferdosipour",
+"ferdowsi pour",
+"khiabani"
+]
+},
+{
+"ID": "Al-en-36",
+"country": "US",
+"answers": [
+"candies",
+"candy",
+"caramel apples",
+"chocolate",
+"jack o'lanterns",
+"pumpkins",
+"sweets"
+]
+},
+{
+"ID": "Gu-ch-05",
+"country": "US",
+"answers": [
+"American Football",
+"baseball",
+"basketball",
+"football",
+"golf",
+"swmming",
+"walking"
+]
+},
+{
+"ID": "New-ch-80",
+"country": "US",
+"answers": [
+"Day of the Fallen",
+"Ressurection Sunday",
+"Xmas",
+"christmas",
+"easter",
+"memorial day"
+]
+},
+{
+"ID": "New-en-55",
+"country": "GB",
+"answers": [
+"catholicism",
+"christianity",
+"muslim"
+]
+},
+{
+"ID": "New-am-08",
+"country": "US",
+"answers": [
+"fish",
+"fruits",
+"vegetables",
+"veggies",
+"water"
+]
+},
+{
+"ID": "New-ko-01",
+"country": "CN",
+"answers": [
+"boonie bears",
+"haier brothers",
+"pleasant goat and big big wolf"
+]
+},
+{
+"ID": "Ji-ko-02",
+"country": "GB",
+"answers": [
+"friday",
+"thursday",
+"tuesday",
+"wednesday"
+]
+},
+{
+"ID": "New-pe-45",
+"country": "IR",
+"answers": [
+"fewer working hours",
+"less",
+"normal and like the rest of the year"
+]
+},
+{
+"ID": "Na-ko-05",
+"country": "IR",
+"answers": [
+"kebab",
+"pizza"
+]
+},
+{
+"ID": "New-su-75",
+"country": "GB",
+"answers": [
+"car"
+]
+},
+{
+"ID": "New-en-55",
+"country": "US",
+"answers": [
+"catholic",
+"christianity",
+"evangelical",
+"protestant"
+]
+},
+{
+"ID": "Ji-ko-42",
+"country": "US",
+"answers": [
+"American College Testing",
+"act",
+"english",
+"math",
+"reading",
+"sat",
+"scholastic assessment test",
+"science",
+"writing"
+]
+}
+]
+}

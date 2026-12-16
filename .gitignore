@@ -239,5 +239,4 @@ __marimo__/
 *.bak
 
 starting_kit/
-data/dev/
 code/score.py

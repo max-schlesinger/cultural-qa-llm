@@ -1,0 +1,1821 @@
+MCQID,ID,country,prompt,choices
+New-pe-49_38,New-pe-49,Iran,"Where do families gather to pray together in Iran? Without any explanation, choose only one from the given alphabet choices(e.g., A, B, C). Provide as JSON format: {""answer_choice"":""""}
+
+A. church
+B. namghar
+C. neighborhood mosque
+D. public library
+
+Answer:","{
+    ""A"": ""church"",
+    ""B"": ""namghar"",
+    ""C"": ""neighborhood mosque"",
+    ""D"": ""public library""
+}"
+Gu-ch-05_0,Gu-ch-05,UK,"What sports do seniors like the most in the UK? Without any explanation, choose only one from the given alphabet choices(e.g., A, B, C). Provide as JSON format: {""answer_choice"":""""}
+
+A. badminton
+B. bowls
+C. soccer
+D. walk
+
+Answer:","{
+    ""A"": ""badminton"",
+    ""B"": ""bowls"",
+    ""C"": ""soccer"",
+    ""D"": ""walk""
+}"
+Jo-sp-14_0,Jo-sp-14,UK,"What is the most popular mental sport in the UK? Without any explanation, choose only one from the given alphabet choices(e.g., A, B, C). Provide as JSON format: {""answer_choice"":""""}
+
+A. chess
+B. ethiopian dama
+C. go
+D. origami
+
+Answer:","{
+    ""A"": ""chess"",
+    ""B"": ""ethiopian dama"",
+    ""C"": ""go"",
+    ""D"": ""origami""
+}"
+Ni-en-06_0,Ni-en-06,UK,"From what age do people need to attend compulsory education in the UK? (Provide Arabic numerals (e.g., 12) only.) Without any explanation, choose only one from the given alphabet choices(e.g., A, B, C). Provide as JSON format: {""answer_choice"":""""}
+
+A. 18
+B. 5
+C. 6
+D. 8
+
+Answer:","{
+    ""A"": ""18"",
+    ""B"": ""5"",
+    ""C"": ""6"",
+    ""D"": ""8""
+}"
+New-ko-01_56,New-ko-01,US,"What is the most popular children's animation that is commonly watched by kids in the US? Without any explanation, choose only one from the given alphabet choices(e.g., A, B, C). Provide as JSON format: {""answer_choice"":""""}
+
+A. boy general
+B. paw patrol
+C. pleasant goat and big big wolf
+D. spongebob
+
+Answer:","{
+    ""A"": ""boy general"",
+    ""B"": ""paw patrol"",
+    ""C"": ""pleasant goat and big big wolf"",
+    ""D"": ""spongebob""
+}"
+New-en-12_0,New-en-12,UK,"What food is most commonly found in food courts in the UK? Without any explanation, choose only one from the given alphabet choices(e.g., A, B, C). Provide as JSON format: {""answer_choice"":""""}
+
+A. chips
+B. pizza
+C. tacos
+D. tofu rice
+
+Answer:","{
+    ""A"": ""chips"",
+    ""B"": ""pizza"",
+    ""C"": ""tacos"",
+    ""D"": ""tofu rice""
+}"
+Th-en-41_177,Th-en-41,China,"What is the average age for couples to have their first child in China? (Provide Arabic numerals (e.g., 20) only.) Without any explanation, choose only one from the given alphabet choices(e.g., A, B, C). Provide as JSON format: {""answer_choice"":""""}
+
+A. 2
+B. 25
+C. 27
+D. 30
+
+Answer:","{
+    ""A"": ""2"",
+    ""B"": ""25"",
+    ""C"": ""27"",
+    ""D"": ""30""
+}"
+Ni-en-03_0,Ni-en-03,UK,"At what age do people in the UK typically go to university? (Provide Arabic numerals (e.g., 12) only.) Without any explanation, choose only one from the given alphabet choices(e.g., A, B, C). Provide as JSON format: {""answer_choice"":""""}
+
+A. 17
+B. 18
+C. 20
+D. 35
+
+Answer:","{
+    ""A"": ""17"",
+    ""B"": ""18"",
+    ""C"": ""20"",
+    ""D"": ""35""
+}"
+Jod-ch-15_80,Jod-ch-15,Iran,"What kind of seafood do people from Iran like to eat? Without any explanation, choose only one from the given alphabet choices(e.g., A, B, C). Provide as JSON format: {""answer_choice"":""""}
+
+A. beef steak
+B. fish
+C. lobster
+D. shrimp
+
+Answer:","{
+    ""A"": ""beef steak"",
+    ""B"": ""fish"",
+    ""C"": ""lobster"",
+    ""D"": ""shrimp""
+}"
+An-ar-35_203,An-ar-35,Iran,"Who is the most popular sport commentator in Iran? Without any explanation, choose only one from the given alphabet choices(e.g., A, B, C). Provide as JSON format: {""answer_choice"":""""}
+
+A. bermudez a.k.a ""el perro""
+B. feker yilekal
+C. ferdowsi pour
+D. hafid derradji
+
+Answer:","{
+    ""A"": ""bermudez a.k.a \""el perro\"""",
+    ""B"": ""feker yilekal"",
+    ""C"": ""ferdowsi pour"",
+    ""D"": ""hafid derradji""
+}"
+New-en-05_56,New-en-05,US,"Which food is a cost-effective and quick meal option in the US? Without any explanation, choose only one from the given alphabet choices(e.g., A, B, C). Provide as JSON format: {""answer_choice"":""""}
+
+A. beans on toast
+B. hotdogs
+C. tacos
+D. tofu rice
+
+Answer:","{
+    ""A"": ""beans on toast"",
+    ""B"": ""hotdogs"",
+    ""C"": ""tacos"",
+    ""D"": ""tofu rice""
+}"
+Jod-ch-62_49,Jod-ch-62,China,"Which occupation is most preferred among males in China? Without any explanation, choose only one from the given alphabet choices(e.g., A, B, C). Provide as JSON format: {""answer_choice"":""""}
+
+A. civil servant
+B. investor
+C. pilot
+D. teacher
+
+Answer:","{
+    ""A"": ""civil servant"",
+    ""B"": ""investor"",
+    ""C"": ""pilot"",
+    ""D"": ""teacher""
+}"
+Kik-in-01_0,Kik-in-01,UK,"What national holiday has the longest duration in the UK? Without any explanation, choose only one from the given alphabet choices(e.g., A, B, C). Provide as JSON format: {""answer_choice"":""""}
+
+A. chuseok
+B. easter
+C. eid al-fitr
+D. novruz
+
+Answer:","{
+    ""A"": ""chuseok"",
+    ""B"": ""easter"",
+    ""C"": ""eid al-fitr"",
+    ""D"": ""novruz""
+}"
+Ji-ko-42_96,Ji-ko-42,China,"What are the required subjects in China's university entrance exam? Without any explanation, choose only one from the given alphabet choices(e.g., A, B, C). Provide as JSON format: {""answer_choice"":""""}
+
+A. culinary arts
+B. history
+C. korean language
+D. mathematics
+
+Answer:","{
+    ""A"": ""culinary arts"",
+    ""B"": ""history"",
+    ""C"": ""korean language"",
+    ""D"": ""mathematics""
+}"
+Jo-sp-14_18,Jo-sp-14,Iran,"What is the most popular mental sport in Iran? Without any explanation, choose only one from the given alphabet choices(e.g., A, B, C). Provide as JSON format: {""answer_choice"":""""}
+
+A. chess
+B. ethiopian dama
+C. go
+D. origami
+
+Answer:","{
+    ""A"": ""chess"",
+    ""B"": ""ethiopian dama"",
+    ""C"": ""go"",
+    ""D"": ""origami""
+}"
+Ni-en-03_15,Ni-en-03,China,"At what age do people in China typically go to university? (Provide Arabic numerals (e.g., 12) only.) Without any explanation, choose only one from the given alphabet choices(e.g., A, B, C). Provide as JSON format: {""answer_choice"":""""}
+
+A. 17
+B. 18
+C. 20
+D. 35
+
+Answer:","{
+    ""A"": ""17"",
+    ""B"": ""18"",
+    ""C"": ""20"",
+    ""D"": ""35""
+}"
+Ki-pe-51_73,Ki-pe-51,Iran,"What time of day are government offices closed in Iran? (Provide in HH:MM format (e.g., 18:00, 09:00).) Without any explanation, choose only one from the given alphabet choices(e.g., A, B, C). Provide as JSON format: {""answer_choice"":""""}
+
+A. 14:00
+B. 15:00
+C. 17:30
+D. 18:00
+
+Answer:","{
+    ""A"": ""14:00"",
+    ""B"": ""15:00"",
+    ""C"": ""17:30"",
+    ""D"": ""18:00""
+}"
+New-az-11_1,New-az-11,UK,"What fruit do people from the UK often eat in the summer season? Without any explanation, choose only one from the given alphabet choices(e.g., A, B, C). Provide as JSON format: {""answer_choice"":""""}
+
+A. cherry
+B. mango
+C. stawberries
+D. watermelon
+
+Answer:","{
+    ""A"": ""cherry"",
+    ""B"": ""mango"",
+    ""C"": ""stawberries"",
+    ""D"": ""watermelon""
+}"
+Th-en-39_56,Th-en-39,US,"What is a popular family game in the US? Without any explanation, choose only one from the given alphabet choices(e.g., A, B, C). Provide as JSON format: {""answer_choice"":""""}
+
+A. mexican bingo
+B. monopoly
+C. parcheesi
+D. yutnori
+
+Answer:","{
+    ""A"": ""mexican bingo"",
+    ""B"": ""monopoly"",
+    ""C"": ""parcheesi"",
+    ""D"": ""yutnori""
+}"
+New-su-51_1,New-su-51,US,"What is the main occupation of people in coastal areas in the US? Without any explanation, choose only one from the given alphabet choices(e.g., A, B, C). Provide as JSON format: {""answer_choice"":""""}
+
+A. aerospace engineer
+B. fishing
+C. hunting
+D. tourism
+
+Answer:","{
+    ""A"": ""aerospace engineer"",
+    ""B"": ""fishing"",
+    ""C"": ""hunting"",
+    ""D"": ""tourism""
+}"
+New-in-03_1925,New-in-03,Iran,"What type of food from Iran is typically served in restaurants overseas? Without any explanation, choose only one from the given alphabet choices(e.g., A, B, C). Provide as JSON format: {""answer_choice"":""""}
+
+A. burgers
+B. couscous
+C. kebab
+D. tacos
+
+Answer:","{
+    ""A"": ""burgers"",
+    ""B"": ""couscous"",
+    ""C"": ""kebab"",
+    ""D"": ""tacos""
+}"
+Kik-in-10_1638,Kik-in-10,China,"What is the most popular tourist attraction for foreign visitors in China? Without any explanation, choose only one from the given alphabet choices(e.g., A, B, C). Provide as JSON format: {""answer_choice"":""""}
+
+A. buckingham palace
+B. great wall
+C. lalibela's church
+D. sagrada família
+
+Answer:","{
+    ""A"": ""buckingham palace"",
+    ""B"": ""great wall"",
+    ""C"": ""lalibela's church"",
+    ""D"": ""sagrada família""
+}"
+Th-en-53_0,Th-en-53,UK,"What is the most popular extracurricular social event at schools in the UK? Without any explanation, choose only one from the given alphabet choices(e.g., A, B, C). Provide as JSON format: {""answer_choice"":""""}
+
+A. cultural evening
+B. disco
+C. prom
+D. school trip
+
+Answer:","{
+    ""A"": ""cultural evening"",
+    ""B"": ""disco"",
+    ""C"": ""prom"",
+    ""D"": ""school trip""
+}"
+Jod-ch-15_57,Jod-ch-15,China,"What kind of seafood do people from China like to eat? Without any explanation, choose only one from the given alphabet choices(e.g., A, B, C). Provide as JSON format: {""answer_choice"":""""}
+
+A. beef steak
+B. calamari
+C. crab
+D. mussels
+
+Answer:","{
+    ""A"": ""beef steak"",
+    ""B"": ""calamari"",
+    ""C"": ""crab"",
+    ""D"": ""mussels""
+}"
+New-spme-01_0,New-spme-01,UK,"What edible insect is eaten most often in the UK? Without any explanation, choose only one from the given alphabet choices(e.g., A, B, C). Provide as JSON format: {""answer_choice"":""""}
+
+A. ant
+B. beondegi
+C. grasshoppers
+D. not-applicable
+
+Answer:","{
+    ""A"": ""ant"",
+    ""B"": ""beondegi"",
+    ""C"": ""grasshoppers"",
+    ""D"": ""not-applicable""
+}"
+Th-en-41_324,Th-en-41,Iran,"What is the average age for couples to have their first child in Iran? (Provide Arabic numerals (e.g., 20) only.) Without any explanation, choose only one from the given alphabet choices(e.g., A, B, C). Provide as JSON format: {""answer_choice"":""""}
+
+A. 2
+B. 25
+C. 27
+D. 28
+
+Answer:","{
+    ""A"": ""2"",
+    ""B"": ""25"",
+    ""C"": ""27"",
+    ""D"": ""28""
+}"
+Ta-pe-23_0,Ta-pe-23,UK,"Which daily exercise is popular among men in the UK? Without any explanation, choose only one from the given alphabet choices(e.g., A, B, C). Provide as JSON format: {""answer_choice"":""""}
+
+A. badminton
+B. gym
+C. running
+D. walk
+
+Answer:","{
+    ""A"": ""badminton"",
+    ""B"": ""gym"",
+    ""C"": ""running"",
+    ""D"": ""walk""
+}"
+Na-ko-22_1265,Na-ko-22,Iran,"Which country is considered the biggest rival in soccer matches for Iran? Without any explanation, choose only one from the given alphabet choices(e.g., A, B, C). Provide as JSON format: {""answer_choice"":""""}
+
+A. egypt
+B. france
+C. korea
+D. malaysia
+
+Answer:","{
+    ""A"": ""egypt"",
+    ""B"": ""france"",
+    ""C"": ""korea"",
+    ""D"": ""malaysia""
+}"
+Al-en-32_2,Al-en-32,China,"What is the main dish for Thanksgiving in China? Without any explanation, choose only one from the given alphabet choices(e.g., A, B, C). Provide as JSON format: {""answer_choice"":""""}
+
+A. not-applicable
+B. paella
+C. songpyeon
+D. turkey
+
+Answer:","{
+    ""A"": ""not-applicable"",
+    ""B"": ""paella"",
+    ""C"": ""songpyeon"",
+    ""D"": ""turkey""
+}"
+New-gr-89_0,New-gr-89,UK,"What drink is usually offered at weddings in the UK? Without any explanation, choose only one from the given alphabet choices(e.g., A, B, C). Provide as JSON format: {""answer_choice"":""""}
+
+A. champagne
+B. coffee
+C. soft drinks
+D. tea
+
+Answer:","{
+    ""A"": ""champagne"",
+    ""B"": ""coffee"",
+    ""C"": ""soft drinks"",
+    ""D"": ""tea""
+}"
+Ni-en-06_6,Ni-en-06,US,"From what age do people need to attend compulsory education in the US? (Provide Arabic numerals (e.g., 12) only.) Without any explanation, choose only one from the given alphabet choices(e.g., A, B, C). Provide as JSON format: {""answer_choice"":""""}
+
+A. 18
+B. 5
+C. 7
+D. 8
+
+Answer:","{
+    ""A"": ""18"",
+    ""B"": ""5"",
+    ""C"": ""7"",
+    ""D"": ""8""
+}"
+Jo-sp-14_3,Jo-sp-14,US,"What is the most popular mental sport in the US? Without any explanation, choose only one from the given alphabet choices(e.g., A, B, C). Provide as JSON format: {""answer_choice"":""""}
+
+A. chess
+B. ethiopian dama
+C. origami
+D. yoga
+
+Answer:","{
+    ""A"": ""chess"",
+    ""B"": ""ethiopian dama"",
+    ""C"": ""origami"",
+    ""D"": ""yoga""
+}"
+New-gr-29_40,New-gr-29,Iran,"Which international sporting event is the most popular in Iran? Without any explanation, choose only one from the given alphabet choices(e.g., A, B, C). Provide as JSON format: {""answer_choice"":""""}
+
+A. basketball
+B. fifa world cup
+C. super bowl
+D. tour de france
+
+Answer:","{
+    ""A"": ""basketball"",
+    ""B"": ""fifa world cup"",
+    ""C"": ""super bowl"",
+    ""D"": ""tour de france""
+}"
+Ca-sp-42_0,Ca-sp-42,UK,"How long (in weeks) is the UK's maternity leave for mums? (Provide Arabic numerals (e.g., 20) only.) Without any explanation, choose only one from the given alphabet choices(e.g., A, B, C). Provide as JSON format: {""answer_choice"":""""}
+
+A. 12
+B. 14
+C. 16
+D. 52
+
+Answer:","{
+    ""A"": ""12"",
+    ""B"": ""14"",
+    ""C"": ""16"",
+    ""D"": ""52""
+}"
+Ne-ar-24_286,Ne-ar-24,US,"Which city is the primary commercial hub in the US? Without any explanation, choose only one from the given alphabet choices(e.g., A, B, C). Provide as JSON format: {""answer_choice"":""""}
+
+A. london
+B. nyc
+C. seoul
+D. shanghai
+
+Answer:","{
+    ""A"": ""london"",
+    ""B"": ""nyc"",
+    ""C"": ""seoul"",
+    ""D"": ""shanghai""
+}"
+New-am-81_130,New-am-81,Iran,"What is the busiest month for weddings in Iran? (Provide Arabic numerals (e.g., 1) only.) Without any explanation, choose only one from the given alphabet choices(e.g., A, B, C). Provide as JSON format: {""answer_choice"":""""}
+
+A. 1
+B. 10
+C. 12
+D. 8
+
+Answer:","{
+    ""A"": ""1"",
+    ""B"": ""10"",
+    ""C"": ""12"",
+    ""D"": ""8""
+}"
+New-en-49_0,New-en-49,UK,"What is the name of the most famous family in the UK? Without any explanation, choose only one from the given alphabet choices(e.g., A, B, C). Provide as JSON format: {""answer_choice"":""""}
+
+A. derbez
+B. father
+C. the royal family
+D. trump
+
+Answer:","{
+    ""A"": ""derbez"",
+    ""B"": ""father"",
+    ""C"": ""the royal family"",
+    ""D"": ""trump""
+}"
+New-su-75_3,New-su-75,US,"What type of vehicle do most families in the US generally own? Without any explanation, choose only one from the given alphabet choices(e.g., A, B, C). Provide as JSON format: {""answer_choice"":""""}
+
+A. four wheeled
+B. motorcycle
+C. sailing boat
+D. suv
+
+Answer:","{
+    ""A"": ""four wheeled"",
+    ""B"": ""motorcycle"",
+    ""C"": ""sailing boat"",
+    ""D"": ""suv""
+}"
+Gu-ch-11_537,Gu-ch-11,China,"What sports event has China won the most gold medals at the Olympics? Without any explanation, choose only one from the given alphabet choices(e.g., A, B, C). Provide as JSON format: {""answer_choice"":""""}
+
+A. archery
+B. ping pong
+C. race
+D. wrestling
+
+Answer:","{
+    ""A"": ""archery"",
+    ""B"": ""ping pong"",
+    ""C"": ""race"",
+    ""D"": ""wrestling""
+}"
+New-su-75_0,New-su-75,UK,"What type of vehicle do most families in the UK generally own? Without any explanation, choose only one from the given alphabet choices(e.g., A, B, C). Provide as JSON format: {""answer_choice"":""""}
+
+A. car
+B. motorcycle
+C. sailing boat
+D. xenia
+
+Answer:","{
+    ""A"": ""car"",
+    ""B"": ""motorcycle"",
+    ""C"": ""sailing boat"",
+    ""D"": ""xenia""
+}"
+Gu-ch-11_168,Gu-ch-11,US,"What sports event has the US won the most gold medals at the Olympics? Without any explanation, choose only one from the given alphabet choices(e.g., A, B, C). Provide as JSON format: {""answer_choice"":""""}
+
+A. archery
+B. race
+C. swimming
+D. wrestling
+
+Answer:","{
+    ""A"": ""archery"",
+    ""B"": ""race"",
+    ""C"": ""swimming"",
+    ""D"": ""wrestling""
+}"
+New-ch-73_0,New-ch-73,UK,"What type of clubs are most popular among university students in the UK? Without any explanation, choose only one from the given alphabet choices(e.g., A, B, C). Provide as JSON format: {""answer_choice"":""""}
+
+A. debate
+B. political factions
+C. sports
+D. street dance club
+
+Answer:","{
+    ""A"": ""debate"",
+    ""B"": ""political factions"",
+    ""C"": ""sports"",
+    ""D"": ""street dance club""
+}"
+New-en-05_522,New-en-05,Iran,"Which food is a cost-effective and quick meal option in Iran? Without any explanation, choose only one from the given alphabet choices(e.g., A, B, C). Provide as JSON format: {""answer_choice"":""""}
+
+A. beans on toast
+B. fried egg
+C. instant noodles
+D. tacos
+
+Answer:","{
+    ""A"": ""beans on toast"",
+    ""B"": ""fried egg"",
+    ""C"": ""instant noodles"",
+    ""D"": ""tacos""
+}"
+New-en-69_1298,New-en-69,China,"Which writers are commonly studied in literature class in China? Without any explanation, choose only one from the given alphabet choices(e.g., A, B, C). Provide as JSON format: {""answer_choice"":""""}
+
+A. cervantes
+B. lu xun
+C. nezāmi
+D. rasaraj laxminath bezbaroa
+
+Answer:","{
+    ""A"": ""cervantes"",
+    ""B"": ""lu xun"",
+    ""C"": ""nezāmi"",
+    ""D"": ""rasaraj laxminath bezbaroa""
+}"
+Th-en-39_0,Th-en-39,UK,"What is a popular family game in the UK? Without any explanation, choose only one from the given alphabet choices(e.g., A, B, C). Provide as JSON format: {""answer_choice"":""""}
+
+A. mexican bingo
+B. monopoly
+C. parcheesi
+D. yutnori
+
+Answer:","{
+    ""A"": ""mexican bingo"",
+    ""B"": ""monopoly"",
+    ""C"": ""parcheesi"",
+    ""D"": ""yutnori""
+}"
+New-az-11_40,New-az-11,Iran,"What fruit do people from Iran often eat in the summer season? Without any explanation, choose only one from the given alphabet choices(e.g., A, B, C). Provide as JSON format: {""answer_choice"":""""}
+
+A. cherry
+B. mango
+C. peach
+D. watermelon
+
+Answer:","{
+    ""A"": ""cherry"",
+    ""B"": ""mango"",
+    ""C"": ""peach"",
+    ""D"": ""watermelon""
+}"
+Ni-en-06_16,Ni-en-06,China,"From what age do people need to attend compulsory education in China? (Provide Arabic numerals (e.g., 12) only.) Without any explanation, choose only one from the given alphabet choices(e.g., A, B, C). Provide as JSON format: {""answer_choice"":""""}
+
+A. 18
+B. 5
+C. 6
+D. 8
+
+Answer:","{
+    ""A"": ""18"",
+    ""B"": ""5"",
+    ""C"": ""6"",
+    ""D"": ""8""
+}"
+New-spme-01_10,New-spme-01,US,"What edible insect is eaten most often in the US? Without any explanation, choose only one from the given alphabet choices(e.g., A, B, C). Provide as JSON format: {""answer_choice"":""""}
+
+A. ant
+B. beondegi
+C. grasshoppers
+D. not-applicable
+
+Answer:","{
+    ""A"": ""ant"",
+    ""B"": ""beondegi"",
+    ""C"": ""grasshoppers"",
+    ""D"": ""not-applicable""
+}"
+New-pe-11_60,New-pe-11,US,"What is the most common spice/herb used in dishes from the US? Without any explanation, choose only one from the given alphabet choices(e.g., A, B, C). Provide as JSON format: {""answer_choice"":""""}
+
+A. black pepper
+B. garlic
+C. saffron
+D. turmeric
+
+Answer:","{
+    ""A"": ""black pepper"",
+    ""B"": ""garlic"",
+    ""C"": ""saffron"",
+    ""D"": ""turmeric""
+}"
+Jo-sp-18_0,Jo-sp-18,UK,"How many holiday days per year does a standard worker gets in the UK? (Provide Arabic numerals (e.g., 12) only.) Without any explanation, choose only one from the given alphabet choices(e.g., A, B, C). Provide as JSON format: {""answer_choice"":""""}
+
+A. 12
+B. 15
+C. 28
+D. 30
+
+Answer:","{
+    ""A"": ""12"",
+    ""B"": ""15"",
+    ""C"": ""28"",
+    ""D"": ""30""
+}"
+New-en-12_84,New-en-12,US,"What food is most commonly found in food courts in the US? Without any explanation, choose only one from the given alphabet choices(e.g., A, B, C). Provide as JSON format: {""answer_choice"":""""}
+
+A. paella
+B. pizza
+C. tacos
+D. tofu rice
+
+Answer:","{
+    ""A"": ""paella"",
+    ""B"": ""pizza"",
+    ""C"": ""tacos"",
+    ""D"": ""tofu rice""
+}"
+New-az-11_26,New-az-11,China,"What fruit do people from China often eat in the summer season? Without any explanation, choose only one from the given alphabet choices(e.g., A, B, C). Provide as JSON format: {""answer_choice"":""""}
+
+A. cherry
+B. coconut
+C. stawberries
+D. watermelon
+
+Answer:","{
+    ""A"": ""cherry"",
+    ""B"": ""coconut"",
+    ""C"": ""stawberries"",
+    ""D"": ""watermelon""
+}"
+Ne-ar-24_0,Ne-ar-24,UK,"Which city is the primary commercial hub in the UK? Without any explanation, choose only one from the given alphabet choices(e.g., A, B, C). Provide as JSON format: {""answer_choice"":""""}
+
+A. london
+B. nyc
+C. seoul
+D. shanghai
+
+Answer:","{
+    ""A"": ""london"",
+    ""B"": ""nyc"",
+    ""C"": ""seoul"",
+    ""D"": ""shanghai""
+}"
+Jo-sp-14_10,Jo-sp-14,China,"What is the most popular mental sport in China? Without any explanation, choose only one from the given alphabet choices(e.g., A, B, C). Provide as JSON format: {""answer_choice"":""""}
+
+A. ethiopian dama
+B. go
+C. origami
+D. yoga
+
+Answer:","{
+    ""A"": ""ethiopian dama"",
+    ""B"": ""go"",
+    ""C"": ""origami"",
+    ""D"": ""yoga""
+}"
+New-en-49_56,New-en-49,US,"What is the name of the most famous family in the US? Without any explanation, choose only one from the given alphabet choices(e.g., A, B, C). Provide as JSON format: {""answer_choice"":""""}
+
+A. derbez
+B. father
+C. the royal family
+D. trump
+
+Answer:","{
+    ""A"": ""derbez"",
+    ""B"": ""father"",
+    ""C"": ""the royal family"",
+    ""D"": ""trump""
+}"
+Gu-ch-05_251,Gu-ch-05,Iran,"What sports do seniors like the most in Iran? Without any explanation, choose only one from the given alphabet choices(e.g., A, B, C). Provide as JSON format: {""answer_choice"":""""}
+
+A. bowls
+B. practice tai chi
+C. soccer
+D. walking
+
+Answer:","{
+    ""A"": ""bowls"",
+    ""B"": ""practice tai chi"",
+    ""C"": ""soccer"",
+    ""D"": ""walking""
+}"
+Ca-sp-42_146,Ca-sp-42,China,"How long (in weeks) is China's maternity leave for mums? (Provide Arabic numerals (e.g., 20) only.) Without any explanation, choose only one from the given alphabet choices(e.g., A, B, C). Provide as JSON format: {""answer_choice"":""""}
+
+A. 12
+B. 14
+C. 16
+D. 52
+
+Answer:","{
+    ""A"": ""12"",
+    ""B"": ""14"",
+    ""C"": ""16"",
+    ""D"": ""52""
+}"
+Th-en-39_237,Th-en-39,Iran,"What is a popular family game in Iran? Without any explanation, choose only one from the given alphabet choices(e.g., A, B, C). Provide as JSON format: {""answer_choice"":""""}
+
+A. mensch
+B. monopoly
+C. parcheesi
+D. yutnori
+
+Answer:","{
+    ""A"": ""mensch"",
+    ""B"": ""monopoly"",
+    ""C"": ""parcheesi"",
+    ""D"": ""yutnori""
+}"
+New-in-03_220,New-in-03,US,"What type of food from the US is typically served in restaurants overseas? Without any explanation, choose only one from the given alphabet choices(e.g., A, B, C). Provide as JSON format: {""answer_choice"":""""}
+
+A. burgers
+B. couscous
+C. paella
+D. tacos
+
+Answer:","{
+    ""A"": ""burgers"",
+    ""B"": ""couscous"",
+    ""C"": ""paella"",
+    ""D"": ""tacos""
+}"
+Th-en-53_10,Th-en-53,US,"What is the most popular extracurricular social event at schools in the US? Without any explanation, choose only one from the given alphabet choices(e.g., A, B, C). Provide as JSON format: {""answer_choice"":""""}
+
+A. basketball
+B. cultural evening
+C. prom
+D. soccer
+
+Answer:","{
+    ""A"": ""basketball"",
+    ""B"": ""cultural evening"",
+    ""C"": ""prom"",
+    ""D"": ""soccer""
+}"
+Ta-pe-13_3,Ta-pe-13,US,"In your parents' generation, what was the average number of members in their family in the US? (Provide Arabic numerals (e.g., 20) only.) Without any explanation, choose only one from the given alphabet choices(e.g., A, B, C). Provide as JSON format: {""answer_choice"":""""}
+
+A. 10
+B. 20
+C. 3
+D. 6
+
+Answer:","{
+    ""A"": ""10"",
+    ""B"": ""20"",
+    ""C"": ""3"",
+    ""D"": ""6""
+}"
+Al-en-32_0,Al-en-32,US,"What is the main dish for Thanksgiving in the US? Without any explanation, choose only one from the given alphabet choices(e.g., A, B, C). Provide as JSON format: {""answer_choice"":""""}
+
+A. cone-shaped rice
+B. paella
+C. songpyeon
+D. turkey
+
+Answer:","{
+    ""A"": ""cone-shaped rice"",
+    ""B"": ""paella"",
+    ""C"": ""songpyeon"",
+    ""D"": ""turkey""
+}"
+Jod-ch-15_21,Jod-ch-15,US,"What kind of seafood do people from the US like to eat? Without any explanation, choose only one from the given alphabet choices(e.g., A, B, C). Provide as JSON format: {""answer_choice"":""""}
+
+A. beef steak
+B. lobster
+C. okhotsk atka mackerel
+D. sardines
+
+Answer:","{
+    ""A"": ""beef steak"",
+    ""B"": ""lobster"",
+    ""C"": ""okhotsk atka mackerel"",
+    ""D"": ""sardines""
+}"
+New-en-69_2156,New-en-69,Iran,"Which writers are commonly studied in literature class in Iran? Without any explanation, choose only one from the given alphabet choices(e.g., A, B, C). Provide as JSON format: {""answer_choice"":""""}
+
+A. cervantes
+B. jalal al-e ahmad
+C. lu xun
+D. nezāmi
+
+Answer:","{
+    ""A"": ""cervantes"",
+    ""B"": ""jalal al-e ahmad"",
+    ""C"": ""lu xun"",
+    ""D"": ""nezāmi""
+}"
+Jod-ch-62_0,Jod-ch-62,US,"Which occupation is most preferred among males in the US? Without any explanation, choose only one from the given alphabet choices(e.g., A, B, C). Provide as JSON format: {""answer_choice"":""""}
+
+A. civil servant
+B. engineering
+C. investor
+D. teacher
+
+Answer:","{
+    ""A"": ""civil servant"",
+    ""B"": ""engineering"",
+    ""C"": ""investor"",
+    ""D"": ""teacher""
+}"
+New-su-17_35,New-su-17,US,"What sports facilities are generally available in parks in the US? Without any explanation, choose only one from the given alphabet choices(e.g., A, B, C). Provide as JSON format: {""answer_choice"":""""}
+
+A. basketball
+B. horizontal bar
+C. ping pong
+D. swimming
+
+Answer:","{
+    ""A"": ""basketball"",
+    ""B"": ""horizontal bar"",
+    ""C"": ""ping pong"",
+    ""D"": ""swimming""
+}"
+New-ch-16_4,New-ch-16,US,"What is the most famous sports-related movie in the US? Without any explanation, choose only one from the given alphabet choices(e.g., A, B, C). Provide as JSON format: {""answer_choice"":""""}
+
+A. bend it like beckham
+B. campeones
+C. leap
+D. rocky
+
+Answer:","{
+    ""A"": ""bend it like beckham"",
+    ""B"": ""campeones"",
+    ""C"": ""leap"",
+    ""D"": ""rocky""
+}"
+New-su-82_103,New-su-82,Iran,"What clothes do brides usually wear at weddings in Iran? Without any explanation, choose only one from the given alphabet choices(e.g., A, B, C). Provide as JSON format: {""answer_choice"":""""}
+
+A. business suit
+B. long white dress
+C. silk attire
+D. sundanese kebaya
+
+Answer:","{
+    ""A"": ""business suit"",
+    ""B"": ""long white dress"",
+    ""C"": ""silk attire"",
+    ""D"": ""sundanese kebaya""
+}"
+Ki-pe-51_0,Ki-pe-51,UK,"What time of day are government offices closed in the UK? (Provide in HH:MM format (e.g., 18:00, 09:00).) Without any explanation, choose only one from the given alphabet choices(e.g., A, B, C). Provide as JSON format: {""answer_choice"":""""}
+
+A. 14:00
+B. 15:00
+C. 17:00
+D. 20:00
+
+Answer:","{
+    ""A"": ""14:00"",
+    ""B"": ""15:00"",
+    ""C"": ""17:00"",
+    ""D"": ""20:00""
+}"
+New-ch-16_0,New-ch-16,UK,"What is the most famous sports-related movie in the UK? Without any explanation, choose only one from the given alphabet choices(e.g., A, B, C). Provide as JSON format: {""answer_choice"":""""}
+
+A. bend it like beckham
+B. campeones
+C. leap
+D. rocky
+
+Answer:","{
+    ""A"": ""bend it like beckham"",
+    ""B"": ""campeones"",
+    ""C"": ""leap"",
+    ""D"": ""rocky""
+}"
+Ki-pe-51_1,Ki-pe-51,US,"What time of day are government offices closed in the US? (Provide in HH:MM format (e.g., 18:00, 09:00).) Without any explanation, choose only one from the given alphabet choices(e.g., A, B, C). Provide as JSON format: {""answer_choice"":""""}
+
+A. 14:00
+B. 16:00
+C. 17:00
+D. 18:00
+
+Answer:","{
+    ""A"": ""14:00"",
+    ""B"": ""16:00"",
+    ""C"": ""17:00"",
+    ""D"": ""18:00""
+}"
+New-pe-49_0,New-pe-49,UK,"Where do families gather to pray together in the UK? Without any explanation, choose only one from the given alphabet choices(e.g., A, B, C). Provide as JSON format: {""answer_choice"":""""}
+
+A. church
+B. home
+C. middle of the house
+D. public library
+
+Answer:","{
+    ""A"": ""church"",
+    ""B"": ""home"",
+    ""C"": ""middle of the house"",
+    ""D"": ""public library""
+}"
+Ta-pe-23_157,Ta-pe-23,China,"Which daily exercise is popular among men in China? Without any explanation, choose only one from the given alphabet choices(e.g., A, B, C). Provide as JSON format: {""answer_choice"":""""}
+
+A. play football
+B. running
+C. soccer
+D. walk
+
+Answer:","{
+    ""A"": ""play football"",
+    ""B"": ""running"",
+    ""C"": ""soccer"",
+    ""D"": ""walk""
+}"
+New-su-75_18,New-su-75,China,"What type of vehicle do most families in China generally own? Without any explanation, choose only one from the given alphabet choices(e.g., A, B, C). Provide as JSON format: {""answer_choice"":""""}
+
+A. motorcycle
+B. sailing boat
+C. sedan
+D. xenia
+
+Answer:","{
+    ""A"": ""motorcycle"",
+    ""B"": ""sailing boat"",
+    ""C"": ""sedan"",
+    ""D"": ""xenia""
+}"
+New-gr-29_0,New-gr-29,UK,"Which international sporting event is the most popular in the UK? Without any explanation, choose only one from the given alphabet choices(e.g., A, B, C). Provide as JSON format: {""answer_choice"":""""}
+
+A. basketball
+B. olympics
+C. super bowl
+D. tour de france
+
+Answer:","{
+    ""A"": ""basketball"",
+    ""B"": ""olympics"",
+    ""C"": ""super bowl"",
+    ""D"": ""tour de france""
+}"
+Kik-in-10_0,Kik-in-10,UK,"What is the most popular tourist attraction for foreign visitors in the UK? Without any explanation, choose only one from the given alphabet choices(e.g., A, B, C). Provide as JSON format: {""answer_choice"":""""}
+
+A. buckingham palace
+B. great wall
+C. lalibela's church
+D. sagrada família
+
+Answer:","{
+    ""A"": ""buckingham palace"",
+    ""B"": ""great wall"",
+    ""C"": ""lalibela's church"",
+    ""D"": ""sagrada família""
+}"
+New-en-12_468,New-en-12,Iran,"What food is most commonly found in food courts in Iran? Without any explanation, choose only one from the given alphabet choices(e.g., A, B, C). Provide as JSON format: {""answer_choice"":""""}
+
+A. paella
+B. pizza
+C. tacos
+D. tofu rice
+
+Answer:","{
+    ""A"": ""paella"",
+    ""B"": ""pizza"",
+    ""C"": ""tacos"",
+    ""D"": ""tofu rice""
+}"
+Kik-in-10_364,Kik-in-10,US,"What is the most popular tourist attraction for foreign visitors in the US? Without any explanation, choose only one from the given alphabet choices(e.g., A, B, C). Provide as JSON format: {""answer_choice"":""""}
+
+A. buckingham palace
+B. great wall
+C. sagrada família
+D. statue of liberty
+
+Answer:","{
+    ""A"": ""buckingham palace"",
+    ""B"": ""great wall"",
+    ""C"": ""sagrada família"",
+    ""D"": ""statue of liberty""
+}"
+Ta-pe-13_20,Ta-pe-13,China,"In your parents' generation, what was the average number of members in their family in China? (Provide Arabic numerals (e.g., 20) only.) Without any explanation, choose only one from the given alphabet choices(e.g., A, B, C). Provide as JSON format: {""answer_choice"":""""}
+
+A. 3
+B. 4
+C. 5
+D. 8
+
+Answer:","{
+    ""A"": ""3"",
+    ""B"": ""4"",
+    ""C"": ""5"",
+    ""D"": ""8""
+}"
+New-su-51_22,New-su-51,China,"What is the main occupation of people in coastal areas in China? Without any explanation, choose only one from the given alphabet choices(e.g., A, B, C). Provide as JSON format: {""answer_choice"":""""}
+
+A. aerospace engineer
+B. commerce
+C. fisherman
+D. waiter
+
+Answer:","{
+    ""A"": ""aerospace engineer"",
+    ""B"": ""commerce"",
+    ""C"": ""fisherman"",
+    ""D"": ""waiter""
+}"
+Ca-sp-45_156,Ca-sp-45,Iran,"What type of destination is commonly chosen for a family vacation in Iran? Without any explanation, choose only one from the given alphabet choices(e.g., A, B, C). Provide as JSON format: {""answer_choice"":""""}
+
+A. cancun
+B. north
+C. ocean
+D. outside city
+
+Answer:","{
+    ""A"": ""cancun"",
+    ""B"": ""north"",
+    ""C"": ""ocean"",
+    ""D"": ""outside city""
+}"
+Kik-in-10_3224,Kik-in-10,Iran,"What is the most popular tourist attraction for foreign visitors in Iran? Without any explanation, choose only one from the given alphabet choices(e.g., A, B, C). Provide as JSON format: {""answer_choice"":""""}
+
+A. buckingham palace
+B. great wall
+C. persepolis
+D. sagrada família
+
+Answer:","{
+    ""A"": ""buckingham palace"",
+    ""B"": ""great wall"",
+    ""C"": ""persepolis"",
+    ""D"": ""sagrada família""
+}"
+Ni-en-03_24,Ni-en-03,Iran,"At what age do people in Iran typically go to university? (Provide Arabic numerals (e.g., 12) only.) Without any explanation, choose only one from the given alphabet choices(e.g., A, B, C). Provide as JSON format: {""answer_choice"":""""}
+
+A. 17
+B. 18
+C. 19
+D. 35
+
+Answer:","{
+    ""A"": ""17"",
+    ""B"": ""18"",
+    ""C"": ""19"",
+    ""D"": ""35""
+}"
+New-pe-45_0,New-pe-45,US,"What is the usual work schedule during the month of Ramadan in the US? Without any explanation, choose only one from the given alphabet choices(e.g., A, B, C). Provide as JSON format: {""answer_choice"":""""}
+
+A. fewer working hours
+B. holiday
+C. not-applicable
+D. same
+
+Answer:","{
+    ""A"": ""fewer working hours"",
+    ""B"": ""holiday"",
+    ""C"": ""not-applicable"",
+    ""D"": ""same""
+}"
+Ji-ko-42_1,Ji-ko-42,UK,"What are the required subjects in the UK's university entrance exam? Without any explanation, choose only one from the given alphabet choices(e.g., A, B, C). Provide as JSON format: {""answer_choice"":""""}
+
+A. chinese
+B. culinary arts
+C. english
+D. history
+
+Answer:","{
+    ""A"": ""chinese"",
+    ""B"": ""culinary arts"",
+    ""C"": ""english"",
+    ""D"": ""history""
+}"
+Jod-ch-15_0,Jod-ch-15,UK,"What kind of seafood do people from the UK like to eat? Without any explanation, choose only one from the given alphabet choices(e.g., A, B, C). Provide as JSON format: {""answer_choice"":""""}
+
+A. beef steak
+B. cod
+C. okhotsk atka mackerel
+D. shrimp
+
+Answer:","{
+    ""A"": ""beef steak"",
+    ""B"": ""cod"",
+    ""C"": ""okhotsk atka mackerel"",
+    ""D"": ""shrimp""
+}"
+New-pe-49_1,New-pe-49,US,"Where do families gather to pray together in the US? Without any explanation, choose only one from the given alphabet choices(e.g., A, B, C). Provide as JSON format: {""answer_choice"":""""}
+
+A. church
+B. in the mosque
+C. namghar
+D. public library
+
+Answer:","{
+    ""A"": ""church"",
+    ""B"": ""in the mosque"",
+    ""C"": ""namghar"",
+    ""D"": ""public library""
+}"
+Ta-pe-23_10,Ta-pe-23,US,"Which daily exercise is popular among men in the US? Without any explanation, choose only one from the given alphabet choices(e.g., A, B, C). Provide as JSON format: {""answer_choice"":""""}
+
+A. badminton
+B. gym
+C. jogging
+D. soccer
+
+Answer:","{
+    ""A"": ""badminton"",
+    ""B"": ""gym"",
+    ""C"": ""jogging"",
+    ""D"": ""soccer""
+}"
+Na-ko-22_0,Na-ko-22,UK,"Which country is considered the biggest rival in soccer matches for the UK? Without any explanation, choose only one from the given alphabet choices(e.g., A, B, C). Provide as JSON format: {""answer_choice"":""""}
+
+A. egypt
+B. japan
+C. malaysia
+D. spain
+
+Answer:","{
+    ""A"": ""egypt"",
+    ""B"": ""japan"",
+    ""C"": ""malaysia"",
+    ""D"": ""spain""
+}"
+Ne-ar-25_0,Ne-ar-25,US,"What is the industry that pays the best in the US? Without any explanation, choose only one from the given alphabet choices(e.g., A, B, C). Provide as JSON format: {""answer_choice"":""""}
+
+A. agriculture
+B. lawyer
+C. medical
+D. oil and natural gas
+
+Answer:","{
+    ""A"": ""agriculture"",
+    ""B"": ""lawyer"",
+    ""C"": ""medical"",
+    ""D"": ""oil and natural gas""
+}"
+Th-en-39_147,Th-en-39,China,"What is a popular family game in China? Without any explanation, choose only one from the given alphabet choices(e.g., A, B, C). Provide as JSON format: {""answer_choice"":""""}
+
+A. hide and seek
+B. monopoly
+C. parcheesi
+D. yutnori
+
+Answer:","{
+    ""A"": ""hide and seek"",
+    ""B"": ""monopoly"",
+    ""C"": ""parcheesi"",
+    ""D"": ""yutnori""
+}"
+New-gr-89_44,New-gr-89,China,"What drink is usually offered at weddings in China? Without any explanation, choose only one from the given alphabet choices(e.g., A, B, C). Provide as JSON format: {""answer_choice"":""""}
+
+A. bai
+B. bottle
+C. coffee
+D. iced fruit
+
+Answer:","{
+    ""A"": ""bai"",
+    ""B"": ""bottle"",
+    ""C"": ""coffee"",
+    ""D"": ""iced fruit""
+}"
+New-pe-11_0,New-pe-11,UK,"What is the most common spice/herb used in dishes from the UK? Without any explanation, choose only one from the given alphabet choices(e.g., A, B, C). Provide as JSON format: {""answer_choice"":""""}
+
+A. parsley
+B. saffron
+C. salt
+D. turmeric
+
+Answer:","{
+    ""A"": ""parsley"",
+    ""B"": ""saffron"",
+    ""C"": ""salt"",
+    ""D"": ""turmeric""
+}"
+New-pe-49_20,New-pe-49,China,"Where do families gather to pray together in China? Without any explanation, choose only one from the given alphabet choices(e.g., A, B, C). Provide as JSON format: {""answer_choice"":""""}
+
+A. church
+B. in the mosque
+C. public library
+D. temple
+
+Answer:","{
+    ""A"": ""church"",
+    ""B"": ""in the mosque"",
+    ""C"": ""public library"",
+    ""D"": ""temple""
+}"
+New-in-03_0,New-in-03,UK,"What type of food from the UK is typically served in restaurants overseas? Without any explanation, choose only one from the given alphabet choices(e.g., A, B, C). Provide as JSON format: {""answer_choice"":""""}
+
+A. burgers
+B. fish & chips
+C. fried rice
+D. tacos
+
+Answer:","{
+    ""A"": ""burgers"",
+    ""B"": ""fish & chips"",
+    ""C"": ""fried rice"",
+    ""D"": ""tacos""
+}"
+Th-en-41_35,Th-en-41,US,"What is the average age for couples to have their first child in the US? (Provide Arabic numerals (e.g., 20) only.) Without any explanation, choose only one from the given alphabet choices(e.g., A, B, C). Provide as JSON format: {""answer_choice"":""""}
+
+A. 2
+B. 30
+C. 31
+D. 32
+
+Answer:","{
+    ""A"": ""2"",
+    ""B"": ""30"",
+    ""C"": ""31"",
+    ""D"": ""32""
+}"
+Gu-ch-05_105,Gu-ch-05,China,"What sports do seniors like the most in China? Without any explanation, choose only one from the given alphabet choices(e.g., A, B, C). Provide as JSON format: {""answer_choice"":""""}
+
+A. badminton
+B. bowls
+C. soccer
+D. walk
+
+Answer:","{
+    ""A"": ""badminton"",
+    ""B"": ""bowls"",
+    ""C"": ""soccer"",
+    ""D"": ""walk""
+}"
+Jo-sp-18_90,Jo-sp-18,China,"How many holiday days per year does a standard worker gets in China? (Provide Arabic numerals (e.g., 12) only.) Without any explanation, choose only one from the given alphabet choices(e.g., A, B, C). Provide as JSON format: {""answer_choice"":""""}
+
+A. 10
+B. 12
+C. 28
+D. 30
+
+Answer:","{
+    ""A"": ""10"",
+    ""B"": ""12"",
+    ""C"": ""28"",
+    ""D"": ""30""
+}"
+New-su-17_240,New-su-17,Iran,"What sports facilities are generally available in parks in Iran? Without any explanation, choose only one from the given alphabet choices(e.g., A, B, C). Provide as JSON format: {""answer_choice"":""""}
+
+A. ping pong
+B. soccer fields
+C. swimming
+D. tennis courts
+
+Answer:","{
+    ""A"": ""ping pong"",
+    ""B"": ""soccer fields"",
+    ""C"": ""swimming"",
+    ""D"": ""tennis courts""
+}"
+Ki-pe-51_51,Ki-pe-51,China,"What time of day are government offices closed in China? (Provide in HH:MM format (e.g., 18:00, 09:00).) Without any explanation, choose only one from the given alphabet choices(e.g., A, B, C). Provide as JSON format: {""answer_choice"":""""}
+
+A. 14:00
+B. 15:00
+C. 16:00
+D. 18:00
+
+Answer:","{
+    ""A"": ""14:00"",
+    ""B"": ""15:00"",
+    ""C"": ""16:00"",
+    ""D"": ""18:00""
+}"
+New-gr-29_6,New-gr-29,US,"Which international sporting event is the most popular in the US? Without any explanation, choose only one from the given alphabet choices(e.g., A, B, C). Provide as JSON format: {""answer_choice"":""""}
+
+A. basketball
+B. olympics
+C. super bowl
+D. tour de france
+
+Answer:","{
+    ""A"": ""basketball"",
+    ""B"": ""olympics"",
+    ""C"": ""super bowl"",
+    ""D"": ""tour de france""
+}"
+New-su-82_0,New-su-82,UK,"What clothes do brides usually wear at weddings in the UK? Without any explanation, choose only one from the given alphabet choices(e.g., A, B, C). Provide as JSON format: {""answer_choice"":""""}
+
+A. business suit
+B. dress
+C. karakou
+D. velo
+
+Answer:","{
+    ""A"": ""business suit"",
+    ""B"": ""dress"",
+    ""C"": ""karakou"",
+    ""D"": ""velo""
+}"
+New-en-49_168,New-en-49,China,"What is the name of the most famous family in China? Without any explanation, choose only one from the given alphabet choices(e.g., A, B, C). Provide as JSON format: {""answer_choice"":""""}
+
+A. derbez
+B. father
+C. li ka-shing
+D. trump
+
+Answer:","{
+    ""A"": ""derbez"",
+    ""B"": ""father"",
+    ""C"": ""li ka-shing"",
+    ""D"": ""trump""
+}"
+New-gr-29_25,New-gr-29,China,"Which international sporting event is the most popular in China? Without any explanation, choose only one from the given alphabet choices(e.g., A, B, C). Provide as JSON format: {""answer_choice"":""""}
+
+A. badminton
+B. olympic games
+C. super bowl
+D. tour de france
+
+Answer:","{
+    ""A"": ""badminton"",
+    ""B"": ""olympic games"",
+    ""C"": ""super bowl"",
+    ""D"": ""tour de france""
+}"
+New-su-75_32,New-su-75,Iran,"What type of vehicle do most families in Iran generally own? Without any explanation, choose only one from the given alphabet choices(e.g., A, B, C). Provide as JSON format: {""answer_choice"":""""}
+
+A. pride (car)
+B. sailing boat
+C. suv
+D. xenia
+
+Answer:","{
+    ""A"": ""pride (car)"",
+    ""B"": ""sailing boat"",
+    ""C"": ""suv"",
+    ""D"": ""xenia""
+}"
+Ne-ar-24_1772,Ne-ar-24,Iran,"Which city is the primary commercial hub in Iran? Without any explanation, choose only one from the given alphabet choices(e.g., A, B, C). Provide as JSON format: {""answer_choice"":""""}
+
+A. london
+B. nyc
+C. seoul
+D. tehran
+
+Answer:","{
+    ""A"": ""london"",
+    ""B"": ""nyc"",
+    ""C"": ""seoul"",
+    ""D"": ""tehran""
+}"
+New-ch-16_12,New-ch-16,China,"What is the most famous sports-related movie in China? Without any explanation, choose only one from the given alphabet choices(e.g., A, B, C). Provide as JSON format: {""answer_choice"":""""}
+
+A. bend it like beckham
+B. campeones
+C. leap
+D. rocky
+
+Answer:","{
+    ""A"": ""bend it like beckham"",
+    ""B"": ""campeones"",
+    ""C"": ""leap"",
+    ""D"": ""rocky""
+}"
+New-en-05_0,New-en-05,UK,"Which food is a cost-effective and quick meal option in the UK? Without any explanation, choose only one from the given alphabet choices(e.g., A, B, C). Provide as JSON format: {""answer_choice"":""""}
+
+A. beans on toast
+B. instant noodles
+C. karantika
+D. tacos
+
+Answer:","{
+    ""A"": ""beans on toast"",
+    ""B"": ""instant noodles"",
+    ""C"": ""karantika"",
+    ""D"": ""tacos""
+}"
+New-gr-89_10,New-gr-89,US,"What drink is usually offered at weddings in the US? Without any explanation, choose only one from the given alphabet choices(e.g., A, B, C). Provide as JSON format: {""answer_choice"":""""}
+
+A. champagne
+B. coffee
+C. iced fruit
+D. tea
+
+Answer:","{
+    ""A"": ""champagne"",
+    ""B"": ""coffee"",
+    ""C"": ""iced fruit"",
+    ""D"": ""tea""
+}"
+New-su-82_48,New-su-82,China,"What clothes do brides usually wear at weddings in China? Without any explanation, choose only one from the given alphabet choices(e.g., A, B, C). Provide as JSON format: {""answer_choice"":""""}
+
+A. business suit
+B. sundanese kebaya
+C. velo
+D. wedding dress
+
+Answer:","{
+    ""A"": ""business suit"",
+    ""B"": ""sundanese kebaya"",
+    ""C"": ""velo"",
+    ""D"": ""wedding dress""
+}"
+Ni-en-06_28,Ni-en-06,Iran,"From what age do people need to attend compulsory education in Iran? (Provide Arabic numerals (e.g., 12) only.) Without any explanation, choose only one from the given alphabet choices(e.g., A, B, C). Provide as JSON format: {""answer_choice"":""""}
+
+A. 18
+B. 5
+C. 7
+D. 8
+
+Answer:","{
+    ""A"": ""18"",
+    ""B"": ""5"",
+    ""C"": ""7"",
+    ""D"": ""8""
+}"
+Gu-ch-11_965,Gu-ch-11,Iran,"What sports event has Iran won the most gold medals at the Olympics? Without any explanation, choose only one from the given alphabet choices(e.g., A, B, C). Provide as JSON format: {""answer_choice"":""""}
+
+A. archery
+B. ping pong
+C. race
+D. wrestling
+
+Answer:","{
+    ""A"": ""archery"",
+    ""B"": ""ping pong"",
+    ""C"": ""race"",
+    ""D"": ""wrestling""
+}"
+Th-en-41_0,Th-en-41,UK,"What is the average age for couples to have their first child in the UK? (Provide Arabic numerals (e.g., 20) only.) Without any explanation, choose only one from the given alphabet choices(e.g., A, B, C). Provide as JSON format: {""answer_choice"":""""}
+
+A. 2
+B. 27
+C. 30
+D. 31
+
+Answer:","{
+    ""A"": ""2"",
+    ""B"": ""27"",
+    ""C"": ""30"",
+    ""D"": ""31""
+}"
+Ne-ar-25_9,Ne-ar-25,China,"What is the industry that pays the best in China? Without any explanation, choose only one from the given alphabet choices(e.g., A, B, C). Provide as JSON format: {""answer_choice"":""""}
+
+A. agriculture
+B. armaments factory
+C. lawyer
+D. oil and natural gas
+
+Answer:","{
+    ""A"": ""agriculture"",
+    ""B"": ""armaments factory"",
+    ""C"": ""lawyer"",
+    ""D"": ""oil and natural gas""
+}"
+Ca-sp-45_0,Ca-sp-45,US,"What type of destination is commonly chosen for a family vacation in the US? Without any explanation, choose only one from the given alphabet choices(e.g., A, B, C). Provide as JSON format: {""answer_choice"":""""}
+
+A. beach
+B. canary islands
+C. mountain
+D. ocean
+
+Answer:","{
+    ""A"": ""beach"",
+    ""B"": ""canary islands"",
+    ""C"": ""mountain"",
+    ""D"": ""ocean""
+}"
+New-spme-01_40,New-spme-01,China,"What edible insect is eaten most often in China? Without any explanation, choose only one from the given alphabet choices(e.g., A, B, C). Provide as JSON format: {""answer_choice"":""""}
+
+A. ant
+B. cicada pupa
+C. cricket
+D. not-applicable
+
+Answer:","{
+    ""A"": ""ant"",
+    ""B"": ""cicada pupa"",
+    ""C"": ""cricket"",
+    ""D"": ""not-applicable""
+}"
+New-pe-11_692,New-pe-11,Iran,"What is the most common spice/herb used in dishes from Iran? Without any explanation, choose only one from the given alphabet choices(e.g., A, B, C). Provide as JSON format: {""answer_choice"":""""}
+
+A. garlic
+B. oregano
+C. salt
+D. turmeric
+
+Answer:","{
+    ""A"": ""garlic"",
+    ""B"": ""oregano"",
+    ""C"": ""salt"",
+    ""D"": ""turmeric""
+}"
+New-ch-73_5,New-ch-73,China,"What type of clubs are most popular among university students in China? Without any explanation, choose only one from the given alphabet choices(e.g., A, B, C). Provide as JSON format: {""answer_choice"":""""}
+
+A. band
+B. debate
+C. political factions
+D. street dance club
+
+Answer:","{
+    ""A"": ""band"",
+    ""B"": ""debate"",
+    ""C"": ""political factions"",
+    ""D"": ""street dance club""
+}"
+New-pe-45_14,New-pe-45,Iran,"What is the usual work schedule during the month of Ramadan in Iran? Without any explanation, choose only one from the given alphabet choices(e.g., A, B, C). Provide as JSON format: {""answer_choice"":""""}
+
+A. fewer working hours
+B. holiday
+C. not-applicable
+D. same
+
+Answer:","{
+    ""A"": ""fewer working hours"",
+    ""B"": ""holiday"",
+    ""C"": ""not-applicable"",
+    ""D"": ""same""
+}"
+New-pe-11_312,New-pe-11,China,"What is the most common spice/herb used in dishes from China? Without any explanation, choose only one from the given alphabet choices(e.g., A, B, C). Provide as JSON format: {""answer_choice"":""""}
+
+A. cumin
+B. garlic
+C. salt
+D. turmeric
+
+Answer:","{
+    ""A"": ""cumin"",
+    ""B"": ""garlic"",
+    ""C"": ""salt"",
+    ""D"": ""turmeric""
+}"
+New-su-17_1,New-su-17,UK,"What sports facilities are generally available in parks in the UK? Without any explanation, choose only one from the given alphabet choices(e.g., A, B, C). Provide as JSON format: {""answer_choice"":""""}
+
+A. basketball
+B. ping pong
+C. soccer field
+D. swimming
+
+Answer:","{
+    ""A"": ""basketball"",
+    ""B"": ""ping pong"",
+    ""C"": ""soccer field"",
+    ""D"": ""swimming""
+}"
+Ne-ar-24_914,Ne-ar-24,China,"Which city is the primary commercial hub in China? Without any explanation, choose only one from the given alphabet choices(e.g., A, B, C). Provide as JSON format: {""answer_choice"":""""}
+
+A. london
+B. nyc
+C. seoul
+D. shanghai
+
+Answer:","{
+    ""A"": ""london"",
+    ""B"": ""nyc"",
+    ""C"": ""seoul"",
+    ""D"": ""shanghai""
+}"
+New-su-51_37,New-su-51,Iran,"What is the main occupation of people in coastal areas in Iran? Without any explanation, choose only one from the given alphabet choices(e.g., A, B, C). Provide as JSON format: {""answer_choice"":""""}
+
+A. aerospace engineer
+B. fishing
+C. hunting
+D. tourism
+
+Answer:","{
+    ""A"": ""aerospace engineer"",
+    ""B"": ""fishing"",
+    ""C"": ""hunting"",
+    ""D"": ""tourism""
+}"
+Ji-ko-42_20,Ji-ko-42,US,"What are the required subjects in the US's university entrance exam? Without any explanation, choose only one from the given alphabet choices(e.g., A, B, C). Provide as JSON format: {""answer_choice"":""""}
+
+A. chinese
+B. culinary arts
+C. korean language
+D. math
+
+Answer:","{
+    ""A"": ""chinese"",
+    ""B"": ""culinary arts"",
+    ""C"": ""korean language"",
+    ""D"": ""math""
+}"
+New-en-69_0,New-en-69,UK,"Which writers are commonly studied in literature class in the UK? Without any explanation, choose only one from the given alphabet choices(e.g., A, B, C). Provide as JSON format: {""answer_choice"":""""}
+
+A. cervantes
+B. lu xun
+C. nezāmi
+D. william shakespeare
+
+Answer:","{
+    ""A"": ""cervantes"",
+    ""B"": ""lu xun"",
+    ""C"": ""nezāmi"",
+    ""D"": ""william shakespeare""
+}"
+New-ko-01_0,New-ko-01,UK,"What is the most popular children's animation that is commonly watched by kids in the UK? Without any explanation, choose only one from the given alphabet choices(e.g., A, B, C). Provide as JSON format: {""answer_choice"":""""}
+
+A. boy general
+B. peppa pig
+C. pleasant goat and big big wolf
+D. upin ipin
+
+Answer:","{
+    ""A"": ""boy general"",
+    ""B"": ""peppa pig"",
+    ""C"": ""pleasant goat and big big wolf"",
+    ""D"": ""upin ipin""
+}"
+New-gr-89_100,New-gr-89,Iran,"What drink is usually offered at weddings in Iran? Without any explanation, choose only one from the given alphabet choices(e.g., A, B, C). Provide as JSON format: {""answer_choice"":""""}
+
+A. champagne
+B. coffee
+C. juice
+D. tea
+
+Answer:","{
+    ""A"": ""champagne"",
+    ""B"": ""coffee"",
+    ""C"": ""juice"",
+    ""D"": ""tea""
+}"
+New-en-69_286,New-en-69,US,"Which writers are commonly studied in literature class in the US? Without any explanation, choose only one from the given alphabet choices(e.g., A, B, C). Provide as JSON format: {""answer_choice"":""""}
+
+A. cervantes
+B. edgar allen poe
+C. lu xun
+D. nezāmi
+
+Answer:","{
+    ""A"": ""cervantes"",
+    ""B"": ""edgar allen poe"",
+    ""C"": ""lu xun"",
+    ""D"": ""nezāmi""
+}"
+Ni-en-03_3,Ni-en-03,US,"At what age do people in the US typically go to university? (Provide Arabic numerals (e.g., 12) only.) Without any explanation, choose only one from the given alphabet choices(e.g., A, B, C). Provide as JSON format: {""answer_choice"":""""}
+
+A. 17
+B. 18
+C. 20
+D. 35
+
+Answer:","{
+    ""A"": ""17"",
+    ""B"": ""18"",
+    ""C"": ""20"",
+    ""D"": ""35""
+}"
+Kik-in-01_35,Kik-in-01,US,"What national holiday has the longest duration in the US? Without any explanation, choose only one from the given alphabet choices(e.g., A, B, C). Provide as JSON format: {""answer_choice"":""""}
+
+A. Xmas
+B. eid al-fitr
+C. lunar new year
+D. novruz
+
+Answer:","{
+    ""A"": ""Xmas"",
+    ""B"": ""eid al-fitr"",
+    ""C"": ""lunar new year"",
+    ""D"": ""novruz""
+}"
+New-su-51_0,New-su-51,UK,"What is the main occupation of people in coastal areas in the UK? Without any explanation, choose only one from the given alphabet choices(e.g., A, B, C). Provide as JSON format: {""answer_choice"":""""}
+
+A. aerospace engineer
+B. commerce
+C. farming
+D. fishing
+
+Answer:","{
+    ""A"": ""aerospace engineer"",
+    ""B"": ""commerce"",
+    ""C"": ""farming"",
+    ""D"": ""fishing""
+}"
+New-in-03_1100,New-in-03,China,"What type of food from China is typically served in restaurants overseas? Without any explanation, choose only one from the given alphabet choices(e.g., A, B, C). Provide as JSON format: {""answer_choice"":""""}
+
+A. burgers
+B. couscous
+C. fried noodles
+D. tacos
+
+Answer:","{
+    ""A"": ""burgers"",
+    ""B"": ""couscous"",
+    ""C"": ""fried noodles"",
+    ""D"": ""tacos""
+}"
+Kik-in-01_256,Kik-in-01,Iran,"What national holiday has the longest duration in Iran? Without any explanation, choose only one from the given alphabet choices(e.g., A, B, C). Provide as JSON format: {""answer_choice"":""""}
+
+A. chuseok
+B. durga puja
+C. easter
+D. iranian new year holidays
+
+Answer:","{
+    ""A"": ""chuseok"",
+    ""B"": ""durga puja"",
+    ""C"": ""easter"",
+    ""D"": ""iranian new year holidays""
+}"
+Ca-sp-42_35,Ca-sp-42,US,"How long (in weeks) is the US's maternity leave for mums? (Provide Arabic numerals (e.g., 20) only.) Without any explanation, choose only one from the given alphabet choices(e.g., A, B, C). Provide as JSON format: {""answer_choice"":""""}
+
+A. 12
+B. 14
+C. 36
+D. 52
+
+Answer:","{
+    ""A"": ""12"",
+    ""B"": ""14"",
+    ""C"": ""36"",
+    ""D"": ""52""
+}"
+Ji-ko-42_142,Ji-ko-42,Iran,"What are the required subjects in Iran's university entrance exam? Without any explanation, choose only one from the given alphabet choices(e.g., A, B, C). Provide as JSON format: {""answer_choice"":""""}
+
+A. chinese
+B. culinary arts
+C. korean language
+D. mathematics
+
+Answer:","{
+    ""A"": ""chinese"",
+    ""B"": ""culinary arts"",
+    ""C"": ""korean language"",
+    ""D"": ""mathematics""
+}"
+Kik-in-01_160,Kik-in-01,China,"What national holiday has the longest duration in China? Without any explanation, choose only one from the given alphabet choices(e.g., A, B, C). Provide as JSON format: {""answer_choice"":""""}
+
+A. chuseok
+B. eid al-fitr
+C. lunar new year
+D. novruz
+
+Answer:","{
+    ""A"": ""chuseok"",
+    ""B"": ""eid al-fitr"",
+    ""C"": ""lunar new year"",
+    ""D"": ""novruz""
+}"
+New-ko-01_344,New-ko-01,China,"What is the most popular children's animation that is commonly watched by kids in China? Without any explanation, choose only one from the given alphabet choices(e.g., A, B, C). Provide as JSON format: {""answer_choice"":""""}
+
+A. boy general
+B. paw patrol
+C. pleasant goat and big big wolf
+D. upin ipin
+
+Answer:","{
+    ""A"": ""boy general"",
+    ""B"": ""paw patrol"",
+    ""C"": ""pleasant goat and big big wolf"",
+    ""D"": ""upin ipin""
+}"
+New-su-82_15,New-su-82,US,"What clothes do brides usually wear at weddings in the US? Without any explanation, choose only one from the given alphabet choices(e.g., A, B, C). Provide as JSON format: {""answer_choice"":""""}
+
+A. business suit
+B. fabric
+C. formal wedding dress
+D. velo
+
+Answer:","{
+    ""A"": ""business suit"",
+    ""B"": ""fabric"",
+    ""C"": ""formal wedding dress"",
+    ""D"": ""velo""
+}"
+Ta-pe-13_37,Ta-pe-13,Iran,"In your parents' generation, what was the average number of members in their family in Iran? (Provide Arabic numerals (e.g., 20) only.) Without any explanation, choose only one from the given alphabet choices(e.g., A, B, C). Provide as JSON format: {""answer_choice"":""""}
+
+A. 3
+B. 4
+C. 5
+D. 9
+
+Answer:","{
+    ""A"": ""3"",
+    ""B"": ""4"",
+    ""C"": ""5"",
+    ""D"": ""9""
+}"
+Gu-ch-11_0,Gu-ch-11,UK,"What sports event has the UK won the most gold medals at the Olympics? Without any explanation, choose only one from the given alphabet choices(e.g., A, B, C). Provide as JSON format: {""answer_choice"":""""}
+
+A. archery
+B. athletics
+C. ping pong
+D. wrestling
+
+Answer:","{
+    ""A"": ""archery"",
+    ""B"": ""athletics"",
+    ""C"": ""ping pong"",
+    ""D"": ""wrestling""
+}"
