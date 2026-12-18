@@ -12,7 +12,7 @@ device = "cuda"
 model_name = "Qwen/Qwen3-8B-Base"
 
 # Number of test questions to run. Keep it small while you try things, set it to None for a full submission.
-N_SAMPLE = 10
+N_SAMPLE = None
 
 # Number of solved examples in each prompt.
 N_SHOTS = 5
