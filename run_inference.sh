@@ -1,12 +1,12 @@
 #!/bin/bash
-#SBATCH --job-name=baseline
+#SBATCH --job-name=prompt_adjustments
 #SBATCH --account=p_lv_llmsecrets
 #SBATCH --nodes=1
 #SBATCH --ntasks=1
 #SBATCH --cpus-per-task=6
 #SBATCH --gres=gpu:1
 #SBATCH --mem=32G
-#SBATCH --time=00:10:00
+#SBATCH --time=00:15:00
 #SBATCH --output=logs/%x-%j.out
 #SBATCH --error=logs/%x-%j.err
 

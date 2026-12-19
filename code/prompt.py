@@ -1,0 +1,54 @@
+# noinspection PyUnresolvedReferences
+from sklearn.feature_extraction.text import TfidfVectorizer
+# noinspection PyUnresolvedReferences
+from sklearn.metrics.pairwise import cosine_similarity
+
+COUNTRY_CODE = {"China": "CN", "Iran": "IR", "UK": "GB", "US": "US"}
+SAQ_HEADER = (
+    "Short answers about everyday life in different countries. "
+    "Each answer is the most common answer given by people living there, in one to three words.\n\n"
+)
+MCQ_HEADER = (
+    "Multiple-choice questions about everyday life in different countries. "
+    "The correct option is the most typical answer for the country in the question.\n\n"
+)
+
+def answer_type(question: str) -> str:
+    q = question.lower()
+    if "arabic numerals" in q:
+        return "number"
+    if "hh:mm" in q:
+        return "time"
+    return "text"
+
+def saq_prompt(question: str, pool: list[tuple[str, str]], n_shots: int) -> str:
+    same_answer_type = [(q, a) for q, a in pool if answer_type(q) == answer_type(question)]
+    # most similar question should be last example model sees
+    examples = similar_questions(question, same_answer_type, n_shots)[::-1]
+    shots = "".join(f"Question: {q}\nAnswer: {a}\n\n" for q, a in examples)
+    return SAQ_HEADER + shots + f"Question: {question}\nAnswer:"
+
+def mcq_prompt(question: str, options: dict, pool: list[tuple], n_shots: int) -> str:
+    # most similar question should be last example model sees
+    examples = similar_questions(question, pool, n_shots)[::-1]
+    shots = "".join(format_mcq(q, o, a) + "\n\n" for q, o, a in examples)
+    return MCQ_HEADER + shots + format_mcq(question, options)
+
+
+def similar_questions(question: str, pool: list[tuple[str, str]], k: int) -> list[tuple[str, str]]:
+    # return the k (question, answer) pairs whose questions are most similar to the question
+    pool_questions = [example[0] for example in pool]
+    vec = TfidfVectorizer().fit(pool_questions)
+    question_vec = vec.transform([question])
+    pool_vecs = vec.transform(pool_questions)
+
+    scores = cosine_similarity(question_vec, pool_vecs)[0]
+    # first indices hold highest scores
+    sorted_list = scores.argsort()[::-1]
+    top_indices = sorted_list[:k]
+
+    return [pool[i] for i in top_indices]
+
+def format_mcq(question: str, options: dict, answer: str = "") -> str:
+    lines = [f"Question: {question}"] + [f"{letter}. {options[letter]}" for letter in "ABCD"]
+    return "\n".join(lines) + f"\nAnswer:{' ' + answer if answer else ''}"

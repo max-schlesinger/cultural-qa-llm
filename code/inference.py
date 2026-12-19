@@ -3,10 +3,13 @@ import json
 import os
 import random
 import re
-
+# noinspection PyUnresolvedReferences
 import pandas as pd
+# noinspection PyUnresolvedReferences
 import torch
+# noinspection PyUnresolvedReferences
 from transformers import AutoTokenizer, AutoModelForCausalLM
+from prompt import mcq_prompt, saq_prompt
 
 device = "cuda"
 model_name = "Qwen/Qwen3-8B-Base"
@@ -53,16 +56,16 @@ def most_common_answer(annotations: str) -> str:
     return max(items, key=lambda item: item["count"])["en_answers"][0] if items else ""
 
 rng = random.Random(0)
-SAQ_SHOTS, MCQ_SHOTS = {}, {}
+SAQ_SHOTS, MCQ_SHOTS, SAQ_POOL, MCQ_POOL = {}, {}, {}, {}
 for country, cc in COUNTRY_CODE.items():
     rows = train_saq[train_saq["country"] == cc]
     pairs = [(q, most_common_answer(a)) for q, a in zip(rows["en_question"], rows["annotations"])]
     pairs = [(q, a) for q, a in pairs if a and len(a.split()) <= 3]
+    SAQ_POOL[cc] = pairs
     SAQ_SHOTS[cc] = rng.sample(pairs, N_SHOTS)
 
     rows = train_mcq[train_mcq["country"] == country]
-    picked = rows.sample(N_SHOTS, random_state=0)
-    MCQ_SHOTS[cc] = [(*mcq_parts(p, c), a) for p, c, a in zip(picked["prompt"], picked["choices"], picked["answer_idx"])]
+    MCQ_POOL[cc] = [(*mcq_parts(p, c), a) for p, c, a in zip(rows["prompt"], rows["choices"], rows["answer_idx"])]
 
 def complete(prompt: str, max_new_tokens: int = 12) -> str:
     inputs = tokenizer(prompt, return_tensors="pt").to(model.device)
@@ -77,13 +80,7 @@ def complete(prompt: str, max_new_tokens: int = 12) -> str:
 
 # SAQ
 
-SAQ_HEADER = "Short answers about everyday life in different countries. Each answer is one to three words.\n\n"
-
-def saq_prompt(question: str, country_code: str) -> str:
-    shots = "".join(f"Question: {q}\nAnswer: {a}\n\n" for q, a in SAQ_SHOTS[country_code])
-    return SAQ_HEADER + shots + f"Question: {question}\nAnswer:"
-
-
+# worth checking in detail
 def parse_saq(generated: str) -> str:
     lines = generated.strip().splitlines()
     text = lines[0] if lines else ""
@@ -94,7 +91,7 @@ def parse_saq(generated: str) -> str:
 
 
 def saq_func(question: str, country_code: str) -> str:
-    return parse_saq(complete(saq_prompt(question, country_code)))
+    return parse_saq(complete(saq_prompt(question, SAQ_POOL[country_code], N_SHOTS)))
 
 
 saq = pd.read_csv(os.path.join(DATA_DIR, "test_dataset_saq.csv"))
@@ -120,20 +117,9 @@ def pick_letter(prompt: str) -> str:
         next_token_logits = model(**inputs).logits[0, -1]
     return "ABCD"[int(torch.argmax(next_token_logits[LETTER_IDS]))]
 
-MCQ_HEADER = "Multiple-choice questions about everyday life in different countries.\n\n"
-
-def format_mcq(question: str, options: dict, answer: str = "") -> str:
-    lines = [f"Question: {question}"] + [f"{letter}. {options[letter]}" for letter in "ABCD"]
-    return "\n".join(lines) + f"\nAnswer:{' ' + answer if answer else ''}"
-
-
-def mcq_prompt(prompt: str, choices: str, country: str) -> str:
-    shots = "".join(format_mcq(q, o, a) + "\n\n" for q, o, a in MCQ_SHOTS[COUNTRY_CODE[country]])
-    return MCQ_HEADER + shots + format_mcq(*mcq_parts(prompt, choices))
-
-
 def mcq_func(prompt: str, choices: str, country: str) -> str:
-    return pick_letter(mcq_prompt(prompt, choices, country))
+    question, options = mcq_parts(prompt, choices)
+    return pick_letter(mcq_prompt(question, options, MCQ_POOL[COUNTRY_CODE[country]], N_SHOTS))
 
 mcq = pd.read_csv(os.path.join(DATA_DIR, "test_dataset_mcq.csv"))
 if N_SAMPLE:
