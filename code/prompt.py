@@ -1,3 +1,5 @@
+import ast
+import json
 # noinspection PyUnresolvedReferences
 from sklearn.feature_extraction.text import TfidfVectorizer
 # noinspection PyUnresolvedReferences
@@ -36,6 +38,8 @@ def mcq_prompt(question: str, options: dict, pool: list[tuple], n_shots: int) ->
 
 
 def similar_questions(question: str, pool: list[tuple[str, str]], k: int) -> list[tuple[str, str]]:
+    if k == 0 or not pool:
+        return []
     # return the k (question, answer) pairs whose questions are most similar to the question
     pool_questions = [example[0] for example in pool]
     vec = TfidfVectorizer().fit(pool_questions)
@@ -52,3 +56,13 @@ def similar_questions(question: str, pool: list[tuple[str, str]], k: int) -> lis
 def format_mcq(question: str, options: dict, answer: str = "") -> str:
     lines = [f"Question: {question}"] + [f"{letter}. {options[letter]}" for letter in "ABCD"]
     return "\n".join(lines) + f"\nAnswer:{' ' + answer if answer else ''}"
+
+def mcq_parts(prompt: str, choices: str):
+    # The prompt holds the question, an instruction for chat models and the options. A base model only needs the question.
+    question = prompt.split(" Without any explanation")[0].strip()
+    return question, json.loads(choices)
+
+def most_common_answer(annotations: str) -> str:
+    # annotations is a Python-style list of {'answers', 'en_answers', 'count'}
+    items = [item for item in ast.literal_eval(annotations) if item["en_answers"]]
+    return max(items, key=lambda item: item["count"])["en_answers"][0] if items else ""

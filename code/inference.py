@@ -1,4 +1,3 @@
-import ast
 import json
 import os
 import random
@@ -9,7 +8,9 @@ import pandas as pd
 import torch
 # noinspection PyUnresolvedReferences
 from transformers import AutoTokenizer, AutoModelForCausalLM
-from prompt import mcq_prompt, saq_prompt
+# noinspection PyUnresolvedReferences
+from peft import PeftModel
+from prompt import mcq_prompt, saq_prompt, most_common_answer, mcq_parts
 
 device = "cuda"
 model_name = "Qwen/Qwen3-8B-Base"
@@ -18,7 +19,7 @@ model_name = "Qwen/Qwen3-8B-Base"
 N_SAMPLE = None
 
 # Number of solved examples in each prompt.
-N_SHOTS = 5
+N_SHOTS = 0
 
 # paths relative to this file (make script work from any dir)
 PROJECT_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -31,6 +32,7 @@ print("loading model")
 tokenizer = AutoTokenizer.from_pretrained(model_name)
 model = AutoModelForCausalLM.from_pretrained(model_name, dtype=torch.bfloat16).to(device)
 model.eval()
+model = PeftModel.from_pretrained(model, os.path.join(PROJECT_DIR, "lora_adapter"))
 
 # load training data for few shot examples
 print("loading data")
@@ -42,18 +44,6 @@ train_saq = pd.read_csv(os.path.join(DATA_DIR, "train_dataset_saq.csv"))
 dev_templates = set(pd.read_csv(os.path.join(DATA_DIR, "dev", "dev_saq.csv"))["ID"])
 train_mcq = train_mcq[~train_mcq["ID"].isin(dev_templates)]
 train_saq = train_saq[~train_saq["ID"].isin(dev_templates)]
-
-# from base_model.ipynb
-def mcq_parts(prompt: str, choices: str):
-    # The prompt holds the question, an instruction for chat models and the options. A base model only needs the question.
-    question = prompt.split(" Without any explanation")[0].strip()
-    return question, json.loads(choices)
-
-
-def most_common_answer(annotations: str) -> str:
-    # annotations is a Python-style list of {'answers', 'en_answers', 'count'}
-    items = [item for item in ast.literal_eval(annotations) if item["en_answers"]]
-    return max(items, key=lambda item: item["count"])["en_answers"][0] if items else ""
 
 rng = random.Random(0)
 SAQ_SHOTS, MCQ_SHOTS, SAQ_POOL, MCQ_POOL = {}, {}, {}, {}
