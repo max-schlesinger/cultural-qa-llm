@@ -5,6 +5,7 @@
 #SBATCH --ntasks=1
 #SBATCH --cpus-per-task=6
 #SBATCH --gres=gpu:1
+#SBATCH --licenses=horse
 #SBATCH --mem=32G
 #SBATCH --time=00:15:00
 #SBATCH --output=logs/%x-%j.out
