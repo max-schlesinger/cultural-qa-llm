@@ -16,6 +16,7 @@ WS_DIR=$(ws_find -F horse llm-lab)
 source $WS_DIR/venv/bin/activate
 export HF_HOME=$WS_DIR/.cache/huggingface
 export HF_HUB_OFFLINE=1
+export USE_HUB_KERNELS=NO
 
 export SRUN_CPUS_PER_TASK=$SLURM_CPUS_PER_TASK
 srun python -u code/train.py
