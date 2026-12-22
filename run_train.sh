@@ -20,4 +20,6 @@ export HF_HUB_OFFLINE=1
 export USE_HUB_KERNELS=NO
 
 export SRUN_CPUS_PER_TASK=$SLURM_CPUS_PER_TASK
-srun python -u code/train.py
+# adapter to train: saq or mcq
+TASK=saq
+srun python -u code/train.py $TASK

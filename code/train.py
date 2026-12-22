@@ -1,4 +1,5 @@
 import os
+import sys
 # noinspection PyUnresolvedReferences
 import pandas as pd
 # noinspection PyUnresolvedReferences
@@ -19,7 +20,7 @@ N_SHOTS = 0
 EPOCHS = 1
 TRAIN_BATCH_SIZE = 8
 GRADIENT_ACCUMULATION_STEPS = 1
-LEARNING_RATE = 1e-4
+LEARNING_RATE = 2e-4
 LORA_R = 8
 LORA_ALPHA = 16
 LORA_DROPOUT = 0.05
@@ -28,9 +29,14 @@ SEED = 42
 # paths relative to this file (make script work from any dir)
 PROJECT_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DATA_DIR = os.path.join(PROJECT_DIR, "data")
-ADAPTER_DIR = os.path.join(PROJECT_DIR, "lora_adapter")
+
+# which adapter to train
+TASK = sys.argv[1]
+assert TASK in ("saq", "mcq"), "task must be saq or mcq"
+ADAPTER_DIR = os.path.join(PROJECT_DIR, f"lora_adapter_{TASK}")
 
 # training data without the dev questions
+print("task:", TASK)
 print("loading data")
 train_mcq = pd.read_csv(os.path.join(DATA_DIR, "train_dataset_mcq.csv"))
 train_saq = pd.read_csv(os.path.join(DATA_DIR, "train_dataset_saq.csv"))
@@ -43,16 +49,18 @@ pairs = []
 #prepare (prompt, answer) pairs for training
 for country, cc in COUNTRY_CODE.items():
 
-    rows = train_saq[train_saq["country"] == cc]
-    for question, annotations in zip(rows["en_question"], rows["annotations"]):
-        answer = most_common_answer(annotations)
-        if answer and len(answer.split()) <= 3:
-            pairs.append((saq_prompt(question, [], N_SHOTS), answer))
+    if TASK == "saq":
+        rows = train_saq[train_saq["country"] == cc]
+        for question, annotations in zip(rows["en_question"], rows["annotations"]):
+            answer = most_common_answer(annotations)
+            if answer and len(answer.split()) <= 3:
+                pairs.append((saq_prompt(question, [], N_SHOTS), answer))
 
-    rows = train_mcq[train_mcq["country"] == country]
-    for prompt, choices, letter in zip(rows["prompt"], rows["choices"], rows["answer_idx"]):
-        question, options = mcq_parts(prompt, choices)
-        pairs.append((mcq_prompt(question, options, [], N_SHOTS), letter))
+    if TASK == "mcq":
+        rows = train_mcq[train_mcq["country"] == country]
+        for prompt, choices, letter in zip(rows["prompt"], rows["choices"], rows["answer_idx"]):
+            question, options = mcq_parts(prompt, choices)
+            pairs.append((mcq_prompt(question, options, [], N_SHOTS), letter))
 
 tokenizer = AutoTokenizer.from_pretrained(MODEL_NAME)
 if tokenizer.pad_token_id is None:

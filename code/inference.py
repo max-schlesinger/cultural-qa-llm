@@ -31,8 +31,11 @@ os.makedirs(OUTPUT_DIR, exist_ok=True)  # git does not keep empty folders, so cr
 print("loading model")
 tokenizer = AutoTokenizer.from_pretrained(model_name)
 model = AutoModelForCausalLM.from_pretrained(model_name, dtype=torch.bfloat16).to(device)
+
+# one Lora adapter per task
+model = PeftModel.from_pretrained(model, os.path.join(PROJECT_DIR, "lora_adapter_saq"), adapter_name="saq")
+model.load_adapter(os.path.join(PROJECT_DIR, "lora_adapter_mcq"), adapter_name="mcq")
 model.eval()
-model = PeftModel.from_pretrained(model, os.path.join(PROJECT_DIR, "lora_adapter"))
 
 # load training data for few shot examples
 print("loading data")
@@ -59,6 +62,7 @@ for country, cc in COUNTRY_CODE.items():
 
 def complete(prompt: str, max_new_tokens: int = 12) -> str:
     inputs = tokenizer(prompt, return_tensors="pt").to(model.device)
+    model.set_adapter("saq")
     with torch.no_grad():
         outputs = model.generate(
             **inputs,
@@ -103,6 +107,7 @@ LETTER_IDS = [ids[0] for ids in LETTER_IDS]
 
 def pick_letter(prompt: str) -> str:
     inputs = tokenizer(prompt, return_tensors="pt").to(model.device)
+    model.set_adapter("mcq")
     with torch.no_grad():
         next_token_logits = model(**inputs).logits[0, -1]
     return "ABCD"[int(torch.argmax(next_token_logits[LETTER_IDS]))]
