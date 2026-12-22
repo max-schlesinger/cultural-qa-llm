@@ -16,7 +16,7 @@ from prompt import COUNTRY_CODE, mcq_parts, mcq_prompt, most_common_answer, saq_
 MODEL_NAME = "Qwen/Qwen3-8B-Base"
 N_SHOTS = 0
 
-EPOCHS = 1
+EPOCHS = 3
 TRAIN_BATCH_SIZE = 8
 GRADIENT_ACCUMULATION_STEPS = 1
 LEARNING_RATE = 2e-4
