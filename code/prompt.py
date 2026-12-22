@@ -1,11 +1,15 @@
 import ast
 import json
+import os
+# noinspection PyUnresolvedReferences
+import pandas as pd
 # noinspection PyUnresolvedReferences
 from sklearn.feature_extraction.text import TfidfVectorizer
 # noinspection PyUnresolvedReferences
 from sklearn.metrics.pairwise import cosine_similarity
 
 COUNTRY_CODE = {"China": "CN", "Iran": "IR", "UK": "GB", "US": "US"}
+N_SHOTS = 5
 SAQ_HEADER = (
     "Short answers about everyday life in different countries. "
     "Each answer is the most common answer given by people living there, in one to three words.\n\n"
@@ -66,3 +70,23 @@ def most_common_answer(annotations: str) -> str:
     # annotations is a Python-style list of {'answers', 'en_answers', 'count'}
     items = [item for item in ast.literal_eval(annotations) if item["en_answers"]]
     return max(items, key=lambda item: item["count"])["en_answers"][0] if items else ""
+
+
+def load_pools(data_dir: str) -> tuple[dict, dict]:
+    train_saq = pd.read_csv(os.path.join(data_dir, "train_dataset_saq.csv"))
+    train_mcq = pd.read_csv(os.path.join(data_dir, "train_dataset_mcq.csv"))
+
+    # remove dev templates (all countries, languages and formats of a question share its ID)
+    dev_templates = set(pd.read_csv(os.path.join(data_dir, "dev", "dev_saq.csv"))["ID"])
+    train_saq = train_saq[~train_saq["ID"].isin(dev_templates)]
+    train_mcq = train_mcq[~train_mcq["ID"].isin(dev_templates)]
+
+    saq_pool, mcq_pool = {}, {}
+    for country, cc in COUNTRY_CODE.items():
+        rows = train_saq[train_saq["country"] == cc]
+        pairs = [(q, most_common_answer(a)) for q, a in zip(rows["en_question"], rows["annotations"])]
+        saq_pool[cc] = [(q, a) for q, a in pairs if a and len(a.split()) <= 3]
+
+        rows = train_mcq[train_mcq["country"] == country]
+        mcq_pool[cc] = [(*mcq_parts(p, c), a) for p, c, a in zip(rows["prompt"], rows["choices"], rows["answer_idx"])]
+    return saq_pool, mcq_pool

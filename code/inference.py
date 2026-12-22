@@ -1,6 +1,5 @@
 import json
 import os
-import random
 import re
 # noinspection PyUnresolvedReferences
 import pandas as pd
@@ -10,16 +9,13 @@ import torch
 from transformers import AutoTokenizer, AutoModelForCausalLM
 # noinspection PyUnresolvedReferences
 from peft import PeftModel
-from prompt import mcq_prompt, saq_prompt, most_common_answer, mcq_parts
+from prompt import COUNTRY_CODE, N_SHOTS, load_pools, mcq_parts, mcq_prompt, saq_prompt
 
 device = "cuda"
 model_name = "Qwen/Qwen3-8B-Base"
 
 # Number of test questions to run. Keep it small while you try things, set it to None for a full submission.
 N_SAMPLE = None
-
-# Number of solved examples in each prompt.
-N_SHOTS = 0
 
 # paths relative to this file (make script work from any dir)
 PROJECT_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -37,28 +33,9 @@ model = PeftModel.from_pretrained(model, os.path.join(PROJECT_DIR, "lora_adapter
 model.load_adapter(os.path.join(PROJECT_DIR, "lora_adapter_mcq"), adapter_name="mcq")
 model.eval()
 
-# load training data for few shot examples
+# load training data for few shot examples (N_SHOTS is set in prompt.py)
 print("loading data")
-COUNTRY_CODE = {"China": "CN", "Iran": "IR", "UK": "GB", "US": "US"}
-train_mcq = pd.read_csv(os.path.join(DATA_DIR, "train_dataset_mcq.csv"))
-train_saq = pd.read_csv(os.path.join(DATA_DIR, "train_dataset_saq.csv"))
-
-# remove dev templates (all countries, languages and formats of a question share its ID)
-dev_templates = set(pd.read_csv(os.path.join(DATA_DIR, "dev", "dev_saq.csv"))["ID"])
-train_mcq = train_mcq[~train_mcq["ID"].isin(dev_templates)]
-train_saq = train_saq[~train_saq["ID"].isin(dev_templates)]
-
-rng = random.Random(0)
-SAQ_SHOTS, MCQ_SHOTS, SAQ_POOL, MCQ_POOL = {}, {}, {}, {}
-for country, cc in COUNTRY_CODE.items():
-    rows = train_saq[train_saq["country"] == cc]
-    pairs = [(q, most_common_answer(a)) for q, a in zip(rows["en_question"], rows["annotations"])]
-    pairs = [(q, a) for q, a in pairs if a and len(a.split()) <= 3]
-    SAQ_POOL[cc] = pairs
-    SAQ_SHOTS[cc] = rng.sample(pairs, N_SHOTS)
-
-    rows = train_mcq[train_mcq["country"] == country]
-    MCQ_POOL[cc] = [(*mcq_parts(p, c), a) for p, c, a in zip(rows["prompt"], rows["choices"], rows["answer_idx"])]
+SAQ_POOL, MCQ_POOL = load_pools(DATA_DIR)
 
 def complete(prompt: str, max_new_tokens: int = 12) -> str:
     inputs = tokenizer(prompt, return_tensors="pt").to(model.device)
